@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-11-30 08:22:07",
+  "updated_at": "2026-11-30 08:31:55",
   "battery": "84% (⚡ 충전 중, 20.8°C)",
   "market_intel": {
-    "updated_at": "2026-11-27 08:30:21",
+    "updated_at": "2026-11-30 08:30:33",
     "fx_soxx_info": {
-      "usd_krw": "1,345.00",
-      "usd_krw_change": "1.00",
-      "usd_krw_rate": "0.07",
-      "soxx_price": "$127.98",
-      "soxx_pct": "-0.50%",
-      "summary": "원/달러 환율: 1,345.00원 (전일대비 1.00원 / 0.07%) | 미 필라델피아 반도체(SOXX): $127.98 (-0.50%)"
+      "usd_krw": "1,336.50",
+      "usd_krw_change": "-1.00",
+      "usd_krw_rate": "-0.07",
+      "soxx_price": "$134.07",
+      "soxx_pct": "+4.76%",
+      "summary": "원/달러 환율: 1,336.50원 (전일대비 -1.00원 / -0.07%) | 미 필라델피아 반도체(SOXX): $134.07 (+4.76%)"
     },
     "fred_macro": {
       "dgs10": {
-        "value": "4.91",
-        "date": "2026-11-24",
+        "value": "4.85",
+        "date": "2026-11-25",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": 0.16,
+        "chg_3m": 0.06,
         "trend_3m": "금리 횡보"
       },
       "dgs2": {
-        "value": "4.63",
-        "date": "2026-11-24",
+        "value": "4.61",
+        "date": "2026-11-25",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
       "t10y2y": {
-        "value": "0.24",
-        "date": "2026-11-25",
+        "value": "0.25",
+        "date": "2026-11-27",
         "name": "장단기 금리차(10Y-2Y)",
         "series_id": "T10Y2Y"
       },
@@ -38,35 +38,27 @@
         "name": "연준 기준금리",
         "series_id": "FEDFUNDS"
       },
-      "fx_krw": {
-        "value": "1342.41",
-        "date": "2026-11-20",
-        "name": "원/달러 환율",
-        "series_id": "DEXKOUS",
-        "chg_3m_pct": -2.81,
-        "trend_3m": "환율 보합"
-      },
       "macro_3m_regime": {
-        "dgs10_cur": 4.91,
-        "dgs10_date": "2026-11-24",
-        "dgs10_prev_3m": 4.75,
-        "dgs10_prev_date": "2026-08-31",
-        "dgs10_chg_3m": 0.16,
+        "dgs10_cur": 4.85,
+        "dgs10_date": "2026-11-25",
+        "dgs10_prev_3m": 4.79,
+        "dgs10_prev_date": "2026-09-01",
+        "dgs10_chg_3m": 0.06,
         "dgs10_trend": "금리 횡보",
         "rate_rising": false,
-        "fx_cur": 1342.41,
-        "fx_date": "2026-11-20",
-        "fx_prev_3m": 1381.25,
-        "fx_prev_date": "2026-08-27",
-        "fx_chg_3m_pct": -2.81,
-        "fx_trend": "환율 보합",
+        "fx_cur": null,
+        "fx_date": null,
+        "fx_prev_3m": null,
+        "fx_prev_date": null,
+        "fx_chg_3m_pct": null,
+        "fx_trend": "자료 부족",
         "fx_weak": false,
-        "macro_summary": "미10Y 4.91%(+0.16%p/3M, 금리 횡보) | 원/달러 1,342.4원(-2.8%/3M, 환율 보합)"
+        "macro_summary": "미10Y 4.85%(+0.06%p/3M, 금리 횡보)"
       },
-      "summary": "미 국채10Y 4.91% | 연준 기준금리 3.88% | 장단기차 0.24%p | 원/달러 1342.41원 | 3개월 추세: 미10Y 4.91%(+0.16%p/3M, 금리 횡보) | 원/달러 1,342.4원(-2.8%/3M, 환율 보합)"
+      "summary": "미 국채10Y 4.85% | 연준 기준금리 3.88% | 장단기차 0.25%p | 원/달러 --원 | 3개월 추세: 미10Y 4.85%(+0.06%p/3M, 금리 횡보)"
     },
     "last_rotation": {
-      "rotated_at": "2026-11-27 08:30:21",
+      "rotated_at": "2026-11-30 08:30:33",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
@@ -131,21 +123,21 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "000660",
-          "name": "SK하이닉스",
-          "sector": "반도체·IT하드웨어",
+          "code": "036930",
+          "name": "주성엔지니어링",
+          "sector": "기타·분산섹터",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "005380",
-          "name": "현대차",
-          "sector": "자동차·모빌리티",
+          "code": "034020",
+          "name": "두산에너빌리티",
+          "sector": "전력망·중공업·방산",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "105560",
-          "name": "KB금융",
-          "sector": "금융·밸류업지주",
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "sector": "철강·에너지·소재",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
@@ -167,9 +159,9 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "012450",
-          "name": "한화에어로스페이스",
-          "sector": "전력망·중공업·방산",
+          "code": "000270",
+          "name": "기아",
+          "sector": "자동차·모빌리티",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
@@ -189,16 +181,16 @@
       "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적발표 일정은 없으나, 미 필라델피아 반도체 지수(-0.50%) 하락 및 AI 투자 부담 요인이 잠재해 있습니다. 젠슨 황 의회 출석 및 중국증시 주요 이벤트와 연동된 글로벌 변동성에 유의해야 합니다.",
+    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적발표 일정은 없으며, 미 필라델피아 반도체 지수(SOXX)가 +4.76% 급등하며 우호적인 대외 환경을 조성했습니다. 원/달러 환율은 1,336.50원으로 전일 대비 소폭 하락(-0.07%)하며 외국인 수급에 긍정적인 영향을 미치고 있습니다.",
     "us_official_calendar": [],
-    "kr_macro_summary": "원/달러 환율이 1,345.00원으로 소폭 상승한 가운데 외국인 수급 방향성이 코스피 4,700선 공방전의 핵심 변수로 작용하고 있습니다. 국내 주요 종목들은 3분기 실적 발표 시즌이 마무리되고 DART 공시 및 주주환원 정책 중심으로 장중 대응이 요구됩니다.",
-    "earnings_alert_level": "CAUTION",
+    "kr_macro_summary": "코스피가 극심한 변동성 속에서 4,700선~4,900선 부근의 회복 흐름을 보이는 가운데, 외국인 수급 방향성과 환율 변동이 단기 증시의 주요 관전 포인트로 작용하고 있습니다. 국내 주요 종목들은 대부분 공식 IR 일정이 등록되지 않았으나 개별 기업들의 공시 및 수급에 따른 대응이 필요합니다.",
+    "earnings_alert_level": "NORMAL",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(분기 실적 발표 완료)",
-        "memo": "DART 임원 소유상황 보고 및 외국인 수급 변동성을 모니터링하며 추격 매수를 자제할 것.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "임원 특정증권 소유상황 변동 공시가 발생했으나 공식 IR 전까지는 추격 매수 자제 및 외국인 수급 연동 모니터링 필요",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -207,8 +199,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(분기 실적 발표 완료)",
-        "memo": "기업가치 제고 계획 자율공시 및 증권사 상향 목표가 대비 주가 괴리율을 고려해 분할 매수 접근.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "풍문 또는 보도에 대한 해명(미확정) 공시가 존재하므로 노이즈에 주의하며 HBM 관련 실적 모멘텀 중심 확인 후 진입",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -217,28 +209,20 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(11월 16일 분기보고서 제출 완료)",
-        "memo": "자기주식 처분 결과 공시 및 로보틱스 본업 모멘텀을 주시하며 박스권 대응.",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "496,400"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "공식 IR 일정 미등록 상태로, 자동차 섹터 전반의 실적 우려와 환율 영향을 종합 고려하여 보수적 접근 유지"
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(분기 실적 발표 완료)",
-        "memo": "대표이사 변경 및 자본증권 발행 공시 속에서 안정적 밸류에이션을 바탕으로 한 방어적 접근.",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "219,380"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "인컴 투자 및 배당 매력도를 감안하여 박스권 하단에서 분할 매수 관점 접근"
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(11월 13일 분기보고서 제출 완료)",
-        "memo": "AI 서비스 확장성에 따른 기회 요인을 주시하되, 외국인 수급 연동 여부 확인 후 진입.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "임원 지분 변동 공시 확인되며, AI 관련 신사업 모멘텀과 증권사 목표주가 괴리율을 참고해 중기 관점 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -247,8 +231,8 @@
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 IR 일정 미등록(분기 실적 발표 완료)",
-        "memo": "데이터센터향 수주 모멘텀과 환율 영향에 따른 마진 변화를 실시간 체크할 것.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "데이터센터발 전력기기 수요 호조 지속 여부와 환율 변동성을 체크하며 실적 체력 위주로 매매 판단",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -257,8 +241,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "한·미 반도체 공식 실적 시즌 종료 후 매크로 연동 구간",
-        "memo": "미국 반도체 지수(SOXX) 조정을 반영하므로 장중 변동성 확대를 경계하며 저점 분할 매수.",
+        "earnings_status": "미 필라델피아 반도체 지수(SOXX) 연동 ETF",
+        "memo": "미국 반도체 지수(+4.76%) 급등에 따른 갭상승 출발 가능성이 높으므로 추격 매수보다는 외국인 순매수 유입 여부 확인 후 진입",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -305,6 +289,27 @@
         "ir_date": null,
         "ir_dday": null
       },
+      "036930": {
+        "name": "주성엔지니어링",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "145,000"
+      },
+      "034020": {
+        "name": "두산에너빌리티",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "100,429"
+      },
+      "003670": {
+        "name": "포스코퓨처엠",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "225,150"
+      },
       "035720": {
         "name": "카카오",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
@@ -317,21 +322,21 @@
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "247,188"
+        "consensus_target_price": "243,235"
       },
-      "012450": {
-        "name": "한화에어로스페이스",
+      "000270": {
+        "name": "기아",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "1,219,524"
+        "consensus_target_price": "155,583"
       },
       "005490": {
         "name": "POSCO홀딩스",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "468,333"
+        "consensus_target_price": "466,111"
       }
     }
   },
@@ -8630,16 +8635,16 @@
         "name": "삼성전자"
       },
       {
-        "code": "138040",
-        "name": "메리츠금융지주"
+        "code": "036930",
+        "name": "주성엔지니어링"
       },
       {
-        "code": "005380",
-        "name": "현대차"
+        "code": "034020",
+        "name": "두산에너빌리티"
       },
       {
-        "code": "105560",
-        "name": "KB금융"
+        "code": "003670",
+        "name": "포스코퓨처엠"
       },
       {
         "code": "035420",
@@ -8667,7 +8672,7 @@
       }
     ],
     "last_rotation": {
-      "rotated_at": "2026-11-24 01:12:00",
+      "rotated_at": "2026-11-30 08:30:33",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
@@ -8678,8 +8683,17 @@
       "watch_size": 18,
       "core_stocks": [],
       "dynamic_leaders": [],
-      "added": [],
-      "removed": []
+      "added": [
+        "주성엔지니어링(036930)",
+        "두산에너빌리티(034020)",
+        "포스코퓨처엠(003670)"
+      ],
+      "removed": [
+        "메리츠금융지주(138040:역배열(MA20<MA60))",
+        "현대차(005380:역배열(MA20<MA60))",
+        "KB금융(105560:역배열(MA20<MA60))"
+      ],
+      "hybrid_rotated": true
     },
     "master_universe_size": 30,
     "kr_screener_pool_size": 100,
