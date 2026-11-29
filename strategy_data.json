@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 21:04:28",
+  "updated_at": "2026-11-29 21:05:41",
   "battery": "68% (🔋 배터리 사용 중, 20.0°C)",
   "market_intel": {
     "updated_at": "2026-11-10 12:52:07",
@@ -1290,29 +1290,30 @@
     "has_data": true,
     "file_name": "flight_log_2026-11-29.jsonl",
     "file_path": "C:\\AI_stock\\kis-stock-bot-main\\logs\\flight_log_2026-11-29.jsonl",
-    "period": "2026-11-29 21:03:28 ~ 2026-11-29 21:03:38",
+    "period": "2026-11-29 21:03:28 ~ 2026-11-29 21:04:49",
     "commit_hash": "40ecd92a",
-    "total_events": 28,
+    "total_events": 58,
     "error_count": 0,
-    "warn_count": 20,
+    "warn_count": 43,
     "level_counts": {
-      "WARN": 20,
-      "INFO": 8
+      "WARN": 43,
+      "INFO": 15
     },
     "categories": {
-      "SAFETY_GATE": 7,
+      "SAFETY_GATE": 14,
       "KIS_API": 1,
-      "QUANT_FACTS": 7,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 1,
-      "TOSS_BALANCE_FAIL_CLOSED": 1,
-      "TOSS_REC_FAIL_CLOSED": 10,
-      "QUANT_AUDITOR": 1
+      "QUANT_FACTS": 14,
+      "TOSS_FAIL_CLOSED_MISSING_INPUT": 2,
+      "TOSS_BALANCE_FAIL_CLOSED": 2,
+      "TOSS_REC_FAIL_CLOSED": 22,
+      "QUANT_AUDITOR": 2,
+      "TOSS_US_FX_FAIL_CLOSED": 1
     },
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "MainThread": 28
+      "MainThread": 58
     },
     "stats": {
       "api_throttles": 0,
@@ -1320,7 +1321,7 @@
       "ai_429_retries": 0,
       "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 1,
+      "quant_overrides": 2,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
