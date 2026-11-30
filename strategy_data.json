@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 22:52:28",
-  "battery": "52% (🔋 배터리 사용 중, 20.8°C)",
+  "updated_at": "2026-11-30 23:04:47",
+  "battery": "51% (🔋 배터리 사용 중, 20.8°C)",
   "market_intel": {
     "updated_at": "2026-11-30 08:30:33",
     "fx_soxx_info": {
@@ -341,15 +341,15 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-11-30 22:50:48",
-    "checked_ts": 1796046648,
+    "checked_at": "2026-11-30 23:02:36",
+    "checked_ts": 1796047356,
     "date": "2026-11-30",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 4,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 18,
-    "scheduler_heartbeat_sec_ago": 18,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 6,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2469073,
     "market_opened_today": false,
@@ -377,8 +377,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "52% (🔋 배터리 사용 중, 20.8°C)",
-    "battery_pct": 52,
+    "battery_str": "51% (🔋 배터리 사용 중, 20.8°C)",
+    "battery_pct": 51,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8923,17 +8923,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 0.340143,
-        "lastPrice": 279.22,
+        "lastPrice": 278.72,
         "averagePurchasePrice": 293.699999,
-        "profitLossRate": -4.93,
-        "profitLossAmount": -4.925271,
-        "rsi": 41.5,
+        "profitLossRate": -5.1,
+        "profitLossAmount": -5.095343,
+        "rsi": 41.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
-        "ai_decision": "홀딩 관망",
-        "ai_score": 72,
-        "ai_action_tip": "현재 포지션을 유지하고 추가 매수는 신중히 검토하세요.",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [1:1 의견 분립 (안전 관망 채택)] (평균 72점 · 편차 20점 | Groq:gpt-oss-120b(62점 관망), Google:3.5-flash-lite(82점 매수))] 알파벳 A는 성장주이며 보호종목이 아니지만 RSI 41.2로 과매도 수준에 도달하지 않았고, 현재 가격이 MA20 이하에 있어 단기 조정 국면에 있습니다. 현금 여력은 충분하나, 외인·기관 수급 확인이 미흡하고 추세가 확실히 반전되지 않아 추가 매수보다는 관망이 적절합니다.",
-        "checked_at": "2026-11-30 18:54:06",
+        "ai_decision": "매수",
+        "ai_score": 80,
+        "ai_action_tip": "현재 보유 현금으로 1주 추가 매수 후 평균가를 낮추세요.",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [2:0 매수 합의] (평균 80점 · 편차 4점 | Groq:gpt-oss-120b(78점 매수), Google:3.5-flash-lite(82점 매수))] 알파벳 A는 성장주이며 현재 현금으로 충분히 1주를 매수할 수 있고, RSI 41.2는 과매도 구역에 가깝지만 아직 회복 신호가 약합니다. 최근 5일 가격이 5% 상승했으나 20일 이동평균선 아래에 머물러 단기 조정 국면이므로 추가 매수로 평균가를 개선하는 것이 적절합니다.",
+        "checked_at": "2026-11-30 23:03:31",
         "ai_models": [
           {
             "provider": "Google",
@@ -8944,11 +8944,11 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 62,
-            "decision": "관망"
+            "score": 78,
+            "decision": "매수"
           }
         ],
-        "consensus": "1:1 의견 분립 (안전 관망 채택)",
+        "consensus": "2:0 매수 합의",
         "auto_sell_protected": false,
         "manual_only_locked": false
       },
@@ -8958,17 +8958,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 97.12,
+        "lastPrice": 97.23,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 10.33,
-        "profitLossAmount": 36.4,
-        "rsi": 56.5,
+        "profitLossRate": 10.46,
+        "profitLossAmount": 36.84,
+        "rsi": 57.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 62,
-        "ai_action_tip": "현재 포지션 유지 및 달러 예수금 확보 상태 유지",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [2:0 관망 우세] (평균 62점 · 편차 5점 | Google:3.5-flash-lite(65점 관망), Groq:gpt-oss-120b(60점 관망))] 코카콜라(KO)는 포트폴리오의 장기 배당 방어주이자 보호 종목으로 소폭 수익이나 RSI 과열이 아닌 홀딩 관망 대상입니다. 현재 20일 이동평균선 부근에서 음봉 조정을 거치고 있으나, 장기 코어 자산으로서 배당 수령과 안전판 유지를 위해 매도 없이 보유를 지속해야 합니다.",
-        "checked_at": "2026-11-30 18:54:11",
+        "ai_score": 74,
+        "ai_action_tip": "현재 포지션 유지 및 장기 배당 방어주 관점 홀딩 관망",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [1:1 의견 분립 (안전 관망 채택)] (평균 74점 · 편차 17점 | Google:3.5-flash-lite(65점 관망), Groq:gpt-oss-120b(82점 매수))] 코카콜라(KO)는 토스증권 5대 퀀트 규칙의 장기 코어 보호 종목이자 포트폴리오 배당 안전판으로, 단기 RSI 과열(57.1)이나 소폭 상승을 이유로 매도하지 않습니다. 현재 20일 이동평균선을 상회하며 안정적인 단기 상승 추세를 보이고 있으므로, 추후 증시 조정 시 RSI가 40~50 아래로 내려올 때까지 배당 수령 및 홀딩 관망을 유지해야 합니다.",
+        "checked_at": "2026-11-30 23:03:37",
         "ai_models": [
           {
             "provider": "Google",
@@ -8979,11 +8979,11 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 60,
-            "decision": "관망"
+            "score": 82,
+            "decision": "매수"
           }
         ],
-        "consensus": "2:0 관망 우세",
+        "consensus": "1:1 의견 분립 (안전 관망 채택)",
         "auto_sell_protected": true,
         "manual_only_locked": false
       },
@@ -8997,13 +8997,13 @@
         "averagePurchasePrice": 34.3043,
         "profitLossRate": 3.98,
         "profitLossAmount": 10.9256,
-        "rsi": 57.1,
+        "rsi": 57.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 66,
-        "ai_action_tip": "현재 포지션 유지 및 장기 배당 방어주로서 배당금 수령 및 안전판 역할 유지",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [2:0 관망 우세] (평균 66점 · 편차 1점 | Google:3.5-flash-lite(65점 관망), Groq:gpt-oss-120b(66점 관망))] SCHD는 토스증권 5대 퀀트 규칙에 따른 장기 배당 방어주(보호 종목)로 단기 RSI 57.5 및 소폭 상승세 속에서 매도나 단기 차익실현 대상이 아닙니다. 현재 20일 이동평균선을 상회하며 단기 상승추세를 유지하고 있으므로, 추후 증시 조정으로 RSI가 하락할 때까지 홀딩 관망하며 포트폴리오의 안전판으로 유지해야 합니다.",
-        "checked_at": "2026-11-30 18:54:24",
+        "ai_score": 72,
+        "ai_action_tip": "현재 포지션 유지 및 장기 배당 재투자 관점의 홀딩 관망",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 교차검증 [1:1 의견 분립 (안전 관망 채택)] (평균 72점 · 편차 15점 | Google:3.5-flash-lite(65점 관망), Groq:gpt-oss-120b(80점 매수))] 본 종목은 포트폴리오의 배당 안전판(장기 코어 자산)으로 매도 금지 보호 종목에 해당합니다. 14일 RSI 57.2 및 20일선 상회 등 단기 상승추세를 보이고 있으나, 과열 구간이 아니므로 배당 수령 및 안전판 유지를 위해 홀딩을 지속합니다.",
+        "checked_at": "2026-11-30 23:03:50",
         "ai_models": [
           {
             "provider": "Google",
@@ -9014,11 +9014,11 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 66,
-            "decision": "관망"
+            "score": 80,
+            "decision": "매수"
           }
         ],
-        "consensus": "2:0 관망 우세",
+        "consensus": "1:1 의견 분립 (안전 관망 채택)",
         "auto_sell_protected": true,
         "manual_only_locked": false
       },
