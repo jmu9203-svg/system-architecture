@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-02 08:24:32",
+  "updated_at": "2026-12-02 08:32:55",
   "battery": "84% (⚡ 충전 중, 21.8°C)",
   "market_intel": {
-    "updated_at": "2026-12-01 08:30:19",
+    "updated_at": "2026-12-02 08:30:29",
     "fx_soxx_info": {
-      "usd_krw": "1,327.00",
+      "usd_krw": "1,329.00",
       "usd_krw_change": "0.00",
       "usd_krw_rate": "0.00",
-      "soxx_price": "$138.65",
-      "soxx_pct": "+0.54%",
-      "summary": "원/달러 환율: 1,327.00원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $138.65 (+0.54%)"
+      "soxx_price": "$143.4692",
+      "soxx_pct": "-0.96%",
+      "summary": "원/달러 환율: 1,329.00원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $143.4692 (-0.96%)"
     },
     "fred_macro": {
       "dgs10": {
-        "value": "4.94",
-        "date": "2026-11-27",
+        "value": "4.93",
+        "date": "2026-11-30",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": 0.17,
+        "chg_3m": 0.15,
         "trend_3m": "금리 횡보"
       },
       "dgs2": {
-        "value": "4.69",
-        "date": "2026-11-27",
+        "value": "4.74",
+        "date": "2026-11-30",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
@@ -34,7 +34,7 @@
       },
       "fedfunds": {
         "value": "3.88",
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "name": "연준 기준금리",
         "series_id": "FEDFUNDS"
       },
@@ -47,11 +47,11 @@
         "trend_3m": "환율 보합"
       },
       "macro_3m_regime": {
-        "dgs10_cur": 4.94,
-        "dgs10_date": "2026-11-27",
-        "dgs10_prev_3m": 4.77,
-        "dgs10_prev_date": "2026-09-03",
-        "dgs10_chg_3m": 0.17,
+        "dgs10_cur": 4.93,
+        "dgs10_date": "2026-11-30",
+        "dgs10_prev_3m": 4.78,
+        "dgs10_prev_date": "2026-09-04",
+        "dgs10_chg_3m": 0.15,
         "dgs10_trend": "금리 횡보",
         "rate_rising": false,
         "fx_cur": 1343.12,
@@ -61,12 +61,12 @@
         "fx_chg_3m_pct": -2.63,
         "fx_trend": "환율 보합",
         "fx_weak": false,
-        "macro_summary": "미10Y 4.94%(+0.17%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+        "macro_summary": "미10Y 4.93%(+0.15%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
       },
-      "summary": "미 국채10Y 4.94% | 연준 기준금리 3.88% | 장단기차 0.19%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 4.94%(+0.17%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+      "summary": "미 국채10Y 4.93% | 연준 기준금리 3.88% | 장단기차 0.19%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 4.93%(+0.15%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
     },
     "last_rotation": {
-      "rotated_at": "2026-12-01 08:30:19",
+      "rotated_at": "2026-12-02 08:30:29",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
@@ -131,21 +131,21 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "006400",
-          "name": "삼성SDI",
+          "code": "003670",
+          "name": "포스코퓨처엠",
+          "sector": "철강·에너지·소재",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "036930",
+          "name": "주성엔지니어링",
           "sector": "기타·분산섹터",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "005380",
-          "name": "현대차",
-          "sector": "자동차·모빌리티",
-          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
-        },
-        {
-          "code": "010170",
-          "name": "대한광통신",
-          "sector": "기타·분산섹터",
+          "code": "079550",
+          "name": "LIG디펜스앤에어로스페이스",
+          "sector": "전력망·중공업·방산",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
@@ -192,21 +192,29 @@
         }
       ],
       "dynamic_leaders": [],
-      "added": [
-        "KODEX CD금리액티브(합성)(459580)"
-      ],
+      "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적발표 일정은 없으며, 미 필라델피아 반도체 지수(SOXX)는 +0.54% 소폭 상승 마감했습니다. AI 투자 부담 및 유가 관련 노이즈 속에서 월가는 숨고르기 장세를 이어가고 있습니다.",
-    "us_official_calendar": [],
-    "kr_macro_summary": "원/달러 환율은 1,327.00원으로 보합세를 보이고 있으며, 코스피는 12월 첫 거래일 외국인 매수세와 5,200선 안착 여부가 핵심 관전 포인트입니다. 국내 주요 감시 종목들은 현재 공식 확정 IR 일정이 등록되지 않았습니다.",
-    "earnings_alert_level": "NORMAL",
+    "us_bigtech_summary": "나스닥 공식 어닝 캘린더에 따르면 다소 소강상태 속에서 2026-12-09 (D-7) 브로드컴(AVGO)의 실적 발표(월가 EPS 예상치 $3.45)가 대기 중이며, 미 필라델피아 반도체 지수(SOXX)는 -0.96% 하락 마감했습니다. AI 투자 부담과 거시경제 변동성으로 인해 기술주 전반의 신중한 접근이 요구됩니다.",
+    "us_official_calendar": [
+      {
+        "date": "2026-12-09",
+        "dday": 7,
+        "symbol": "AVGO",
+        "kr_name": "브로드컴",
+        "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
+        "eps_forecast": "$3.45",
+        "quarter": "Oct/2026"
+      }
+    ],
+    "kr_macro_summary": "원/달러 환율은 1,329.00원으로 보합세를 보이는 가운데, 코스피의 5,280선 등락 속 외국인 수급 방향성과 환율 변동성이 국내 증시의 핵심 변수로 작용하고 있습니다. 필라델피아 반도체 지수 하락 여파로 국내 대형 반도체주 및 기술주 진입 시 외인 수급과 공식 실적 모니터링이 필수적입니다.",
+    "earnings_alert_level": "CAUTION",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "임원 주식 소유 변동 공시가 접수되었으며, 장중 외국인 수급과 반도체 섹터 흐름을 연동하여 보수적으로 대응할 것",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료) 상태",
+        "memo": "최근 임원 지분 변동 및 100조 원대 영업이익 기대감이 상존하나, 미 반도체지수 약세 연동 여부를 확인하며 추격 매수를 자제하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -215,8 +223,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "풍문 또는 보도에 대한 해명 공시(미확정)가 있으므로 노이즈에 유의하며 메모리 반도체 현물가 추이를 주시할 것",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(조회공시 답변 부인 공시 발생)",
+        "memo": "HBM 모멘텀과 메모리 가격 상향 리포트가 유효하나 최근 풍문 관련 조회공시 등 노이즈가 있으므로 수급 안정화 후 진입하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -226,23 +234,19 @@
         "name": "현대차",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "대량보유 상황보고 완료 상태로, 본업 중심의 펀더멘털과 로보틱스 모멘텀의 단기 수급 유입 여부를 체크할 것",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "486,250"
+        "memo": "관계사인 기아의 3분기 실망감 및 연간 감익 우려가 반영될 수 있으므로 자동차 섹터 전반의 수급을 보며 보수적으로 대응하세요."
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "공식 IR 일정 미등록 상태로, 코스피 대형주 전반의 외국인 패시브 수급 방향성에 맞춰 탄력적으로 대응할 것"
+        "memo": "금리 환경과 환율 변동성에 따른 방어주 매력도를 체크하되, 시장 전반의 변동성 확대 시 분할 관점으로 접근하세요."
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "임원진 주식 소유 변동 공시가 완료되었으며 AI 신사업 관련 모멘텀과 기관 수급 밀집도를 확인 후 진입할 것",
+        "earnings_status": "📅 2026-12-01 기업설명회(IR) 안내공시 등록 완료",
+        "memo": "AI 관련 위협과 기회 공존 국면으로, IR 이후 기관 및 외국인 수급 유입 여부를 확인한 뒤 매매를 집행하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -252,7 +256,7 @@
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
         "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "환율 변동성 및 데이터센터 관련 전력기기 업황을 반영하여 분할 매수 관점으로 접근할 것",
+        "memo": "데이터센터 및 전력기기 패키지 공급 효과가 지속 부각되고 있으나, 지수 조정 시 눌림목 중심의 분할 매수를 고려하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -261,8 +265,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미 필라델피아 반도체 지수(+0.54%) 연동",
-        "memo": "미국 반도체 지수 반등세와 국내 메모리 대형주의 장중 수급 연동성을 체크하며 추격 매수를 자제할 것",
+        "earnings_status": "🇺🇸 미 필라델피아 반도체지수(-0.96%) 및 12/9 브로드컴 실적 대기 연동",
+        "memo": "미국 반도체 지수 하락세와 브로드컴 실적 대기 기간이 겹치므로 기술적 반등 시그널과 외인 매수세를 확인 후 비중을 조절하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -309,18 +313,26 @@
         "ir_date": null,
         "ir_dday": null
       },
-      "006400": {
-        "name": "삼성SDI",
+      "003670": {
+        "name": "포스코퓨처엠",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "767,136"
+        "consensus_target_price": "225,150"
       },
-      "010170": {
-        "name": "대한광통신",
+      "036930": {
+        "name": "주성엔지니어링",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "145,000"
+      },
+      "079550": {
+        "name": "LIG디펜스앤에어로스페이스",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "665,714"
       },
       "035720": {
         "name": "카카오",
@@ -341,7 +353,7 @@
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
-        "consensus_target_price": "155,583"
+        "consensus_target_price": "154,750"
       },
       "005490": {
         "name": "POSCO홀딩스",
@@ -8857,16 +8869,16 @@
         "name": "삼성전자"
       },
       {
-        "code": "006400",
-        "name": "삼성SDI"
+        "code": "003670",
+        "name": "포스코퓨처엠"
       },
       {
-        "code": "005380",
-        "name": "현대차"
+        "code": "036930",
+        "name": "주성엔지니어링"
       },
       {
-        "code": "010170",
-        "name": "대한광통신"
+        "code": "079550",
+        "name": "LIG디펜스앤에어로스페이스"
       },
       {
         "code": "035420",
@@ -8898,7 +8910,7 @@
       }
     ],
     "last_rotation": {
-      "rotated_at": "2026-12-01 08:30:19",
+      "rotated_at": "2026-12-02 08:30:29",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
@@ -9025,9 +9037,16 @@
       ],
       "dynamic_leaders": [],
       "added": [
-        "KODEX CD금리액티브(합성)(459580)"
+        "포스코퓨처엠(003670)",
+        "주성엔지니어링(036930)",
+        "LIG디펜스앤에어로스페이스(079550)"
       ],
-      "removed": []
+      "removed": [
+        "삼성SDI(006400:역배열(MA20<MA60))",
+        "현대차(005380:역배열(MA20<MA60))",
+        "대한광통신(010170:역배열(MA20<MA60))"
+      ],
+      "hybrid_rotated": true
     },
     "master_universe_size": 30,
     "kr_screener_pool_size": 100,
