@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 06:03:39",
+  "updated_at": "2026-12-02 06:15:22",
   "battery": "85% (⚡ 충전 중, 22.1°C)",
   "market_intel": {
     "updated_at": "2026-12-01 08:30:19",
@@ -359,15 +359,15 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-02 06:02:03",
-    "checked_ts": 1796158923,
+    "checked_at": "2026-12-02 06:13:46",
+    "checked_ts": 1796159626,
     "date": "2026-12-01",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 13,
-    "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 14,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 27,
+    "scheduler_heartbeat_sec_ago": 7,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2468037,
     "market_opened_today": false,
@@ -8435,44 +8435,44 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-01.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-01.jsonl",
-    "period": "2026-12-01 10:00:26 ~ 2026-12-01 14:31:00",
+    "file_name": "flight_log_2026_W44.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
+    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
     "commit_hash": "v2.0-live",
-    "total_events": 74,
+    "total_events": 29,
     "error_count": 0,
-    "warn_count": 1,
+    "warn_count": 28,
     "level_counts": {
-      "INFO": 73,
-      "WARN": 1
+      "INFO": 1,
+      "WARN": 28
     },
     "categories": {
-      "QUANT_FACTS": 72,
-      "TELEGRAM": 1,
-      "KIS_API": 1
+      "KIS_API": 2,
+      "QUANT_AUDITOR": 27
     },
     "top_errors": [],
     "top_code_locations": [],
-    "top_api_codes": [],
+    "top_api_codes": [
+      [
+        "HTTP_500",
+        1
+      ]
+    ],
     "thread_distribution": {
-      "Thread-155 (_worker)": 18,
-      "MainThread": 1,
-      "Thread-167 (_worker)": 18,
-      "Thread-3 (monitor)": 1,
-      "Thread-183 (_worker)": 18,
-      "Thread-191 (_worker)": 18
+      "Thread-2 (monitor)": 1,
+      "MainThread": 28
     },
     "stats": {
-      "api_throttles": 0,
-      "api_naver_fallbacks": 4,
+      "api_throttles": 1,
+      "api_naver_fallbacks": 3,
       "ai_429_retries": 0,
       "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 0,
+      "quant_overrides": 27,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 1
+      "telegram_delivery_fails": 0
     }
   },
   "master_plan": {
@@ -9162,10 +9162,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 0.340143,
-        "lastPrice": 299.95,
+        "lastPrice": 299.46,
         "averagePurchasePrice": 293.699999,
-        "profitLossRate": 2.12,
-        "profitLossAmount": 2.125893,
+        "profitLossRate": 1.96,
+        "profitLossAmount": 1.959223,
         "rsi": 53.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9197,10 +9197,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 94.13,
+        "lastPrice": 94.11,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 6.94,
-        "profitLossAmount": 24.44,
+        "profitLossRate": 6.91,
+        "profitLossAmount": 24.36,
         "rsi": 43.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9232,10 +9232,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.34,
+        "lastPrice": 35.35,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.01,
-        "profitLossAmount": 8.2856,
+        "profitLossRate": 3.04,
+        "profitLossAmount": 8.3656,
         "rsi": 53.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9326,7 +9326,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-01.jsonl",
+      "active_file": "flight_log_2026_W44.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
