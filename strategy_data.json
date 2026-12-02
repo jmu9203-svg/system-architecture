@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 23:21:26",
+  "updated_at": "2026-12-02 23:27:58",
   "battery": "85% (⚡ 충전 중, 24.0°C)",
   "market_intel": {
     "updated_at": "2026-12-02 08:30:29",
@@ -371,14 +371,14 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-02 23:20:00",
-    "checked_ts": 1796221200,
+    "checked_at": "2026-12-02 23:26:39",
+    "checked_ts": 1796221599,
     "date": "2026-12-02",
-    "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
+    "overall_status": "⚠️ 주의 항목 1건 감지 (한투 잔고 조회 일시 지연 (balance_ok=False - 서킷브레이커 오발동 방어 중))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 4,
-    "toss_strategy_monitor_sec_ago": 16,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 1,
     "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2466754,
@@ -393,11 +393,9 @@
     "kospi200_cur_price": 84135,
     "kospi200_return_pct": -4.27,
     "alpha_pct": 2.94,
-    "sector_map": {
-      "기타·분산섹터": 1073275
-    },
-    "sector_summary_str": "기타·분산섹터: 1,073,275원(시드대비 42.9%)",
-    "max_per_sector_krw": 986701,
+    "sector_map": {},
+    "sector_summary_str": "보유 섹터 없음 (현금 100%)",
+    "max_per_sector_krw": 1000000,
     "bought_today": [
       "TOSS:086280",
       "TOSS:041510"
@@ -410,13 +408,15 @@
     "circuit_breaker_reason": "",
     "battery_str": "85% (⚡ 충전 중, 24.0°C)",
     "battery_pct": 85,
-    "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
+    "api_status": "한투 API: 🔴 점검필요 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
-      "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
+      "⚠️ 한투 잔고 조회 일시 지연 (balance_ok=False - 서킷브레이커 오발동 방어 중)",
       "✅ 손절/익절 가드레일 누락 착오 0건"
     ],
-    "anomaly_count": 0,
-    "anomalies": [],
+    "anomaly_count": 1,
+    "anomalies": [
+      "한투 잔고 조회 일시 지연 (balance_ok=False - 서킷브레이커 오발동 방어 중)"
+    ],
     "last_battery_alert_ts": 1795450008.8607244,
     "last_anomaly_alert_ts": 0.0,
     "last_thread_alert_ts": 0.0
@@ -8644,23 +8644,47 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-02.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-02.jsonl",
-    "period": "2026-12-02 10:00:25 ~ 2026-12-02 19:41:01",
+    "period": "2026-12-02 10:00:25 ~ 2026-12-02 23:27:28",
     "commit_hash": "v2.0-live",
-    "total_events": 76,
-    "error_count": 0,
-    "warn_count": 3,
+    "total_events": 88,
+    "error_count": 1,
+    "warn_count": 14,
     "level_counts": {
       "INFO": 73,
-      "WARN": 3
+      "WARN": 14,
+      "ERROR": 1
     },
     "categories": {
       "QUANT_FACTS": 72,
       "TELEGRAM": 2,
-      "KIS_API": 1,
-      "AI_ENSEMBLE": 1
+      "KIS_API": 3,
+      "AI_ENSEMBLE": 1,
+      "TOSS_REC_FAIL_CLOSED": 10
     },
-    "top_errors": [],
-    "top_code_locations": [],
+    "top_errors": [
+      {
+        "ts": "2026-12-02 23:26:38",
+        "ver": "v2.0-live",
+        "thread": "Thread-2 (monitor)",
+        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
+        "lvl": "ERROR",
+        "cat": "KIS_API",
+        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
+        }
+      }
+    ],
+    "top_code_locations": [
+      [
+        "test_connection.py:438 in _issue_new_access_token_locked()",
+        1
+      ]
+    ],
     "top_api_codes": [],
     "thread_distribution": {
       "Thread-285 (_worker)": 18,
@@ -8669,7 +8693,8 @@
       "Thread-297 (_worker)": 18,
       "Thread-7 (_worker)": 18,
       "Thread-15 (_worker)": 18,
-      "ThreadPoolExecutor-4_0": 1
+      "ThreadPoolExecutor-4_0": 1,
+      "Thread-2 (monitor)": 12
     },
     "stats": {
       "api_throttles": 0,
@@ -8957,9 +8982,9 @@
     "frozen_reserve": 0,
     "buy_threshold": 75,
     "sell_threshold": 70,
-    "target_order_krw": 493350,
-    "max_per_stock_krw": 493350,
-    "max_per_sector_krw": 986701,
+    "target_order_krw": 500000,
+    "max_per_stock_krw": 500000,
+    "max_per_sector_krw": 1000000,
     "max_concurrent_positions": 4,
     "min_cash_cushion_pct": 20.0,
     "take_profit_pct": 5.0,
@@ -8969,7 +8994,7 @@
     "stop_loss_reentry_cooldown_days": 3,
     "daily_max_stop_loss_count": 2,
     "round_trip_cost_pct": 0.35,
-    "max_share_price_krw": 493350,
+    "max_share_price_krw": 500000,
     "auto_trade": true,
     "us_auto_trade": false,
     "schedule": "08:30 모닝 스크리너 v4·하이브리드 로테이션 → 정규장 KR 18종 10일 추세돌파(10:00·11:30·13:30·14:30 + 15분 스나이퍼 · Quant-Decides + AI Veto ±5점 · DART/거시 만기 오버레이) + 2분 고속 -4.0% 칼손절·트레일링 · 14:20+ MA20 이탈 청산 · 유휴현금 459580 파킹 (미국 직투 비활성)",
@@ -9329,11 +9354,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 0.340143,
-        "lastPrice": 298.66,
+        "lastPrice": 298.32,
         "averagePurchasePrice": 293.699999,
-        "profitLossRate": 1.68,
-        "profitLossAmount": 1.687109,
-        "rsi": 52.8,
+        "profitLossRate": 1.57,
+        "profitLossAmount": 1.57146,
+        "rsi": 52.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
@@ -9364,11 +9389,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 94.43,
+        "lastPrice": 94.44,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 7.28,
-        "profitLossAmount": 25.64,
-        "rsi": 45.6,
+        "profitLossRate": 7.29,
+        "profitLossAmount": 25.68,
+        "rsi": 45.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
@@ -9399,11 +9424,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.52,
+        "lastPrice": 35.5,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.54,
-        "profitLossAmount": 9.7256,
-        "rsi": 55.0,
+        "profitLossRate": 3.48,
+        "profitLossAmount": 9.5656,
+        "rsi": 54.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
