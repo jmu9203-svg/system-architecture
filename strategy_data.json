@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 06:04:02",
+  "updated_at": "2026-12-03 06:15:32",
   "battery": "85% (⚡ 충전 중, 22.9°C)",
   "market_intel": {
     "updated_at": "2026-12-02 08:30:29",
@@ -371,15 +371,15 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-03 06:02:42",
-    "checked_ts": 1796245362,
+    "checked_at": "2026-12-03 06:14:09",
+    "checked_ts": 1796246049,
     "date": "2026-12-02",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 22,
-    "scheduler_heartbeat_sec_ago": 23,
+    "main_bot_sec_ago": 3,
+    "toss_bot_sec_ago": 4,
+    "toss_strategy_monitor_sec_ago": 19,
+    "scheduler_heartbeat_sec_ago": 10,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2466754,
     "market_opened_today": false,
@@ -8642,223 +8642,44 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-02.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-02.jsonl",
-    "period": "2026-12-02 10:00:25 ~ 2026-12-03 03:00:38",
+    "file_name": "flight_log_2026_W44.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
+    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
     "commit_hash": "v2.0-live",
-    "total_events": 215,
-    "error_count": 16,
-    "warn_count": 125,
+    "total_events": 29,
+    "error_count": 0,
+    "warn_count": 28,
     "level_counts": {
-      "INFO": 74,
-      "WARN": 125,
-      "ERROR": 16
+      "INFO": 1,
+      "WARN": 28
     },
     "categories": {
-      "QUANT_FACTS": 72,
-      "TELEGRAM": 2,
-      "KIS_API": 29,
-      "AI_ENSEMBLE": 2,
-      "TOSS_REC_FAIL_CLOSED": 108,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 2
+      "KIS_API": 2,
+      "QUANT_AUDITOR": 27
     },
-    "top_errors": [
-      {
-        "ts": "2026-12-03 00:32:17",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 00:42:24",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 00:51:48",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 00:53:19",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:03:32",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:14:58",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:25:04",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:28:56",
-        "ver": "v2.0-live",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:438 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403, EGW00103, key=PSjg...z0UV(len=36)) -> 10분 쿨다운",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_code\":\"EGW00103\",\"error_description\":\"유효하지 않은 AppKey입니다.\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:36:30",
-        "ver": "v2.0-live",
-        "thread": "Thread-6 (_worker)",
-        "loc": "test_connection.py:448 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_description\":\"유효하지 않은 AppSecret입니다.\",\"error_code\":\"EGW00105\"}"
-        }
-      },
-      {
-        "ts": "2026-12-03 01:36:31",
-        "ver": "v2.0-live",
-        "thread": "Thread-6 (_worker)",
-        "loc": "test_connection.py:448 in _issue_new_access_token_locked()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "한투 REAL 토큰 발급 실패 (HTTP 403)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "response": "{\"error_description\":\"유효하지 않은 AppSecret입니다.\",\"error_code\":\"EGW00105\"}"
-        }
-      }
-    ],
-    "top_code_locations": [
+    "top_errors": [],
+    "top_code_locations": [],
+    "top_api_codes": [
       [
-        "test_connection.py:438 in _issue_new_access_token_locked()",
-        14
-      ],
-      [
-        "test_connection.py:448 in _issue_new_access_token_locked()",
-        2
+        "HTTP_500",
+        1
       ]
     ],
-    "top_api_codes": [],
     "thread_distribution": {
-      "Thread-285 (_worker)": 18,
-      "MainThread": 2,
-      "Thread-3 (monitor)": 1,
-      "Thread-297 (_worker)": 18,
-      "Thread-7 (_worker)": 18,
-      "Thread-15 (_worker)": 18,
-      "ThreadPoolExecutor-4_0": 1,
-      "Thread-2 (monitor)": 135,
-      "Thread-8 (_worker)": 1,
-      "Thread-6 (_worker)": 2,
-      "ThreadPoolExecutor-6_0": 1
+      "Thread-2 (monitor)": 1,
+      "MainThread": 28
     },
     "stats": {
-      "api_throttles": 0,
-      "api_naver_fallbacks": 6,
+      "api_throttles": 1,
+      "api_naver_fallbacks": 3,
       "ai_429_retries": 0,
       "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 0,
+      "quant_overrides": 27,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 2
+      "telegram_delivery_fails": 0
     }
   },
   "master_plan": {
@@ -9540,10 +9361,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 0.340143,
-        "lastPrice": 291.4,
+        "lastPrice": 291.36,
         "averagePurchasePrice": 293.699999,
-        "profitLossRate": -0.78,
-        "profitLossAmount": -0.782329,
+        "profitLossRate": -0.79,
+        "profitLossAmount": -0.795935,
         "rsi": 49.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9583,10 +9404,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 94.67,
+        "lastPrice": 94.7,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 7.55,
-        "profitLossAmount": 26.6,
+        "profitLossRate": 7.58,
+        "profitLossAmount": 26.72,
         "rsi": 46.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9626,10 +9447,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.61,
+        "lastPrice": 35.62,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.8,
-        "profitLossAmount": 10.4456,
+        "profitLossRate": 3.83,
+        "profitLossAmount": 10.5256,
         "rsi": 55.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9736,7 +9557,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-02.jsonl",
+      "active_file": "flight_log_2026_W44.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
