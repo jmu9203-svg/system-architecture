@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 06:15:32",
+  "updated_at": "2026-12-03 06:27:32",
   "battery": "85% (⚡ 충전 중, 22.9°C)",
   "market_intel": {
     "updated_at": "2026-12-02 08:30:29",
@@ -371,15 +371,15 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-03 06:14:09",
-    "checked_ts": 1796246049,
+    "checked_at": "2026-12-03 06:25:42",
+    "checked_ts": 1796246742,
     "date": "2026-12-02",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 4,
-    "toss_strategy_monitor_sec_ago": 19,
-    "scheduler_heartbeat_sec_ago": 10,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 1,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2466754,
     "market_opened_today": false,
@@ -9224,7 +9224,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": true,
-        "manual_only_locked": true
+        "manual_only_locked": true,
+        "quant_factors": {
+          "ma20": 191040.0,
+          "above_ma20": true,
+          "ma20_gap_pct": 0.5,
+          "ma60": 228780.0,
+          "ma20_above_ma60": false,
+          "atr_pct": 6.2,
+          "hard_stop_pct": -6.5,
+          "target_tp_pct": 10.5,
+          "vol_ratio_pct": null,
+          "rsi": 46.3,
+          "flow_short": "외 +105.8만 · 기 +50.6만",
+          "quant_score": 69,
+          "ai_catalyst_score": 2,
+          "ai_fatal_risk": false,
+          "is_protected": true,
+          "is_manual": true
+        }
       },
       {
         "symbol": "041510",
@@ -9267,7 +9285,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 88190.0,
+          "above_ma20": true,
+          "ma20_gap_pct": 11.5,
+          "ma60": 83465.0,
+          "ma20_above_ma60": true,
+          "atr_pct": 10.04,
+          "hard_stop_pct": -6.5,
+          "target_tp_pct": 10.5,
+          "vol_ratio_pct": null,
+          "rsi": 58.7,
+          "flow_short": "외 -3.7천 · 기 +7.0천",
+          "quant_score": 80,
+          "ai_catalyst_score": 2,
+          "ai_fatal_risk": false,
+          "is_protected": false,
+          "is_manual": false
+        }
       },
       {
         "symbol": "086280",
@@ -9310,7 +9346,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 200655.0,
+          "above_ma20": true,
+          "ma20_gap_pct": 2.4,
+          "ma60": 196191.67,
+          "ma20_above_ma60": true,
+          "atr_pct": 4.34,
+          "hard_stop_pct": -6.5,
+          "target_tp_pct": 10.5,
+          "vol_ratio_pct": null,
+          "rsi": 55.4,
+          "flow_short": "외 +5.7만 · 기 -1.3만",
+          "quant_score": 80,
+          "ai_catalyst_score": 2,
+          "ai_fatal_risk": false,
+          "is_protected": false,
+          "is_manual": false
+        }
       },
       {
         "symbol": "360750",
@@ -9353,7 +9407,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": true,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 24473.0,
+          "above_ma20": false,
+          "ma20_gap_pct": -0.8,
+          "ma60": 25246.05,
+          "ma20_above_ma60": false,
+          "atr_pct": 1.47,
+          "hard_stop_pct": -4.5,
+          "target_tp_pct": 6.0,
+          "vol_ratio_pct": null,
+          "rsi": 44.2,
+          "flow_short": "외 +13.4만 · 기 -77.3만",
+          "quant_score": 46,
+          "ai_catalyst_score": 0,
+          "ai_fatal_risk": false,
+          "is_protected": true,
+          "is_manual": false
+        }
       },
       {
         "symbol": "GOOGL",
@@ -9361,10 +9433,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 0.340143,
-        "lastPrice": 291.36,
+        "lastPrice": 291.12,
         "averagePurchasePrice": 293.699999,
-        "profitLossRate": -0.79,
-        "profitLossAmount": -0.795935,
+        "profitLossRate": -0.87,
+        "profitLossAmount": -0.877569,
         "rsi": 49.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9396,7 +9468,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
         "auto_sell_protected": false,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 285.01,
+          "above_ma20": true,
+          "ma20_gap_pct": 2.1,
+          "ma60": 318.55,
+          "ma20_above_ma60": false,
+          "atr_pct": 4.46,
+          "hard_stop_pct": -6.5,
+          "target_tp_pct": 10.5,
+          "vol_ratio_pct": null,
+          "rsi": 49.0,
+          "flow_short": "미국 증시 종목 (글로벌 ETF/배당·대",
+          "quant_score": 69,
+          "ai_catalyst_score": 1,
+          "ai_fatal_risk": false,
+          "is_protected": false,
+          "is_manual": false
+        }
       },
       {
         "symbol": "KO",
@@ -9404,10 +9494,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 94.7,
+        "lastPrice": 94.57,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 7.58,
-        "profitLossAmount": 26.72,
+        "profitLossRate": 7.44,
+        "profitLossAmount": 26.2,
         "rsi": 46.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9439,7 +9529,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": true,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 96.84,
+          "above_ma20": false,
+          "ma20_gap_pct": -2.3,
+          "ma60": 92.12,
+          "ma20_above_ma60": true,
+          "atr_pct": 1.86,
+          "hard_stop_pct": -5.5,
+          "target_tp_pct": 8.0,
+          "vol_ratio_pct": null,
+          "rsi": 46.3,
+          "flow_short": "미국 증시 종목 (글로벌 ETF/배당·대",
+          "quant_score": 62,
+          "ai_catalyst_score": 2,
+          "ai_fatal_risk": false,
+          "is_protected": true,
+          "is_manual": false
+        }
       },
       {
         "symbol": "SCHD",
@@ -9447,10 +9555,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.62,
+        "lastPrice": 35.63,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.83,
-        "profitLossAmount": 10.5256,
+        "profitLossRate": 3.86,
+        "profitLossAmount": 10.6056,
         "rsi": 55.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9482,7 +9590,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": true,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 35.35,
+          "above_ma20": true,
+          "ma20_gap_pct": 0.8,
+          "ma60": 34.43,
+          "ma20_above_ma60": true,
+          "atr_pct": 1.54,
+          "hard_stop_pct": -4.5,
+          "target_tp_pct": 6.0,
+          "vol_ratio_pct": null,
+          "rsi": 55.8,
+          "flow_short": "미국 증시 종목 (글로벌 ETF/배당·대",
+          "quant_score": 80,
+          "ai_catalyst_score": 2,
+          "ai_fatal_risk": false,
+          "is_protected": true,
+          "is_manual": false
+        }
       },
       {
         "symbol": "SGOV",
@@ -9525,7 +9651,25 @@
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": true,
-        "manual_only_locked": false
+        "manual_only_locked": false,
+        "quant_factors": {
+          "ma20": 100.56,
+          "above_ma20": false,
+          "ma20_gap_pct": -0.1,
+          "ma60": 100.57,
+          "ma20_above_ma60": false,
+          "atr_pct": 0.04,
+          "hard_stop_pct": -4.5,
+          "target_tp_pct": 6.0,
+          "vol_ratio_pct": null,
+          "rsi": 35.2,
+          "flow_short": "미국 증시 종목 (글로벌 ETF/배당·대",
+          "quant_score": 46,
+          "ai_catalyst_score": 0,
+          "ai_fatal_risk": false,
+          "is_protected": true,
+          "is_manual": false
+        }
       }
     ]
   },
