@@ -219,7 +219,7 @@
   <div class="header">
     <div class="title-group">
       <h1>시스템 &amp; 전략 백서 <span class="badge-tag">Blueprint</span></h1>
-      <p>AI 자율 매매 &amp; 토스 수동매매 아키텍처 실시간 규격 <span style="font-size:10px; color:#c4b5fd; background:rgba(139,92,246,0.2); padding:2px 6px; border-radius:6px; font-weight:700;">v2.6 최신</span></p>
+      <p>AI 자율 매매 &amp; 토스 v3.1 자율매매 아키텍처 실시간 규격 <span style="font-size:10px; color:#c4b5fd; background:rgba(139,92,246,0.2); padding:2px 6px; border-radius:6px; font-weight:700;">v3.1 최신</span></p>
     </div>
     <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -243,7 +243,7 @@
     <button class="pill-btn" id="pill-flight" onclick="openSingleSection('acc-flight')">✈️ 비행기 블랙박스</button>
     <button class="pill-btn" id="pill-tracks" onclick="openSingleSection('acc-tracks')">⚖️ 2대 운용축</button>
     <button class="pill-btn" id="pill-guards" onclick="openSingleSection('acc-guards')">🛡️ 5대 퀀트 가드</button>
-    <button class="pill-btn" id="pill-hardware" onclick="openSingleSection('acc-hardware')">🧠 3대 빅테크 AI</button>
+    <button class="pill-btn" id="pill-hardware" onclick="openSingleSection('acc-hardware')">🧠 2사 듀얼 AI</button>
     <button class="pill-btn" id="pill-research" onclick="openSingleSection('acc-research')">🌅 사전 리서치</button>
     <button class="pill-btn" id="pill-audit" onclick="openSingleSection('acc-audit')">🕵️ 팩트체크 감사표</button>
     <button class="pill-btn" id="pill-rotation" onclick="openSingleSection('acc-rotation')">🔄 30선 로테이션</button>
@@ -268,7 +268,7 @@
         <span class="accordion-icon">📡</span>
         <div>
           <div class="accordion-title">실시간 10대 API 통신망 &amp; 통합 관제 매트릭스</div>
-          <div class="accordion-sub">증권사 듀얼 API · 빅테크 3사 AI · 금감원 DART · 미 연준 FRED · 텔레그램 · 클라우드 실시간 상태</div>
+          <div class="accordion-sub">증권사 듀얼 API · 이종 2사 AI · 금감원 DART · 미 연준 FRED · 텔레그램 · 클라우드 실시간 상태</div>
         </div>
       </div>
       <div class="accordion-right">
@@ -644,7 +644,7 @@
         <span class="accordion-icon">🛡️</span>
         <div>
           <div class="accordion-title">5대 핵심 퀀트 리스크 관리 안전장치 &amp; 금융사 규격</div>
-          <div class="accordion-sub">코스피 레짐 · 14일 ATR 손익비 · 12초 미체결 분리 정정 · 실전 고수 디테일 &amp; 반절익절 · 제도권 4대 기관 규격</div>
+          <div class="accordion-sub">코스피 레짐 · 14일 ATR 손익비 · 12초 미체결 분리 정정 · 실전 고수 디테일 &amp; 전량 트레일링 · 제도권 4대 기관 규격</div>
         </div>
       </div>
       <div class="accordion-right">
@@ -690,14 +690,14 @@
       </div>
 
       <div class="guard-box" style="border-left: 3px solid var(--green);">
-        <div class="guard-title" style="color: var(--green);">4️⃣ 실전 고수 5대 디테일 지표 &amp; 50% 반절익절 트레일링 스탑</div>
+        <div class="guard-title" style="color: var(--green);">4️⃣ 실전 고수 5대 디테일 지표 &amp; 100% 전량 트레일링 스탑 (-2.5%p)</div>
         <p style="color: var(--text-sub); line-height: 1.5; margin-bottom: 4px;">
           기존 시세·일봉·수급 데이터에서 전업 트레이더들이 확인하는 5대 알짜 지표를 추출하여 가산점/감점 및 대시세 추종 익절에 반영합니다.
         </p>
         <div style="font-size: 11px; background: rgba(0,0,0,0.3); padding: 6px 8px; border-radius: 6px; line-height: 1.6;">
           • <b>📊 거래량 폭발 비율</b>: 20일 평균 거래량 대비 당일 거래량 비율(%)로 돌파 진위 감별<br>
           • <b>🌊 5일 누적 수급</b>: 최근 5거래일 누적 합계 및 외국인·기관 연속 매집 일수 추적<br>
-          • <b>🚀 50% 반절 익절 + 트레일링 스탑</b>: 2주 이상 보유 종목 목표가 도달 시 절반만 익절 후 나머지는 최고점 대비 -2.5%p 꺾일 때까지 대시세 추종
+          • <b>🚀 100% 전량 트레일링 스탑</b>: 목표 수익 구간 도달 후 최고점 대비 -2.5%p 이탈 시 100% 전량 수익 확정 (대시세 추종 및 수익 극대화)
         </div>
       </div>
 
@@ -728,7 +728,7 @@
   </div>
 
   <!-- ========================================================
-       ACCORDION SECTION 4: 4계층 하드웨어 & 미국 3대 빅테크 AI 앙상블
+       ACCORDION SECTION 4: 4계층 하드웨어 & 이종 2사 AI 앙상블
        ======================================================== -->
   <div class="accordion-item" id="acc-hardware">
     <div class="accordion-header" onclick="toggleAccordion('acc-hardware')">
@@ -740,7 +740,7 @@
         </div>
       </div>
       <div class="accordion-right">
-        <span class="accordion-badge" style="background: rgba(139, 92, 246, 0.2); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.4);">2:0 합의 · 7대 팩트</span>
+        <span class="accordion-badge" style="background: rgba(139, 92, 246, 0.2); color: #c4b5fd; border: 1px solid rgba(139, 92, 246, 0.4);">Quant-Decides · 2사 Veto</span>
         <span class="accordion-chevron">▾</span>
       </div>
     </div>
@@ -754,12 +754,12 @@
         <div class="arch-box">
           <div class="arch-icon">🧠</div>
           <div class="arch-name">초고속 2사 듀얼 앙상블 AI (Google + Groq)</div>
-          <div class="arch-desc">Google Gemini 3.5 Flash-Lite + Groq 120B(OpenAI GPT-OSS) 이종 2사 0.8초 병렬 질의 &amp; 2:0 만장일치 합의 (1:1 분립 시 즉시 안전 관망). 0.4초 Groq Qwen/20B 무중단 자동 백업 가드.</div>
+          <div class="arch-desc">Google Gemini 3.5 Flash-Lite + Groq 120B(OpenAI GPT-OSS) 이종 2사 0.8초 병렬 검증 · Quant-Decides 퀀트 최종판정 + 2사 AI 악재 거부권(Veto)·촉매 보정(±5점). 0.4초 Groq Qwen/20B 무중단 자동 백업 가드.</div>
         </div>
         <div class="arch-box">
           <div class="arch-icon">📡</div>
           <div class="arch-name">증권사 듀얼 Open API</div>
-          <div class="arch-desc">한국투자증권(주문/시세/잔고/수급) + 토스증권(WTS OAuth2 토큰/보유종목/수동주문) 공식 연동.</div>
+          <div class="arch-desc">한국투자증권(주문/시세/잔고/수급) + 토스증권(WTS OAuth2 토큰/보유종목/v3.1 자율매매·수동주문) 공식 연동.</div>
         </div>
         <div class="arch-box">
           <div class="arch-icon">💬</div>
@@ -768,7 +768,7 @@
         </div>
       </div>
 
-      <!-- 3대 AI 7대 실시간 입력 데이터 팩트 매트릭스 -->
+      <!-- 2사 AI 7대 실시간 입력 데이터 팩트 매트릭스 -->
       <div style="font-size: 13px; font-weight: 700; color: #c4b5fd; margin: 18px 0 6px; display: flex; align-items: center; gap: 6px;">
         <span>📊 초고속 2사 AI(Google·Groq)가 매매 판단에 분석하는 7대 실시간 데이터 팩트</span>
       </div>
@@ -839,12 +839,12 @@
         </div>
       </div>
 
-      <!-- AI 2사 만장일치 합의 룰 요약 박스 -->
+      <!-- Quant-Decides + 2사 AI 악재거부권 룰 요약 박스 -->
       <div style="background: rgba(139, 92, 246, 0.08); border: 1px solid rgba(139, 92, 246, 0.25); border-radius: 10px; padding: 10px 12px; margin-top: 10px; font-size: 11px; line-height: 1.6;">
-        <b style="color: #c4b5fd;">🗳️ 초고속 2사 듀얼 AI 앙상블 합의 및 최종 채점 룰:</b><br>
-        • <b>2:0 만장일치 합의</b>: Google Gemini 3.5와 Groq 120B <b>두 모델이 모두 찬성(2:0)</b>하고 가중 평균 점수가 <b>75점(약세장 82점) 이상</b>일 때만 매수 승인<br>
-        • <b>1:1 의견 분립 시 안전 관망</b>: 한 모델이라도 관망이거나 두 모델의 의견이 엇갈릴 경우 자본 보호 제1원칙에 따라 <b>즉시 안전 관망(HOLD)</b>으로 전환<br>
-        • <b>15점 편차 리스크 필터</b>: 두 모델 간 점수 차이가 15점 이상 벌어지면 시장 불확실성 경고와 함께 <b>관망(보유 유지)</b>으로 자동 완화
+        <b style="color: #c4b5fd;">⚡ Quant-Decides + 2사 AI 악재거부권(Veto)·촉매(±5점) 판정 룰:</b><br>
+        • <b>정량 최종판정 승인</b>: 파이썬 퀀트 정량 점수 + 2사 AI 촉매 보정(<code>-5 ~ +5점</code>)이 <b>75점(약세장 82점) 이상</b>이고 2사 AI 치명적 악재 거부권(Veto) 및 DART/뉴스 리스크 필터를 통과할 때만 매수 승인<br>
+        • <b>치명적 악재 거부권(Veto)</b>: Google Gemini 3.5·Groq 120B 중 한 모델이라도 분식회계·상장폐지·대규모 유상증자·실적 쇼크 등 치명적 악재를 감지하면 점수와 무관하게 <b>즉시 매수 차단</b><br>
+        • <b>정족수 2/2 안전 가드</b>: 두 AI 모델이 모두 정상 응답(2/2 정족수)하지 못하거나 5대 필수 입력 데이터가 누락되면 <b>Fail-Closed 안전 관망</b>으로 보호
       </div>
 
       <!-- 온디맨드 월가 5인 위원회 점검 아키텍처 박스 -->
@@ -964,7 +964,7 @@
         <span class="accordion-icon">⌨️</span>
         <div>
           <div class="accordion-title">텔레그램 간편 명령어 치트시트</div>
-          <div class="accordion-sub">한투 자율 봇 &amp; 토스 수동매매 비서 조작 명령어</div>
+          <div class="accordion-sub">한투 자율 봇 &amp; 토스 자율매매 비서 조작 명령어</div>
         </div>
       </div>
       <div class="accordion-right">
