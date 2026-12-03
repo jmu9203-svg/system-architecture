@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-04 08:22:06",
+  "updated_at": "2026-12-04 08:32:01",
   "battery": "84% (⚡ 충전 중, 22.4°C)",
   "market_intel": {
-    "updated_at": "2026-12-03 08:30:27",
+    "updated_at": "2026-12-04 08:30:21",
     "fx_soxx_info": {
-      "usd_krw": "1,328.00",
-      "usd_krw_change": "0.50",
-      "usd_krw_rate": "0.04",
-      "soxx_price": "$139.6593",
-      "soxx_pct": "-1.06%",
-      "summary": "원/달러 환율: 1,328.00원 (전일대비 0.50원 / 0.04%) | 미 필라델피아 반도체(SOXX): $139.6593 (-1.06%)"
+      "usd_krw": "1,320.50",
+      "usd_krw_change": "-0.50",
+      "usd_krw_rate": "-0.04",
+      "soxx_price": "$146.9201",
+      "soxx_pct": "-0.24%",
+      "summary": "원/달러 환율: 1,320.50원 (전일대비 -0.50원 / -0.04%) | 미 필라델피아 반도체(SOXX): $146.9201 (-0.24%)"
     },
     "fred_macro": {
       "dgs10": {
-        "value": "5.06",
-        "date": "2026-12-01",
+        "value": "5.07",
+        "date": "2026-12-02",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": 0.28,
+        "chg_3m": 0.27,
         "trend_3m": "금리 오르는 중"
       },
       "dgs2": {
-        "value": "4.84",
-        "date": "2026-12-01",
+        "value": "4.86",
+        "date": "2026-12-02",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
       "t10y2y": {
-        "value": "0.21",
-        "date": "2026-12-02",
+        "value": "0.22",
+        "date": "2026-12-03",
         "name": "장단기 금리차(10Y-2Y)",
         "series_id": "T10Y2Y"
       },
@@ -47,11 +47,11 @@
         "trend_3m": "환율 보합"
       },
       "macro_3m_regime": {
-        "dgs10_cur": 5.06,
-        "dgs10_date": "2026-12-01",
-        "dgs10_prev_3m": 4.78,
-        "dgs10_prev_date": "2026-09-04",
-        "dgs10_chg_3m": 0.28,
+        "dgs10_cur": 5.07,
+        "dgs10_date": "2026-12-02",
+        "dgs10_prev_3m": 4.8,
+        "dgs10_prev_date": "2026-09-08",
+        "dgs10_chg_3m": 0.27,
         "dgs10_trend": "금리 오르는 중",
         "rate_rising": true,
         "fx_cur": 1343.12,
@@ -61,12 +61,12 @@
         "fx_chg_3m_pct": -2.63,
         "fx_trend": "환율 보합",
         "fx_weak": false,
-        "macro_summary": "미10Y 5.06%(+0.28%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+        "macro_summary": "미10Y 5.07%(+0.27%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
       },
-      "summary": "미 국채10Y 5.06% | 연준 기준금리 3.88% | 장단기차 0.21%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 5.06%(+0.28%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+      "summary": "미 국채10Y 5.07% | 연준 기준금리 3.88% | 장단기차 0.22%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 5.07%(+0.27%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
     },
     "last_rotation": {
-      "rotated_at": "2026-12-03 08:30:27",
+      "rotated_at": "2026-12-04 08:30:21",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
@@ -131,8 +131,8 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "041510",
-          "name": "에스엠",
+          "code": "030530",
+          "name": "원익홀딩스",
           "sector": "기타·분산섹터",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
@@ -143,14 +143,14 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "105560",
-          "name": "KB금융",
-          "sector": "금융·밸류업지주",
+          "code": "041510",
+          "name": "에스엠",
+          "sector": "기타·분산섹터",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "035420",
-          "name": "NAVER",
+          "code": "068270",
+          "name": "셀트리온",
           "sector": "플랫폼·바이오",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
@@ -173,9 +173,9 @@
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
-          "code": "267260",
-          "name": "HD현대일렉트릭",
-          "sector": "전력망·중공업·방산",
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "sector": "반도체·IT하드웨어",
           "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
         },
         {
@@ -197,11 +197,11 @@
       ],
       "removed": []
     },
-    "us_bigtech_summary": "나스닥 공식 브로드컴(AVGO) 실적발표가 2026년 12월 9일(D-6)로 예정된 가운데, 월가 EPS 예상치는 $3.45로 집계되었습니다. 필라델피아 반도체 지수(-1.06%) 하락 및 AI 투자 부담 여파로 시장 변동성에 주의가 요구됩니다.",
+    "us_bigtech_summary": "2026년 12월 9일(D-5) 브로드컴(AVGO)의 공식 실적발표가 예정되어 있으며 월가 EPS 예상치는 $3.45입니다. 필라델피아 반도체 지수(-0.24%) 소폭 하락 속에서 AI 투자 부담과 빅테크 실적 기대감이 교차하고 있습니다.",
     "us_official_calendar": [
       {
         "date": "2026-12-09",
-        "dday": 6,
+        "dday": 5,
         "symbol": "AVGO",
         "kr_name": "브로드컴",
         "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
@@ -209,14 +209,14 @@
         "quarter": "Oct/2026"
       }
     ],
-    "kr_macro_summary": "원/달러 환율이 1,328.00원으로 안정세를 보이는 반면, 미 반도체 지수 약세와 외국인 수급 변동성이 코스피 상방 압력을 제한하고 있습니다. 주요 대기업들은 공식 IR 일정이 미등록(발표 완료) 상태이나 SK하이닉스의 조회공시 답변 등 개별 이슈 대응이 필요합니다.",
-    "earnings_alert_level": "CAUTION",
+    "kr_macro_summary": "원/달러 환율은 1,320.50원으로 안정세를 보이는 가운데, 코스피 5,500선 회복 흐름 속에서 외국인 수급과 삼성전자·SK하이닉스의 내년 영업이익 1,000조 돌파 전망이 시장을 주도하고 있습니다.",
+    "earnings_alert_level": "NORMAL",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "증권사 평균 목표주가 458,182원 참고, 임원 지분 변동 공시 및 반도체 업황 모멘텀 주시하며 분할 매수 접근",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "내년 영업이익 1,000조 전망 및 임원 지분 변동 공시 주시하며 외인 순매수 유입 시 분할 매수",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -225,8 +225,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "최근 조회공시(풍문 또는 보도) 부인 답변 공시가 발생했으므로, 루머에 따른 단기 변동성 회피 및 수급 안정화 후 진입",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "HBM 수요 호조 및 실적 상향 리포트 반영 중이므로 장중 변동성 활용한 저점 매수",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -235,44 +235,32 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "자동차 섹터 전반의 3분기 실적 우려 및 기아 어닝 쇼크 여파가 남아있으므로 보수적 관점 유지"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "계열사 기아 어닝 쇼크 여파 고려하여 환율 및 자동차 섹터 수급 확인 후 보수적 접근"
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_Status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "대표이사 변경 및 조건부자본증권 발행 등 DART 공시 주시, 금융주 중 탄탄한 실적 체력 바탕으로 눌림목 매수 유효",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "219,380"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "지수 방어력과 인컴 투자 심리 연동하여 코스피 고점 부근 횡보 시 포트폴리오 헤지용 분할 대응"
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(IR 개최 안내 공시 완료)",
-        "memo": "AI 서비스 관련 기대감과 위협 공존 구간으로, 기관 및 외국인 수급 방향성 확인 후 대응",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "292,048"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "AI 서비스 모멘텀과 플랫폼 성장성 가시화 여부 확인 전까지 추격 매수 자제"
       },
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "데이터센터 및 전력기기 모멘텀 유효하나, 증권가 마진 약화 리포트 참고하여 지지선 확인 후 접근",
-        "official_ir_schedule": "향후 공식 IR 일정 미등록",
-        "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "837,889"
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(D산정 불가)",
+        "memo": "글로벌 전력 인프라 투자 사이클 및 수주 모멘텀 지속 여부 체크 후 트레이딩"
       },
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미 필라델피아 반도체 지수(-1.06%) 및 브로드컴 D-6 일정 연동",
-        "memo": "미국 반도체 약세 흐름이 국내 소부장 섹터에 미치는 영향을 모니터링하며 추격 매수 자제",
+        "earnings_status": "미국 브로드컴(12/9) 및 국내 반도체 대형주 실적 일정 연동",
+        "memo": "12월 9일 브로드컴 실적 발표 전까지 SOXX 지수와 연동하여 분할 매집 관점 유지",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -319,12 +307,11 @@
         "ir_date": null,
         "ir_dday": null
       },
-      "041510": {
-        "name": "에스엠",
+      "030530": {
+        "name": "원익홀딩스",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null,
-        "consensus_target_price": "112,571"
+        "ir_dday": null
       },
       "086280": {
         "name": "현대글로비스",
@@ -332,6 +319,20 @@
         "ir_date": null,
         "ir_dday": null,
         "consensus_target_price": "308,278"
+      },
+      "041510": {
+        "name": "에스엠",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "114,000"
+      },
+      "068270": {
+        "name": "셀트리온",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "297,500"
       },
       "035720": {
         "name": "카카오",
@@ -353,6 +354,13 @@
         "ir_date": null,
         "ir_dday": null,
         "consensus_target_price": "154,750"
+      },
+      "018260": {
+        "name": "삼성에스디에스",
+        "official_ir_schedule": "향후 공식 IR 일정 미등록",
+        "ir_date": null,
+        "ir_dday": null,
+        "consensus_target_price": "285,200"
       },
       "005490": {
         "name": "POSCO홀딩스",
@@ -8552,41 +8560,55 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026_W44.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
-    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
-    "commit_hash": "v2.0-live",
-    "total_events": 29,
+    "file_name": "flight_log_2026-12-04.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-04.jsonl",
+    "period": "2026-12-04 08:30:19 ~ 2026-12-04 08:30:21",
+    "commit_hash": "ota-7dc878d",
+    "total_events": 3,
     "error_count": 0,
-    "warn_count": 28,
+    "warn_count": 0,
     "level_counts": {
-      "INFO": 1,
-      "WARN": 28
+      "INFO": 3
     },
     "categories": {
-      "KIS_API": 2,
-      "QUANT_AUDITOR": 27
+      "CHECKPOINT": 3
     },
-    "checkpoints": {},
+    "checkpoints": {
+      "QUANT_SCREENER_KR": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-04 08:30:19",
+        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 88종 -> 통과 4종 (['068270', '018260', '041510', '086280'])"
+      },
+      "QUANT_SCREENER_US": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-04 08:30:21",
+        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['PG', 'SCHD', 'V', 'TSLA', 'WMT']"
+      },
+      "KIS_ROTATION": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-04 08:30:21",
+        "last_summary": "[KIS_ROTATION] OK: 로테이션 완료 (교체 0건 / 편입=[] / 제외=[])"
+      }
+    },
     "top_errors": [],
     "top_code_locations": [],
-    "top_api_codes": [
-      [
-        "HTTP_500",
-        1
-      ]
-    ],
+    "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 1,
-      "MainThread": 28
+      "Thread-83 (_worker)": 3
     },
     "stats": {
-      "api_throttles": 1,
-      "api_naver_fallbacks": 3,
+      "api_throttles": 0,
+      "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
       "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 27,
+      "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
@@ -9032,49 +9054,143 @@
       {
         "code": "005490",
         "name": "POSCO홀딩스"
+      },
+      {
+        "code": "459580",
+        "name": "KODEX CD금리액티브(합성)"
       }
     ],
     "last_rotation": {
-      "rotated_at": "2026-12-03 10:58:16",
+      "rotated_at": "2026-12-04 08:30:21",
       "locked": true,
       "strategy_mode": "S2_BREAKOUT_MA10",
       "holdings_only_fixed": true,
       "scoring_version": 2,
-      "universe_size": 18,
-      "screener_pool_size": 18,
+      "universe_size": 19,
+      "screener_pool_size": 19,
       "screener_picked": [],
-      "watch_size": 18,
-      "core_stocks": [],
+      "watch_size": 19,
+      "core_stocks": [
+        {
+          "code": "465580",
+          "name": "ACE 미국빅테크TOP7 Plus",
+          "sector": "미국증시·글로벌빅테크",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "381170",
+          "name": "TIGER 미국테크TOP10 INDXX",
+          "sector": "미국증시·글로벌빅테크",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "360750",
+          "name": "TIGER 미국S&P500",
+          "sector": "미국증시·글로벌빅테크",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "458730",
+          "name": "TIGER 미국배당다우존스",
+          "sector": "미국증시·글로벌빅테크",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "069500",
+          "name": "KODEX 200",
+          "sector": "기타·분산섹터",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "091160",
+          "name": "KODEX 반도체",
+          "sector": "반도체·IT하드웨어",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "305720",
+          "name": "KODEX 2차전지산업",
+          "sector": "플랫폼·바이오",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "102110",
+          "name": "TIGER 200",
+          "sector": "기타·분산섹터",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "005930",
+          "name": "삼성전자",
+          "sector": "반도체·IT하드웨어",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "030530",
+          "name": "원익홀딩스",
+          "sector": "기타·분산섹터",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "086280",
+          "name": "현대글로비스",
+          "sector": "항공·운송·물류",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "041510",
+          "name": "에스엠",
+          "sector": "기타·분산섹터",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "068270",
+          "name": "셀트리온",
+          "sector": "플랫폼·바이오",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "035720",
+          "name": "카카오",
+          "sector": "플랫폼·바이오",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "066570",
+          "name": "LG전자",
+          "sector": "반도체·IT하드웨어",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "000270",
+          "name": "기아",
+          "sector": "자동차·모빌리티",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "sector": "반도체·IT하드웨어",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "005490",
+          "name": "POSCO홀딩스",
+          "sector": "철강·에너지·소재",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        },
+        {
+          "code": "459580",
+          "name": "KODEX CD금리액티브(합성)",
+          "sector": "기타·분산섹터",
+          "role": "안 A (KR_UNIFIED 18종 고정 바스켓)"
+        }
+      ],
       "dynamic_leaders": [],
       "added": [
-        "삼성에스디에스(018260)",
-        "원익홀딩스(030530)",
-        "현대글로비스(086280)",
-        "에스엠(041510)",
-        "셀트리온(068270)"
+        "KODEX CD금리액티브(합성)(459580)"
       ],
-      "removed": [
-        "HD현대일렉트릭(267260:단가초과)",
-        "메리츠금융지주(138040:역배열(MA20<MA60))",
-        "현대차(005380:역배열(MA20<MA60))",
-        "KB금융(105560:역배열(MA20<MA60))",
-        "NAVER(035420:역배열(MA20<MA60))"
-      ],
-      "hybrid_rotated": true,
-      "added_codes": [
-        "018260",
-        "030530",
-        "086280",
-        "041510",
-        "068270"
-      ],
-      "rotated_codes": [
-        "018260",
-        "030530",
-        "041510",
-        "068270",
-        "086280"
-      ]
+      "removed": []
     },
     "master_universe_size": 30,
     "kr_screener_pool_size": 100,
@@ -10155,7 +10271,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026_W44.jsonl",
+      "active_file": "flight_log_2026-12-04.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
