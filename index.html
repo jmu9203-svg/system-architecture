@@ -203,14 +203,18 @@
     /* Footer */
     .footer { text-align: center; color: var(--text-sub); font-size: 11px; padding: 20px 0 10px 0; border-top: 1px solid var(--card-border); margin-top: 16px; }
     .footer-detail { display: flex; justify-content: center; gap: 10px; margin-top: 4px; }
+    .kis-monthly-only { display: none; }
+    body.kis-monthly .kis-monthly-only { display: block; }
+    body.kis-monthly .kis-legacy-only,
+    body.kis-monthly #acc-rotation, body.kis-monthly #pill-rotation { display: none; }
   </style>
 </head>
 <body>
 
   <!-- Top Family Navigation (4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 단기</a>
-    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 중장기</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 계좌</a>
+    <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 스윙</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item active">🧠 전략 백서</a>
   </div>
@@ -520,7 +524,7 @@
         <span class="accordion-icon">⚖️</span>
         <div>
           <div class="accordion-title">2대 운용 축 (한투 실전 자율운용 vs 토스 PB 실전비서)</div>
-          <div class="accordion-sub">오토파일럿 (국내 4회: 10:00·11:30·13:30·14:30 + 미국 3회: 23:35·01:30·05:30) vs 대화형 스마트 2중 확인 주문 체계</div>
+          <div class="accordion-sub">계좌별 운용 자산, 예산과 자동매매 설정</div>
         </div>
       </div>
       <div class="accordion-right">
@@ -531,7 +535,16 @@
     <div class="accordion-content">
       <div class="track-grid">
         <!-- Track 1: KIS -->
-        <div class="track-card track-kis">
+        <div class="track-card track-kis kis-monthly-only">
+          <h3 class="track-header">한투 월간 ETF 자산배분</h3>
+          <div class="param-row"><span class="param-label">운용한도</span><span class="param-val" id="monthlyBudget"></span></div>
+          <div class="param-row"><span class="param-label">현금 하한</span><span class="param-val" id="monthlyCashRule"></span></div>
+          <div class="param-row"><span class="param-label">리밸런싱</span><span class="param-val">매월 첫 국내 거래일부터 매도 체결 확인 후 매수</span></div>
+          <div class="watch-grid" id="monthlyBasket"></div>
+          <div class="param-row"><span class="param-label">잔고 기준</span><span class="param-val" id="monthlyBalanceAsOf"></span></div>
+          <div class="param-val" id="monthlyOrderStatus" style="white-space:pre-line;"></div>
+        </div>
+        <div class="track-card track-kis kis-legacy-only">
           <div class="track-header">
             <span style="font-size: 16px;">🟢</span>
             <div>
@@ -973,7 +986,7 @@
       </div>
     </div>
     <div class="accordion-content" style="font-size: 12px; line-height: 1.8;">
-      <div>• <code style="color: var(--gold); font-weight: 700;">/report</code> : 한투 실전 계좌(국내+미국) AI 분석 &amp; 자율 매매 리포트</div>
+      <div>• <code style="color: var(--gold); font-weight: 700;">/report</code> : 한투 계좌 운용 현황</div>
           <div>• <code style="color: var(--gold); font-weight: 700;">/sync</code> (또는 <code style="color: var(--gold); font-weight: 700;">/site</code>, <code style="color: var(--gold); font-weight: 700;">사이트</code>, <code style="color: var(--gold); font-weight: 700;">동기화</code>) : 4대 대시보드 실시간 잔고 원클릭 초고속 동기화</div>
       <div>• <code style="color: #38bdf8; font-weight: 700;">/toss</code> (또는 <code>리포트</code>) : 토스 실전 계좌 전 종목 AI 타점 진단 &amp; 예수금 브리핑</div>
       <div>• <code style="color: #38bdf8; font-weight: 700;">/toss_auto [on/off]</code> (또는 <code>/토스자율</code>) : ⚡ <b>토스증권 100% 완전 자율 매매 모드(옵션 B) ON/OFF 원격 전환 &amp; 상태 확인</b></div>
@@ -987,7 +1000,7 @@
       <div>• <code style="color: #818cf8; font-weight: 700;">/friction [종목] [수량]</code> (또는 <code>/수수료</code>) : 🛡️ 실시간 매도가능수량 및 제세공과금·수수료 사전 계산</div>
       <div>• <code style="color: #38bdf8; font-weight: 700;">/screen</code> (또는 <code>/스크리너</code>) : 🔍 코스피/코스닥 20일선 지지 + Wilder RSI 눌림목 퀀트 발굴</div>
       <div>• <code style="color: #a78bfa; font-weight: 700;">/backtest</code> (또는 <code>/백테스트</code>) : 📊 5개년 누적 성과 백테스트 실행 및 CAGR/MDD/샤프지수 리포트</div>
-      <div>• <code style="color: #38bdf8; font-weight: 700;">/rotate</code> (또는 <code>주도주</code>) : 한·미 우량주·미국ETF 30선 실시간 수급 스캔 &amp; 감시종목 자동 교체</div>
+      <div class="kis-legacy-only">• <code style="color: #38bdf8; font-weight: 700;">/rotate</code> (또는 <code>주도주</code>) : 한·미 우량주·미국ETF 30선 실시간 수급 스캔 &amp; 감시종목 자동 교체</div>
       <div>• <code style="color: #fb7185; font-weight: 700;">/audit</code> (또는 <code>검증</code>) : 5대 입력 팩트 vs 파이썬 정량 점수 vs AI 점수 1:1 대조 감사표</div>
       <div>• <code style="color: #34d399; font-weight: 700;">/committee [종목]</code> (또는 <code>/위원회</code>, <code>/5인</code>) : 🏛️ <b>무료 4분기+ 실측 재무 기반 월가 전설 5인 독립 점검 &amp; 비중 산출</b></div>
       <div>• <code style="color: #34d399; font-weight: 700;">/research</code> : 휴장시간 미국 빅테크 &amp; 종목별 실적발표(어닝) 사전 리서치 즉시 실행</div>
@@ -1253,6 +1266,22 @@
 
       // KIS 트랙
       const kis = d.kis_system || {};
+      const monthly = kis.strategy_mode === 'monthly_low_volatility';
+      document.body.classList.toggle('kis-monthly', monthly);
+      if (monthly) {
+        document.getElementById('monthlyBudget').textContent = Number(kis.budget_limit).toLocaleString() + '원';
+        document.getElementById('monthlyCashRule').textContent = kis.cash_rule;
+        document.getElementById('monthlyOrderStatus').textContent = kis.order_status;
+        document.getElementById('monthlyBalanceAsOf').textContent = kis.balance_as_of || '확인 대기';
+        const tags = (kis.watch_basket || []).map(item => {
+          const tag = document.createElement('div');
+          tag.className = 'watch-tag';
+          const qty = item.qty == null ? '수량 확인 대기' : Number(item.qty).toLocaleString() + '주 보유';
+          tag.textContent = item.name + ' (' + item.code + ') · ' + item.role + ' · ' + qty;
+          return tag;
+        });
+        document.getElementById('monthlyBasket').replaceChildren(...tags);
+      }
       document.getElementById('kisAutoTrade').textContent = kis.auto_trade ? '자율 매매 활성 (ON)' : '매매 중단 (OFF)';
       document.getElementById('kisBudget').textContent = (kis.budget_limit || 2500000).toLocaleString() + '원';
       document.getElementById('kisBuyTh').textContent = (kis.buy_threshold || 75) + '점 이상';
