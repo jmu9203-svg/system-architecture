@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 07:09:04",
-  "battery": "36% (🔋 배터리 사용 중, 21.8°C)",
+  "updated_at": "2026-12-05 07:20:16",
+  "battery": "35% (🔋 배터리 사용 중, 21.8°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
     "fx_soxx_info": {
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 07:08:01",
-    "checked_ts": 1796422081,
+    "checked_at": "2026-12-05 07:19:12",
+    "checked_ts": 1796422752,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 10,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 28,
-    "scheduler_heartbeat_sec_ago": 13,
+    "main_bot_sec_ago": 4,
+    "toss_bot_sec_ago": 12,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 9,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -416,8 +416,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "36% (🔋 배터리 사용 중, 21.8°C)",
-    "battery_pct": 36,
+    "battery_str": "35% (🔋 배터리 사용 중, 21.8°C)",
+    "battery_pct": 35,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8700,23 +8700,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 07:08:25",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 07:19:37",
     "commit_hash": "ota-270be14",
-    "total_events": 6,
+    "total_events": 7,
     "error_count": 0,
-    "warn_count": 6,
+    "warn_count": 7,
     "level_counts": {
-      "WARN": 6
+      "WARN": 7
     },
     "categories": {
-      "KIS_API": 6
+      "KIS_API": 7
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 6
+      "Thread-2 (monitor)": 7
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9008,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 07:08:01"
+    "balance_as_of": "2026-12-05 07:19:12"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9351,10 +9351,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 449.86,
+        "lastPrice": 450.01,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -5.32,
-        "profitLossAmount": -25.32,
+        "profitLossRate": -5.29,
+        "profitLossAmount": -25.17,
         "rsi": 27.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9422,10 +9422,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 285.15,
+        "lastPrice": 285.03,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -2.57,
-        "profitLossAmount": -15.083029,
+        "profitLossRate": -2.61,
+        "profitLossAmount": -15.323029,
         "rsi": 45.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9461,7 +9461,7 @@
         "quant_factors": {
           "ma20": 285.28,
           "above_ma20": false,
-          "ma20_gap_pct": -0.0,
+          "ma20_gap_pct": -0.1,
           "ma60": 317.11,
           "ma20_above_ma60": false,
           "rsi": 45.5,
@@ -9613,7 +9613,7 @@
           "atr_pct": 2.35,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 104.0,
+          "vol_ratio_pct": 108.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": -2.5,
@@ -9635,10 +9635,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 95.68,
+        "lastPrice": 95.5,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 8.7,
-        "profitLossAmount": 30.64,
+        "profitLossRate": 8.49,
+        "profitLossAmount": 29.92,
         "rsi": 51.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9674,7 +9674,7 @@
         "quant_factors": {
           "ma20": 96.79,
           "above_ma20": false,
-          "ma20_gap_pct": -1.1,
+          "ma20_gap_pct": -1.3,
           "ma60": 92.37,
           "ma20_above_ma60": true,
           "rsi": 51.1,
@@ -9706,10 +9706,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 206.3,
+        "lastPrice": 206.49,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": 1.17,
-        "profitLossAmount": 2.4,
+        "profitLossRate": 1.27,
+        "profitLossAmount": 2.59,
         "rsi": 63.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9745,7 +9745,7 @@
         "quant_factors": {
           "ma20": 197.89,
           "above_ma20": true,
-          "ma20_gap_pct": 4.2,
+          "ma20_gap_pct": 4.3,
           "ma60": 193.64,
           "ma20_above_ma60": true,
           "rsi": 63.8,
@@ -9777,10 +9777,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.73,
+        "lastPrice": 35.74,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 4.15,
-        "profitLossAmount": 11.4056,
+        "profitLossRate": 4.18,
+        "profitLossAmount": 11.4856,
         "rsi": 57.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9816,7 +9816,7 @@
         "quant_factors": {
           "ma20": 35.33,
           "above_ma20": true,
-          "ma20_gap_pct": 1.1,
+          "ma20_gap_pct": 1.2,
           "ma60": 34.48,
           "ma20_above_ma60": true,
           "rsi": 57.0,
