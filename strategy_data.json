@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 08:38:53",
+  "updated_at": "2026-12-05 08:50:30",
   "battery": "32% (🔋 배터리 사용 중, 21.5°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 08:37:47",
-    "checked_ts": 1796427467,
+    "checked_at": "2026-12-05 08:49:00",
+    "checked_ts": 1796428140,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 13,
-    "scheduler_heartbeat_sec_ago": 23,
+    "main_bot_sec_ago": 0,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 26,
+    "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,23 +8700,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 08:38:12",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 08:49:16",
     "commit_hash": "ota-270be14",
-    "total_events": 14,
+    "total_events": 15,
     "error_count": 0,
-    "warn_count": 14,
+    "warn_count": 15,
     "level_counts": {
-      "WARN": 14
+      "WARN": 15
     },
     "categories": {
-      "KIS_API": 14
+      "KIS_API": 15
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 14
+      "Thread-2 (monitor)": 15
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9008,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 08:37:47"
+    "balance_as_of": "2026-12-05 08:49:01"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9076,8 +9076,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 74,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Groq:gpt-oss-20b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+4))] 삼성E&A가 3.6조 수주와 신용등급 AA-를 획득해 실적·신용 호재가 강력하다. 단기적으로는 외인 순매수와 상승 추세가 유지되지만, 외국인 순매도와 기관 매도 압력이 존재해 단기 리스크가 다소 존재한다.",
-        "checked_at": "2026-12-05 04:39:16",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+5))] 신용등급 AA- 회복과 3.6조원 규모 수주 소식이 투자심리를 크게 끌어올리고 있어 단기 상승 모멘텀이 강화되었습니다. 다만 환율·금리 변동성 및 반도체 지수 약세가 단기 변동성을 야기할 수 있습니다.",
+        "checked_at": "2026-12-05 08:49:15",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 4,
@@ -9086,14 +9086,14 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 87,
+            "score": 90,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 4
+            "catalyst_score": 5
           },
           {
             "provider": "Groq",
-            "model": "Groq 20B",
+            "model": "Groq 120B",
             "score": 84,
             "decision": "통과",
             "fatal_risk": false,
@@ -9145,33 +9145,33 @@
         "rsi": 52.8,
         "investor_summary": "최근(12-04) 순매수: 외인 +58,813주, 기관 -40,100주 (개인 -18,051주) | [5일누적: 외인 +94,492주, 기관 -104,344주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 72,
+        "ai_score": 70,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "⚠️ [악재 주의(퀀트 손절선 감시): 거래정지] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-20b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+1))] 에스엠이 100억원 규모의 스테이씨 소속사 인수를 통해 콘텐츠 역량을 강화하고, 3분기 영업익이 전년 대비 30.3% 상승하며 순이익이 393% 급증했다. 단기적으로 주권매매거래정지와 외인 순매수 감소가 부담이 되지만, 장기 성장 전망이 긍정적이다.",
-        "checked_at": "2026-12-05 04:39:27",
+        "ai_reason": "⚠️ [악재 주의(퀀트 손절선 감시): 에스엠컬처앤콘텐츠의 주권매매거래정지(거래정지) 발생] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [AI 뉴스·공시 치명적 악재 거부권(Veto)] (Groq:gpt-oss-120b(악재거부 촉매-2), Google:3.5-flash-lite(통과 촉매+2))] 단기 상승추세와 외인 순매수에도 불구하고 주권매매거래정지라는 거래정지 사태가 치명적 리스크를 야기합니다. 동시에 100억원 규모 인수와 영업이익 급증이 긍정적 촉매로 작용하지만, 위험이 상쇄되어 전반적인 기대는 다소 부정적입니다.",
+        "checked_at": "2026-12-05 08:49:24",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
-        "ai_catalyst_score": 2,
-        "ai_fatal_risk": false,
+        "ai_catalyst_score": 0,
+        "ai_fatal_risk": true,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 1
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 20B",
             "score": 81,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 2
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 69,
+            "decision": "악재거부",
+            "fatal_risk": true,
+            "catalyst_score": -2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+        "consensus": "AI 뉴스·공시 치명적 악재 거부권(Veto)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9193,8 +9193,8 @@
           "rs_alpha_pct": 15.4,
           "flow_short": "외 +5.9만 · 기 -4.0만",
           "quant_score": 70,
-          "ai_catalyst_score": 2,
-          "ai_fatal_risk": false,
+          "ai_catalyst_score": 0,
+          "ai_fatal_risk": true,
           "dart_risk": false,
           "earn_imminent": false,
           "earn_dday": null,
@@ -9218,8 +9218,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-20b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 ESG 우수기업 선정과 인천공항물류센터 개소식으로 긍정적 기업 이미지가 강화되었으며, 외인 순매수가 지속적으로 증가하고 있다. 단기적으로는 20일선 상회와 상승 추세가 유지되고 있어 단기 호재가 강세를 보인다.",
-        "checked_at": "2026-12-05 04:39:32",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+1))] 현대글로비스는 20일 이동평균 위에서 거래되며 RSI가 중립 수준인 53.7을 유지하고 외국인 순매수가 지속되고 있습니다. ESG 우수기업 선정과 인천공항 물류센터 개소는 장기 성장 모멘텀을 제공하지만 단기적인 실적 캘린더가 없어 큰 변동은 예상되지 않습니다.",
+        "checked_at": "2026-12-05 08:49:33",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
@@ -9228,14 +9228,14 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
-            "model": "Groq 20B",
+            "model": "Groq 120B",
             "score": 81,
             "decision": "통과",
             "fatal_risk": false,
@@ -9290,7 +9290,7 @@
         "ai_score": 64,
         "ai_action_tip": "현재 60주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.04%(24,535원→24,526원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(5,282,246원)을 아끼고 홀딩 관망하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 -1.1%)으로 Wilder 14일 RSI(39.9)가 과매도 근접 구간에 진입했으나, 이미 60주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.04%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-        "checked_at": "2026-12-05 04:39:44",
+        "checked_at": "2026-12-05 08:49:41",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 36,
         "ai_catalyst_score": 0,
@@ -9299,14 +9299,14 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           },
           {
             "provider": "Groq",
-            "model": "Groq 20B",
+            "model": "Groq 120B",
             "score": 75,
             "decision": "통과",
             "fatal_risk": false,
@@ -9351,10 +9351,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 448.11,
+        "lastPrice": 448.0,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -5.69,
-        "profitLossAmount": -27.07,
+        "profitLossRate": -5.71,
+        "profitLossAmount": -27.18,
         "rsi": 27.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9422,10 +9422,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 282.37,
+        "lastPrice": 282.74,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -3.52,
-        "profitLossAmount": -20.643029,
+        "profitLossRate": -3.4,
+        "profitLossAmount": -19.903029,
         "rsi": 45.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9461,7 +9461,7 @@
         "quant_factors": {
           "ma20": 285.28,
           "above_ma20": false,
-          "ma20_gap_pct": -1.0,
+          "ma20_gap_pct": -0.9,
           "ma60": 317.11,
           "ma20_above_ma60": false,
           "rsi": 45.5,
@@ -9635,10 +9635,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 95.75,
+        "lastPrice": 95.74,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 8.78,
-        "profitLossAmount": 30.92,
+        "profitLossRate": 8.77,
+        "profitLossAmount": 30.88,
         "rsi": 51.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9777,10 +9777,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.72,
+        "lastPrice": 35.73,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 4.12,
-        "profitLossAmount": 11.3256,
+        "profitLossRate": 4.15,
+        "profitLossAmount": 11.4056,
         "rsi": 57.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
