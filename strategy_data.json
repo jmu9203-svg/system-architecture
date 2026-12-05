@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 10:33:18",
+  "updated_at": "2026-12-05 10:44:32",
   "battery": "28% (🔋 배터리 사용 중, 21.3°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 10:32:08",
-    "checked_ts": 1796434328,
+    "checked_at": "2026-12-05 10:43:27",
+    "checked_ts": 1796435007,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 3,
-    "scheduler_heartbeat_sec_ago": 7,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 21,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,16 +8700,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 10:32:36",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 10:43:49",
     "commit_hash": "ota-270be14",
-    "total_events": 25,
+    "total_events": 26,
     "error_count": 0,
-    "warn_count": 25,
+    "warn_count": 26,
     "level_counts": {
-      "WARN": 25
+      "WARN": 26
     },
     "categories": {
-      "KIS_API": 24,
+      "KIS_API": 25,
       "TELEGRAM": 1
     },
     "checkpoints": {},
@@ -8717,7 +8717,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 24,
+      "Thread-2 (monitor)": 25,
       "MainThread": 1
     },
     "stats": {
@@ -9010,7 +9010,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 10:32:08"
+    "balance_as_of": "2026-12-05 10:43:27"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9353,10 +9353,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 450.02,
+        "lastPrice": 450.0,
         "averagePurchasePrice": 475.18,
         "profitLossRate": -5.29,
-        "profitLossAmount": -25.16,
+        "profitLossAmount": -25.18,
         "rsi": 27.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9424,11 +9424,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 285.29,
+        "lastPrice": 285.39,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -2.52,
-        "profitLossAmount": -14.803029,
-        "rsi": 45.5,
+        "profitLossRate": -2.49,
+        "profitLossAmount": -14.603029,
+        "rsi": 45.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 66,
@@ -9466,7 +9466,7 @@
           "ma20_gap_pct": 0.0,
           "ma60": 317.11,
           "ma20_above_ma60": false,
-          "rsi": 45.5,
+          "rsi": 45.6,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9476,7 +9476,7 @@
           "vol_ratio_pct": 83.0,
           "candle_desc": "윗꼬리 저항(고점 대비 -3.1%)",
           "wick_penalty": true,
-          "rs_alpha_pct": 2.1,
+          "rs_alpha_pct": 2.2,
           "flow_short": "미국장 (미제공)",
           "quant_score": 64,
           "ai_catalyst_score": 2,
