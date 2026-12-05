@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 15:50:43",
+  "updated_at": "2026-12-05 16:01:56",
   "battery": "16% (🔋 배터리 사용 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 15:49:39",
-    "checked_ts": 1796453379,
+    "checked_at": "2026-12-05 16:00:50",
+    "checked_ts": 1796454050,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (16% - 충전기 확인 필요))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 14,
-    "toss_strategy_monitor_sec_ago": 1,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 8,
+    "toss_bot_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 12,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -428,7 +428,7 @@
       "공기계 배터리 부족 경보 (16% - 충전기 확인 필요)"
     ],
     "toss_anomalies": [],
-    "last_battery_alert_ts": 1796446536.9144912,
+    "last_battery_alert_ts": 1796454050.7175393,
     "last_anomaly_alert_ts": 0.0,
     "last_thread_alert_ts": 0.0
   },
@@ -8702,16 +8702,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 15:50:01",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 16:01:14",
     "commit_hash": "ota-270be14",
-    "total_events": 53,
+    "total_events": 54,
     "error_count": 0,
-    "warn_count": 53,
+    "warn_count": 54,
     "level_counts": {
-      "WARN": 53
+      "WARN": 54
     },
     "categories": {
-      "KIS_API": 52,
+      "KIS_API": 53,
       "TELEGRAM": 1
     },
     "checkpoints": {},
@@ -8719,7 +8719,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 52,
+      "Thread-2 (monitor)": 53,
       "MainThread": 1
     },
     "stats": {
@@ -9012,7 +9012,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 15:49:39"
+    "balance_as_of": "2026-12-05 16:00:52"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
