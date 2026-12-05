@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 22:28:03",
+  "updated_at": "2026-12-05 22:39:24",
   "battery": "2% (🔋 배터리 사용 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 22:26:54",
-    "checked_ts": 1796477214,
+    "checked_at": "2026-12-05 22:38:10",
+    "checked_ts": 1796477890,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (2% - 충전기 확인 필요))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 12,
-    "scheduler_heartbeat_sec_ago": 9,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 29,
+    "scheduler_heartbeat_sec_ago": 10,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8702,16 +8702,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 22:27:17",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 22:38:42",
     "commit_hash": "ota-270be14",
-    "total_events": 88,
+    "total_events": 89,
     "error_count": 0,
-    "warn_count": 88,
+    "warn_count": 89,
     "level_counts": {
-      "WARN": 88
+      "WARN": 89
     },
     "categories": {
-      "KIS_API": 87,
+      "KIS_API": 88,
       "TELEGRAM": 1
     },
     "checkpoints": {},
@@ -8719,7 +8719,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 87,
+      "Thread-2 (monitor)": 88,
       "MainThread": 1
     },
     "stats": {
@@ -9012,7 +9012,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 22:26:54"
+    "balance_as_of": "2026-12-05 22:38:11"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9862,7 +9862,7 @@
         "ai_score": 68,
         "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] SGOV의 14일 RSI(41.0)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-        "checked_at": "2026-12-05 18:29:10",
+        "checked_at": "2026-12-05 22:38:36",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 41,
         "ai_catalyst_score": 1,
