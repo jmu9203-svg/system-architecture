@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 15:05:52",
+  "updated_at": "2026-12-05 15:17:06",
   "battery": "18% (🔋 배터리 사용 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 15:04:41",
-    "checked_ts": 1796450681,
+    "checked_at": "2026-12-05 15:15:59",
+    "checked_ts": 1796451359,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (18% - 충전기 확인 필요))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 3,
-    "scheduler_heartbeat_sec_ago": 7,
+    "main_bot_sec_ago": 6,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 22,
+    "scheduler_heartbeat_sec_ago": 10,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8702,16 +8702,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 15:05:07",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 15:16:21",
     "commit_hash": "ota-270be14",
-    "total_events": 49,
+    "total_events": 50,
     "error_count": 0,
-    "warn_count": 49,
+    "warn_count": 50,
     "level_counts": {
-      "WARN": 49
+      "WARN": 50
     },
     "categories": {
-      "KIS_API": 48,
+      "KIS_API": 49,
       "TELEGRAM": 1
     },
     "checkpoints": {},
@@ -8719,7 +8719,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 48,
+      "Thread-2 (monitor)": 49,
       "MainThread": 1
     },
     "stats": {
@@ -9012,7 +9012,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 15:04:41"
+    "balance_as_of": "2026-12-05 15:15:59"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9336,7 +9336,7 @@
           "vol_ratio_pct": 121.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": -1.9,
+          "rs_alpha_pct": -2.4,
           "flow_short": "외 +14.1만 · 기 -90.6만",
           "quant_score": 36,
           "ai_catalyst_score": 0,
@@ -9407,7 +9407,7 @@
           "vol_ratio_pct": 100.0,
           "candle_desc": "윗꼬리 저항(고점 대비 -2.0%)",
           "wick_penalty": true,
-          "rs_alpha_pct": -14.9,
+          "rs_alpha_pct": -15.4,
           "flow_short": "미국장 (미제공)",
           "quant_score": 44,
           "ai_catalyst_score": 0,
@@ -9478,7 +9478,7 @@
           "vol_ratio_pct": 75.0,
           "candle_desc": "윗꼬리 저항(고점 대비 -3.1%)",
           "wick_penalty": true,
-          "rs_alpha_pct": 2.2,
+          "rs_alpha_pct": 1.7,
           "flow_short": "미국장 (미제공)",
           "quant_score": 64,
           "ai_catalyst_score": 2,
@@ -9549,7 +9549,7 @@
           "vol_ratio_pct": 121.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 3.9,
+          "rs_alpha_pct": 3.4,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9620,7 +9620,7 @@
           "vol_ratio_pct": 110.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": -1.8,
+          "rs_alpha_pct": -2.2,
           "flow_short": "미국장 (미제공)",
           "quant_score": 41,
           "ai_catalyst_score": 1,
@@ -9691,7 +9691,7 @@
           "vol_ratio_pct": 104.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 1.1,
+          "rs_alpha_pct": 0.7,
           "flow_short": "미국장 (미제공)",
           "quant_score": 57,
           "ai_catalyst_score": 0,
@@ -9762,7 +9762,7 @@
           "vol_ratio_pct": 86.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 8.7,
+          "rs_alpha_pct": 8.2,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 1,
@@ -9833,7 +9833,7 @@
           "vol_ratio_pct": 86.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 2.0,
+          "rs_alpha_pct": 1.5,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 2,
@@ -9904,7 +9904,7 @@
           "vol_ratio_pct": 90.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 1.2,
+          "rs_alpha_pct": 0.7,
           "flow_short": "미국장 (미제공)",
           "quant_score": 41,
           "ai_catalyst_score": 1,
