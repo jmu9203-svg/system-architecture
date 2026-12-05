@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 21:07:21",
-  "battery": "5% (🔋 배터리 사용 중, 21.6°C)",
+  "updated_at": "2026-12-05 21:19:02",
+  "battery": "4% (🔋 배터리 사용 중, 21.8°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
     "fx_soxx_info": {
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 21:06:14",
-    "checked_ts": 1796472374,
+    "checked_at": "2026-12-05 21:17:28",
+    "checked_ts": 1796473048,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
-    "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (5% - 충전기 확인 필요))",
+    "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (4% - 충전기 확인 필요))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 3,
-    "scheduler_heartbeat_sec_ago": 20,
+    "main_bot_sec_ago": 4,
+    "toss_bot_sec_ago": 4,
+    "toss_strategy_monitor_sec_ago": 17,
+    "scheduler_heartbeat_sec_ago": 19,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -416,8 +416,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "5% (🔋 배터리 사용 중, 21.6°C)",
-    "battery_pct": 5,
+    "battery_str": "4% (🔋 배터리 사용 중, 21.8°C)",
+    "battery_pct": 4,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -425,7 +425,7 @@
     ],
     "anomaly_count": 1,
     "anomalies": [
-      "공기계 배터리 부족 경보 (5% - 충전기 확인 필요)"
+      "공기계 배터리 부족 경보 (4% - 충전기 확인 필요)"
     ],
     "toss_anomalies": [],
     "last_battery_alert_ts": 1796469001.4146905,
@@ -8702,16 +8702,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 21:06:40",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 21:17:43",
     "commit_hash": "ota-270be14",
-    "total_events": 81,
+    "total_events": 82,
     "error_count": 0,
-    "warn_count": 81,
+    "warn_count": 82,
     "level_counts": {
-      "WARN": 81
+      "WARN": 82
     },
     "categories": {
-      "KIS_API": 80,
+      "KIS_API": 81,
       "TELEGRAM": 1
     },
     "checkpoints": {},
@@ -8719,7 +8719,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 80,
+      "Thread-2 (monitor)": 81,
       "MainThread": 1
     },
     "stats": {
@@ -9012,7 +9012,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 21:06:14"
+    "balance_as_of": "2026-12-05 21:17:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9080,8 +9080,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 74,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+4))] 최근 3.6조 규모 화공플랜트 수주와 AA- 신용등급 획득으로 실적 개선 기대감이 커졌으며, 외국인 순매수 흐름이 지속되고 있어 매수 심리가 강화되고 있다. 다만 기관 순매도가 이어지고 있어 단기 변동성에 주의가 필요하다.",
-        "checked_at": "2026-12-05 17:08:32",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+5))] 삼성E&A는 3.6조 규모 화공플랜트 수주와 AA- 신용등급 획득으로 단기 실적 개선 기대감이 높아졌으며, 외국인 순매수와 20일선 상회 등 기술적 상승세가 이를 뒷받침합니다. 다만 최근 주가 상승과 고점 저항이 존재해 추가 상승은 신중히 관찰해야 합니다.",
+        "checked_at": "2026-12-05 21:17:43",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 4,
@@ -9090,10 +9090,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 87,
+            "score": 90,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 4
+            "catalyst_score": 5
           },
           {
             "provider": "Groq",
@@ -9149,22 +9149,22 @@
         "rsi": 52.8,
         "investor_summary": "최근(12-04) 순매수: 외인 +58,813주, 기관 -40,100주 (개인 -18,051주) | [5일누적: 외인 +94,492주, 기관 -104,344주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 73,
+        "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+3))] 에스엠은 3분기 영업이익이 전년 대비 30% 상승하고 스테이씨 소속사를 100억원에 인수하면서 성장 모멘텀이 강화되었습니다. 다만 주가가 20일선 위에 머무르고 RSI가 중립 수준이며 외국인 순매수가 감소 추세이므로 단기 변동성에 주의가 필요합니다.",
-        "checked_at": "2026-12-05 17:08:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:3.5-flash-lite(통과 촉매+2))] 에스엠은 100억원 규모의 스테이씨 소속사 인수와 3분기 영업이익 30% 상승 등 긍정적인 실적·사업 확대 소식이 이어지고 있습니다. 다만 주가가 20일선 위에 머무르면서 RSI가 중립 수준이며 외국인 순매수가 감소 추세이므로 단기 변동성에 주의가 필요합니다.",
+        "checked_at": "2026-12-05 21:17:51",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
-        "ai_catalyst_score": 3,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 84,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 3
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
@@ -9175,7 +9175,7 @@
             "catalyst_score": 3
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +3점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9197,7 +9197,7 @@
           "rs_alpha_pct": 15.4,
           "flow_short": "외 +5.9만 · 기 -4.0만",
           "quant_score": 70,
-          "ai_catalyst_score": 3,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9222,8 +9222,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 ESG 우수기업으로 선정돼 투자심리 개선과 함께 항공 물류 분야 진출 기대감이 상승하고 있습니다. 다만 주가가 20일선 위에 머무르고 RSI가 중립 수준이며 외국인 순매수가 지속되는 점을 고려하면 단기 상승 모멘텀은 제한적입니다.",
-        "checked_at": "2026-12-05 17:08:51",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+2))] 인천공항물류센터 개소와 ESG 우수기업 선정 등 긍정적 뉴스플로우가 유입되며 외국인 중심의 순매수가 이어지고 있습니다. 단기 윗꼬리 저항이 존재하나 20일선을 상회하며 완만한 상승 추세를 유지하고 있습니다.",
+        "checked_at": "2026-12-05 21:17:59",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
@@ -9294,7 +9294,7 @@
         "ai_score": 64,
         "ai_action_tip": "현재 60주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.04%(24,535원→24,526원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(5,282,246원)을 아끼고 홀딩 관망하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 -1.1%)으로 Wilder 14일 RSI(39.9)가 과매도 근접 구간에 진입했으나, 이미 60주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.04%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-        "checked_at": "2026-12-05 17:08:59",
+        "checked_at": "2026-12-05 21:18:05",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 36,
         "ai_catalyst_score": 0,
