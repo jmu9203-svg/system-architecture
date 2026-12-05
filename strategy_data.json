@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 02:37:03",
+  "updated_at": "2026-12-06 02:48:23",
   "battery": "85% (⚡ 충전 중, 24.3°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 02:35:57",
-    "checked_ts": 1796492157,
+    "checked_at": "2026-12-06 02:47:11",
+    "checked_ts": 1796492831,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 15,
-    "toss_bot_sec_ago": 4,
-    "toss_strategy_monitor_sec_ago": 13,
-    "scheduler_heartbeat_sec_ago": 24,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 14,
+    "toss_strategy_monitor_sec_ago": 27,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,17 +8700,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-06 02:36:22",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-06 02:47:42",
     "commit_hash": "ota-270be14",
-    "total_events": 112,
+    "total_events": 113,
     "error_count": 0,
-    "warn_count": 111,
+    "warn_count": 112,
     "level_counts": {
-      "WARN": 111,
+      "WARN": 112,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 110,
+      "KIS_API": 111,
       "TELEGRAM": 1,
       "TOSS_API": 1
     },
@@ -8724,7 +8724,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 111,
+      "Thread-2 (monitor)": 112,
       "MainThread": 1
     },
     "stats": {
@@ -9017,7 +9017,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 02:35:57"
+    "balance_as_of": "2026-12-06 02:47:11"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9866,11 +9866,11 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 68,
         "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] SGOV의 14일 RSI(41.0)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-        "checked_at": "2026-12-05 22:38:36",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] SGOV의 14일 RSI(41.0)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
+        "checked_at": "2026-12-06 02:47:36",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 41,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9884,13 +9884,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": true,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9912,7 +9912,7 @@
           "rs_alpha_pct": 0.7,
           "flow_short": "미국장 (미제공)",
           "quant_score": 41,
-          "ai_catalyst_score": 1,
+          "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
