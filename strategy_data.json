@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 09:24:24",
-  "battery": "31% (🔋 배터리 사용 중, 21.3°C)",
+  "updated_at": "2026-12-05 09:35:40",
+  "battery": "30% (🔋 배터리 사용 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
     "fx_soxx_info": {
@@ -378,8 +378,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-05 09:23:16",
-    "checked_ts": 1796430196,
+    "checked_at": "2026-12-05 09:34:33",
+    "checked_ts": 1796430873,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
@@ -387,8 +387,8 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 12,
     "toss_bot_sec_ago": 5,
-    "toss_strategy_monitor_sec_ago": 12,
-    "scheduler_heartbeat_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 29,
+    "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -416,8 +416,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "31% (🔋 배터리 사용 중, 21.3°C)",
-    "battery_pct": 31,
+    "battery_str": "30% (🔋 배터리 사용 중, 21.2°C)",
+    "battery_pct": 30,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8700,23 +8700,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-05 09:23:44",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-05 09:34:58",
     "commit_hash": "ota-270be14",
-    "total_events": 18,
+    "total_events": 19,
     "error_count": 0,
-    "warn_count": 18,
+    "warn_count": 19,
     "level_counts": {
-      "WARN": 18
+      "WARN": 19
     },
     "categories": {
-      "KIS_API": 18
+      "KIS_API": 19
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 18
+      "Thread-2 (monitor)": 19
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9008,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-05 09:23:16"
+    "balance_as_of": "2026-12-05 09:34:33"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9351,10 +9351,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 446.87,
+        "lastPrice": 446.99,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -5.95,
-        "profitLossAmount": -28.31,
+        "profitLossRate": -5.93,
+        "profitLossAmount": -28.19,
         "rsi": 27.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9422,10 +9422,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 282.2,
+        "lastPrice": 281.96,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -3.58,
-        "profitLossAmount": -20.983029,
+        "profitLossRate": -3.66,
+        "profitLossAmount": -21.463029,
         "rsi": 45.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9461,7 +9461,7 @@
         "quant_factors": {
           "ma20": 285.28,
           "above_ma20": false,
-          "ma20_gap_pct": -1.1,
+          "ma20_gap_pct": -1.2,
           "ma60": 317.11,
           "ma20_above_ma60": false,
           "rsi": 45.5,
@@ -9706,10 +9706,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 206.26,
+        "lastPrice": 206.3,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": 1.15,
-        "profitLossAmount": 2.36,
+        "profitLossRate": 1.17,
+        "profitLossAmount": 2.4,
         "rsi": 63.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9777,10 +9777,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.7,
+        "lastPrice": 35.69,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 4.06,
-        "profitLossAmount": 11.1656,
+        "profitLossRate": 4.03,
+        "profitLossAmount": 11.0856,
         "rsi": 57.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
