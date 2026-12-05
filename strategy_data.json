@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 08:15:39",
+  "updated_at": "2026-12-06 08:27:16",
   "battery": "85% (⚡ 충전 중, 23.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 08:14:36",
-    "checked_ts": 1796512476,
+    "checked_at": "2026-12-06 08:25:49",
+    "checked_ts": 1796513149,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-06",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 19,
-    "scheduler_heartbeat_sec_ago": 13,
+    "main_bot_sec_ago": 12,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 1,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,23 +8700,25 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-06.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-06.jsonl",
-    "period": "2026-12-06 06:10:22 ~ 2026-12-06 08:15:00",
+    "period": "2026-12-06 06:10:22 ~ 2026-12-06 08:26:13",
     "commit_hash": "ota-270be14",
-    "total_events": 12,
+    "total_events": 14,
     "error_count": 0,
-    "warn_count": 12,
+    "warn_count": 14,
     "level_counts": {
-      "WARN": 12
+      "WARN": 14
     },
     "categories": {
-      "KIS_API": 12
+      "KIS_API": 13,
+      "AI_ENSEMBLE": 1
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 12
+      "Thread-2 (monitor)": 13,
+      "ThreadPoolExecutor-245_0": 1
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9010,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 08:14:36"
+    "balance_as_of": "2026-12-06 08:25:49"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9076,8 +9078,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 74,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Google:3.5-flash-lite(통과 촉매+5), Groq:gpt-oss-120b(통과 촉매+3))] 삼성E&A는 3.6조 원 규모의 대형 화공플랜트 수주와 신용등급 AA- 획득 등 강력한 호재를 기록하고 있습니다. 외국인 중심의 우수한 수급과 20일선 상회의 기술적 추세를 바탕으로 지속적인 실적 개선 기대감이 유효합니다.",
-        "checked_at": "2026-12-06 04:17:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Groq:gpt-oss-120b(통과 촉매+3), Google:flash-lite-latest(통과 촉매+4))] 삼성E&A는 3.6조 규모 화공플랜트 수주와 신용등급 AA- 획득으로 실적 개선 기대감이 높아졌으며, 외국인 순매수와 20일선 위 거래량 확대가 긍정적인 수급을 뒷받침하고 있습니다. 단기적으로는 RSI 62와 윗꼬리 저항이 존재하지만 전반적인 상승 추세와 호재가 우세합니다.",
+        "checked_at": "2026-12-06 08:26:06",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 4,
@@ -9086,10 +9088,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 90,
+            "score": 87,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 5
+            "catalyst_score": 4
           },
           {
             "provider": "Groq",
@@ -9147,8 +9149,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+2))] 에스엠은 글로벌 성장 전략 리포트와 자회사 인수 등 긍정적 뉴스 플로우가 유입되며 완만한 상승 추세를 유지하고 있습니다. 다만 단기 거래량 부진과 윗꼬리 저항 부담이 있어 수급 및 기술적 지표를 활용한 신중한 대응이 필요합니다.",
-        "checked_at": "2026-12-06 04:17:46",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:flash-lite-latest(통과 촉매+2))] 에스엠은 100억원 규모의 스테이씨 소속사 인수와 천무 무유도탄용 앰플전지 70억 공급 계약 등 실질적인 사업 확대 소식이 이어지고 있다. 기술혁신 노력에 대한 장관 표창까지 받아 단기적인 긍정 모멘텀이 형성돼 상승 가능성이 높다.",
+        "checked_at": "2026-12-06 08:26:17",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
@@ -9218,8 +9220,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+2))] 국내 물류기업 최초 ESG 우수기업 선정 및 인천공항물류센터 개소 등 사업 확장 모멘텀이 유효합니다. 외국인의 지속적인 순매수 유입과 함께 단기 상승 추세를 안정적으로 이어가고 있습니다.",
-        "checked_at": "2026-12-06 04:17:54",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:flash-lite-latest(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+2))] 현대글로비스는 K뷰티와 K팝 물류 확대 및 인천공항물류센터 개소를 통해 항공포워딩 사업을 적극적으로 확장하며 성장 모멘텀을 강화하고 있습니다. 외국인의 꾸준한 순매수 유입과 20일선 위 우상향 추세가 이어지며 긍정적인 수급 흐름을 보이고 있습니다.",
+        "checked_at": "2026-12-06 08:26:22",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
