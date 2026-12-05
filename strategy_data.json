@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 06:22:16",
+  "updated_at": "2026-12-06 06:34:37",
   "battery": "85% (⚡ 충전 중, 23.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 06:21:05",
-    "checked_ts": 1796505665,
+    "checked_at": "2026-12-06 06:32:24",
+    "checked_ts": 1796506344,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 14,
-    "toss_bot_sec_ago": 4,
-    "toss_strategy_monitor_sec_ago": 19,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 8,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,23 +8700,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-06.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-06.jsonl",
-    "period": "2026-12-06 06:10:22 ~ 2026-12-06 06:21:32",
+    "period": "2026-12-06 06:10:22 ~ 2026-12-06 06:34:01",
     "commit_hash": "ota-270be14",
-    "total_events": 2,
+    "total_events": 3,
     "error_count": 0,
-    "warn_count": 2,
+    "warn_count": 3,
     "level_counts": {
-      "WARN": 2
+      "WARN": 3
     },
     "categories": {
-      "KIS_API": 2
+      "KIS_API": 3
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2
+      "Thread-2 (monitor)": 3
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9008,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 06:21:05"
+    "balance_as_of": "2026-12-06 06:32:24"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
@@ -9358,22 +9358,22 @@
         "rsi": 27.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 42,
+        "ai_score": 43,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "⚠️ [악재 주의(퀀트 손절선 감시): 주가 급락 속보] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -2점)] (Groq:gpt-oss-120b(통과 촉매-1), Google:3.5-flash-lite(통과 촉매-2))] 최근 클라우드 성장 기대가 이미 주가에 반영돼 추가 상승 여력이 제한적이며, AI 투자 부담과 실적 불확실성으로 단기 하방 압력이 지속되고 있습니다. 기술적 지표는 과매도 구간에 머물고 있어 반등 가능성도 있지만, 전반적인 시장 분위기가 부정적이므로 보수적인 매도/관망이 필요합니다.",
-        "checked_at": "2026-12-06 02:23:49",
+        "ai_reason": "⚠️ [악재 주의(퀀트 손절선 감시): 주가 급락 속보] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -1점)] (Groq:gpt-oss-120b(통과 촉매-1), Google:3.5-flash-lite(통과 촉매-1))] 데이터센터 소송과 부정적 언론 보도가 단기 매도 압력을 높이고 있어 주가 하락이 지속될 가능성이 있습니다. 다만, 현재 기술적 지표는 과매도 구간에 머물고 있어 반등 여력도 남아 있어 신중히 관망할 필요가 있습니다.",
+        "checked_at": "2026-12-06 06:32:44",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 44,
-        "ai_catalyst_score": -2,
+        "ai_catalyst_score": -1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 69,
+            "score": 72,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": -2
+            "catalyst_score": -1
           },
           {
             "provider": "Groq",
@@ -9384,7 +9384,7 @@
             "catalyst_score": -1
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 -2점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 -1점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9406,7 +9406,7 @@
           "rs_alpha_pct": -15.4,
           "flow_short": "미국장 (미제공)",
           "quant_score": 44,
-          "ai_catalyst_score": -2,
+          "ai_catalyst_score": -1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9431,8 +9431,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 66,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 제미니 4 네온 출시에 따른 인공지능(AI) 경쟁력 강화와 월가의 긍정적인 2027년 전망이 주가 하방을 지지하고 있습니다. 20일선 위에서 단기 상승 흐름을 유지하고 있으나 거래량 다소 부진 및 윗꼬리 저항을 고려하여 추세 대응이 필요합니다.",
-        "checked_at": "2026-12-06 02:23:56",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+2))] 제미니 4 네온 출시에 따른 인공지능(AI) 경쟁력 강화 평가와 양호한 현금흐름 전망이 주가 하방을 지지하고 있습니다. 단기 20일선을 상회하며 상승 추세를 유지하고 있으나, 윗꼬리 저항과 거래량 둔화세에 따른 모멘텀 확인이 필요합니다.",
+        "checked_at": "2026-12-06 06:32:49",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 64,
         "ai_catalyst_score": 2,
@@ -9441,10 +9441,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 84,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 3
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
@@ -9500,22 +9500,22 @@
         "rsi": 61.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 76,
+        "ai_score": 75,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 최근 5거래일간 6% 넘는 상승세를 보이며 20일 이동평균선 위에서 양봉을 유지하고 있습니다. 저평가 매력 부각과 함께 거래량이 동반된 완만한 상승 추세를 이어가고 있습니다.",
-        "checked_at": "2026-12-06 02:24:03",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 최근 주가 상승 흐름과 양호한 거래량을 바탕으로 단기 상승 추세를 유지하고 있습니다. 밸류에이션 매력과 타사 대비 비교 우위 분석이 지속 부각되고 있으나 특별한 대형 호재는 없어 온건한 수준의 촉매 점수를 부여합니다.",
+        "checked_at": "2026-12-06 06:32:58",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
@@ -9526,7 +9526,7 @@
             "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9548,7 +9548,7 @@
           "rs_alpha_pct": 3.4,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
-          "ai_catalyst_score": 1,
+          "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9573,8 +9573,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 42,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 바클레이즈의 매수 의견 유지 및 자산 성장세에 힘입어 펀더멘털은 양호하나, 단기적으로 20일선을 하회하며 조정 국면을 보이고 있습니다. RSI 39.6으로 과매도권에 근접해 있어 기술적 반등 여부를 주시하며 추세 대응이 필요합니다.",
-        "checked_at": "2026-12-06 02:24:12",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 바클레이즈의 매수 의견 유지 및 적정 가치 대비 저평가 분석이 긍정적이나, 20일선 하회와 단기 조정 흐름이 이어지고 있습니다. RSI 39.6 수준의 과매도권 진입과 자산 성장 모멘텀을 고려할 때 파이썬 퀀트 규칙에 따른 기술적 대응이 필요합니다.",
+        "checked_at": "2026-12-06 06:33:07",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 41,
         "ai_catalyst_score": 1,
@@ -9644,8 +9644,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 57,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 코카콜라는 견조한 현금 흐름과 우수한 주가 흐름을 바탕으로 다우존스 상위 종목의 입지를 유지하고 있습니다. 단기적으로는 20일선 하회에 따른 조정을 겪고 있으나 치명적 리스크 없이 안정적인 흐름을 이어가고 있습니다.",
-        "checked_at": "2026-12-06 02:24:21",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 코카콜라는 안정적인 현금 흐름과 배당 매력을 바탕으로 연말 배당주 주목 리포트 및 저평가 분석이 이어지고 있습니다. 단기적으로는 20일선 하회 조정을 겪고 있으나 치명적 리스크 없이 견조한 양봉 캔들을 유지하고 있습니다.",
+        "checked_at": "2026-12-06 06:33:16",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 57,
         "ai_catalyst_score": 0,
@@ -9715,8 +9715,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 최근 9거래일 연속 상승에 따른 단기 음봉 조정에도 불구하고, 막강한 수주 잔고를 바탕으로 한 방산 섹터의 견조한 모멘텀이 유지되고 있습니다. 20일선 위에서 안정적인 단기 상승 추세를 이어가고 있어 퀀트 기준에 따른 홀딩 및 추세 대응이 유효합니다.",
-        "checked_at": "2026-12-06 02:24:30",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+0))] 최근 가파른 상승세 이후 단기 음봉 조정을 거치고 있으나, 탄탄한 방위산업 수주 잔고가 하방을 견조하게 지지하고 있습니다. 20일선 위에서 완만한 상승 추세를 유지하고 있어 추가적인 모멘텀을 기대할 수 있습니다.",
+        "checked_at": "2026-12-06 06:33:25",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9733,10 +9733,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 0
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -9786,8 +9786,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+0))] 단기 20일선을 상회하며 완만한 상승 추세를 유지하고 있으나, 최근 거래량 감소와 음봉 조정 흐름을 보이고 있습니다. 배당 및 방어적 자산으로서의 수급은 안정적이나 특별한 단기 촉매는 부재하여 기존 추세 대응을 유지합니다.",
-        "checked_at": "2026-12-06 02:24:56",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] SCHD는 20일선 위에서 완만한 단기 상승추세를 유지하며 최대 배당 ETF로서의 안정적인 수급을 확보하고 있습니다. 음봉 조정 속에서도 긍정적인 배당 투자 매각 뉴스가 지속되어 양호한 홀딩 여건을 보이고 있습니다.",
+        "checked_at": "2026-12-06 06:33:51",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 0,
@@ -9796,10 +9796,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
