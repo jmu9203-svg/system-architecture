@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 07:41:58",
+  "updated_at": "2026-12-06 07:53:13",
   "battery": "85% (⚡ 충전 중, 23.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,8 +378,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 07:40:52",
-    "checked_ts": 1796510452,
+    "checked_at": "2026-12-06 07:52:08",
+    "checked_ts": 1796511128,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-06",
@@ -387,7 +387,7 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 10,
     "toss_bot_sec_ago": 14,
-    "toss_strategy_monitor_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 21,
     "scheduler_heartbeat_sec_ago": 15,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
@@ -8700,23 +8700,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-06.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-06.jsonl",
-    "period": "2026-12-06 06:10:22 ~ 2026-12-06 07:41:19",
+    "period": "2026-12-06 06:10:22 ~ 2026-12-06 07:52:34",
     "commit_hash": "ota-270be14",
-    "total_events": 9,
+    "total_events": 10,
     "error_count": 0,
-    "warn_count": 9,
+    "warn_count": 10,
     "level_counts": {
-      "WARN": 9
+      "WARN": 10
     },
     "categories": {
-      "KIS_API": 9
+      "KIS_API": 10
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 9
+      "Thread-2 (monitor)": 10
     },
     "stats": {
       "api_throttles": 0,
@@ -9008,7 +9008,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 07:40:52"
+    "balance_as_of": "2026-12-06 07:52:08"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
