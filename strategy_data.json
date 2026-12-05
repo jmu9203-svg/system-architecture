@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 05:37:27",
+  "updated_at": "2026-12-06 05:48:36",
   "battery": "85% (⚡ 충전 중, 23.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 05:36:23",
-    "checked_ts": 1796502983,
+    "checked_at": "2026-12-06 05:47:35",
+    "checked_ts": 1796503655,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-05",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 14,
-    "toss_bot_sec_ago": 2,
-    "toss_strategy_monitor_sec_ago": 8,
-    "scheduler_heartbeat_sec_ago": 23,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 12,
+    "toss_strategy_monitor_sec_ago": 19,
+    "scheduler_heartbeat_sec_ago": 19,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,17 +8700,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-05.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-05.jsonl",
-    "period": "2026-12-05 06:12:26 ~ 2026-12-06 05:36:48",
+    "period": "2026-12-05 06:12:26 ~ 2026-12-06 05:47:59",
     "commit_hash": "ota-270be14",
-    "total_events": 128,
+    "total_events": 129,
     "error_count": 0,
-    "warn_count": 127,
+    "warn_count": 128,
     "level_counts": {
-      "WARN": 127,
+      "WARN": 128,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 126,
+      "KIS_API": 127,
       "TELEGRAM": 1,
       "TOSS_API": 1
     },
@@ -8724,7 +8724,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 127,
+      "Thread-2 (monitor)": 128,
       "MainThread": 1
     },
     "stats": {
@@ -9017,7 +9017,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 05:36:24"
+    "balance_as_of": "2026-12-06 05:47:35"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
