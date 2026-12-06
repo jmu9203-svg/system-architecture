@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 09:46:03",
+  "updated_at": "2026-12-06 09:57:19",
   "battery": "85% (⚡ 충전 중, 23.2°C)",
   "market_intel": {
     "updated_at": "2026-12-04 08:30:21",
@@ -378,17 +378,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-06 09:45:00",
-    "checked_ts": 1796517900,
+    "checked_at": "2026-12-06 09:56:11",
+    "checked_ts": 1796518571,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-06",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 13,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 12,
-    "scheduler_heartbeat_sec_ago": 11,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 23,
+    "scheduler_heartbeat_sec_ago": 7,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2450976,
     "market_opened_today": false,
@@ -8700,16 +8700,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-06.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-06.jsonl",
-    "period": "2026-12-06 06:10:22 ~ 2026-12-06 09:45:24",
+    "period": "2026-12-06 06:10:22 ~ 2026-12-06 09:56:36",
     "commit_hash": "ota-270be14",
-    "total_events": 21,
+    "total_events": 22,
     "error_count": 0,
-    "warn_count": 21,
+    "warn_count": 22,
     "level_counts": {
-      "WARN": 21
+      "WARN": 22
     },
     "categories": {
-      "KIS_API": 20,
+      "KIS_API": 21,
       "AI_ENSEMBLE": 1
     },
     "checkpoints": {},
@@ -8717,7 +8717,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 20,
+      "Thread-2 (monitor)": 21,
       "ThreadPoolExecutor-245_0": 1
     },
     "stats": {
@@ -9010,7 +9010,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-06 09:45:00"
+    "balance_as_of": "2026-12-06 09:56:11"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 AI 완전 자율 매매 v3.1 (삼전·하닉 수동전용 · 배당/파킹코어 보호)",
