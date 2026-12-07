@@ -213,7 +213,7 @@
 
   <!-- Top Family Navigation (4 Sites) -->
   <div class="nav-tabs">
-    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 계좌</a>
+    <a href="https://jmu9203-svg.github.io/kis-dashboard/" class="nav-tab-item">💼 한투 ETF</a>
     <a href="https://jmu9203-svg.github.io/toss-dashboard/" class="nav-tab-item">💙 토스 스윙</a>
     <a href="https://jmu9203-svg.github.io/dividend-calendar/" class="nav-tab-item">📅 배당 관리</a>
     <a href="https://jmu9203-svg.github.io/system-architecture/" class="nav-tab-item active">🧠 전략 백서</a>
@@ -223,7 +223,7 @@
   <div class="header">
     <div class="title-group">
       <h1>시스템 &amp; 전략 백서 <span class="badge-tag">Blueprint</span></h1>
-      <p>AI 자율 매매 &amp; 토스 v3.1 자율매매 아키텍처 실시간 규격 <span style="font-size:10px; color:#c4b5fd; background:rgba(139,92,246,0.2); padding:2px 6px; border-radius:6px; font-weight:700;">v3.1 최신</span></p>
+      <p>한투 월간 ETF &amp; 토스 단기 스윙 v3.2 아키텍처 실시간 규격 <span style="font-size:10px; color:#c4b5fd; background:rgba(139,92,246,0.2); padding:2px 6px; border-radius:6px; font-weight:700;">v3.2 최신</span></p>
     </div>
     <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
       <div class="status-badge" style="background: var(--pill-bg); border: 1px solid var(--card-border); color: var(--text-main);">
@@ -599,8 +599,8 @@
           <div class="track-header">
             <span style="font-size: 16px;">💙</span>
             <div>
-              <h3 style="font-size: 14px;">토스 실전 AI 비서 &amp; 100% 자율 매매</h3>
-              <span style="font-size: 11px; color: #60a5fa; font-weight: 700;">100% 완전 자율 매매 (Option B)</span>
+              <h3 style="font-size: 14px;">토스 단기 스윙 퀀트 자율 매매 (v3.2)</h3>
+              <span style="font-size: 11px; color: #60a5fa; font-weight: 700;">한·미 우량주 단기 스윙 (Quant-Decides)</span>
             </div>
           </div>
           <div class="param-row">
@@ -609,27 +609,31 @@
           </div>
           <div class="param-row">
             <span class="param-label">운용 모드</span>
-            <span class="param-val" style="color: var(--green);" id="tossModeVal">⚡ 100% 완전 자율 매매 (Option B)</span>
+            <span class="param-val" style="color: var(--green);" id="tossModeVal">⚡ 단기 스윙 v3.2 자율 매매 가동 중</span>
           </div>
           <div class="param-row">
             <span class="param-label">안전 예수금 마지노선</span>
-            <span class="param-val" style="color: var(--gold);">500,000원 (미만 시 매수 절대 차단)</span>
+            <span class="param-val" style="color: var(--gold);">원화 1,000,000원 / 달러 $150 (미만 시 매수 차단)</span>
           </div>
           <div class="param-row">
             <span class="param-label">당일 최대 매수 한도</span>
-            <span class="param-val" style="color: #60a5fa;">1,700,000원 상한 가드</span>
+            <span class="param-val" style="color: #60a5fa;">원화 1,500,000원 (동적 2,000,000원) · 미국 온주 $500</span>
           </div>
           <div class="param-row">
-            <span class="param-label">대화형 수동 매매 병행</span>
-            <span class="param-val" style="color: #60a5fa;">자연어 명령 ➡️ 2중 확인 주문 지원</span>
+            <span class="param-label">국내 진입 5대 가드 (v3.2)</span>
+            <span class="param-val" style="color: #60a5fa;">ATR≤7% · 이격≤10% · 듀얼엔진 필수 · 데드캣 차단 · 코스닥 급등주 제외 · 네이버 뉴스 1순위</span>
+          </div>
+          <div class="param-row">
+            <span class="param-label">블랙박스 &amp; 구캐시 방어</span>
+            <span class="param-val" style="color: #34d399;">구스냅샷 폴백 차단(Fail-Closed) + 매수 근거 풀-스냅샷 로깅</span>
           </div>
           <div class="param-row">
             <span class="param-label">개발 PC 안전 가드</span>
-            <span class="param-val" style="font-size:11px;">Windows 시뮬레이션 (IP 보호)</span>
+            <span class="param-val" style="font-size:11px;">Windows 시뮬레이션 (실주문 원천 차단)</span>
           </div>
           <div class="param-row">
-            <span class="param-label">정기 자문 브리핑</span>
-            <span class="param-val">평일 10:05 / 14:35</span>
+            <span class="param-label">정기 자율 세션</span>
+            <span class="param-val">국내 4회(10:05~14:35) · 미국 4회(23:40~05:35) + 15분 스나이퍼</span>
           </div>
           <div class="param-row">
             <span class="param-label">가용 원화 예수금</span>
@@ -640,8 +644,8 @@
             <span class="param-val" id="tossUsdCash">$--</span>
           </div>
           <div class="param-row">
-            <span class="param-label">1:1 자연어 대화</span>
-            <span class="param-val">토스방 자유 질문 시 실시간 PB 응답</span>
+            <span class="param-label">수동 잠금 &amp; 대화형 주문</span>
+            <span class="param-val">삼전·하닉 수동전용 / SCHD·SGOV 영구보호 · 자연어 2중확인 지원</span>
           </div>
         </div>
       </div>
@@ -772,7 +776,7 @@
         <div class="arch-box">
           <div class="arch-icon">📡</div>
           <div class="arch-name">증권사 듀얼 Open API</div>
-          <div class="arch-desc">한국투자증권(주문/시세/잔고/수급) + 토스증권(WTS OAuth2 토큰/보유종목/v3.1 자율매매·수동주문) 공식 연동.</div>
+          <div class="arch-desc">한국투자증권(주문/시세/잔고/수급) + 토스증권(WTS OAuth2 토큰/보유종목/v3.2 단기 스윙 자율매매·수동주문) 공식 연동.</div>
         </div>
         <div class="arch-box">
           <div class="arch-icon">💬</div>
