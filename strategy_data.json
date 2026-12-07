@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-08 08:30:32",
+  "updated_at": "2026-12-08 08:31:12",
   "battery": "84% (⚡ 충전 중, 24.6°C)",
   "market_intel": {
-    "updated_at": "2026-12-07 08:31:11",
+    "updated_at": "2026-12-08 08:30:22",
     "fx_soxx_info": {
-      "usd_krw": "확인 중",
-      "usd_krw_change": "0.0",
-      "usd_krw_rate": "0.0",
-      "soxx_price": "$137.58",
-      "soxx_pct": "-6.60%",
-      "summary": "원/달러 환율: 확인 중원 (전일대비 0.0원 / 0.0%) | 미 필라델피아 반도체(SOXX): $137.58 (-6.60%)"
+      "usd_krw": "1,313.50",
+      "usd_krw_change": "0.50",
+      "usd_krw_rate": "0.04",
+      "soxx_price": "$132.15",
+      "soxx_pct": "+0.22%",
+      "summary": "원/달러 환율: 1,313.50원 (전일대비 0.50원 / 0.04%) | 미 필라델피아 반도체(SOXX): $132.15 (+0.22%)"
     },
     "fred_macro": {
       "dgs10": {
-        "value": "5.08",
-        "date": "2026-12-03",
+        "value": "5.01",
+        "date": "2026-12-04",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": 0.25,
-        "trend_3m": "금리 오르는 중"
+        "chg_3m": 0.06,
+        "trend_3m": "금리 횡보"
       },
       "dgs2": {
-        "value": "4.86",
-        "date": "2026-12-03",
+        "value": "4.79",
+        "date": "2026-12-04",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
       "t10y2y": {
         "value": "0.22",
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "name": "장단기 금리차(10Y-2Y)",
         "series_id": "T10Y2Y"
       },
@@ -47,13 +47,13 @@
         "trend_3m": "환율 보합"
       },
       "macro_3m_regime": {
-        "dgs10_cur": 5.08,
-        "dgs10_date": "2026-12-03",
-        "dgs10_prev_3m": 4.83,
-        "dgs10_prev_date": "2026-09-09",
-        "dgs10_chg_3m": 0.25,
-        "dgs10_trend": "금리 오르는 중",
-        "rate_rising": true,
+        "dgs10_cur": 5.01,
+        "dgs10_date": "2026-12-04",
+        "dgs10_prev_3m": 4.95,
+        "dgs10_prev_date": "2026-09-10",
+        "dgs10_chg_3m": 0.06,
+        "dgs10_trend": "금리 횡보",
+        "rate_rising": false,
         "fx_cur": 1343.12,
         "fx_date": "2026-11-23",
         "fx_prev_3m": 1379.41,
@@ -61,9 +61,9 @@
         "fx_chg_3m_pct": -2.63,
         "fx_trend": "환율 보합",
         "fx_weak": false,
-        "macro_summary": "미10Y 5.08%(+0.25%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+        "macro_summary": "미10Y 5.01%(+0.06%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
       },
-      "summary": "미 국채10Y 5.08% | 연준 기준금리 3.88% | 장단기차 0.22%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 5.08%(+0.25%p/3M, 금리 오르는 중) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
+      "summary": "미 국채10Y 5.01% | 연준 기준금리 3.88% | 장단기차 0.22%p | 원/달러 1343.12원 | 3개월 추세: 미10Y 5.01%(+0.06%p/3M, 금리 횡보) | 원/달러 1,343.1원(-2.6%/3M, 환율 보합)"
     },
     "last_rotation": {
       "rotated": false,
@@ -71,11 +71,11 @@
       "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "미국 증시는 SOXX 지수가 -6.60% 급락하며 AI 투자 부담 및 투심 냉각이 심화된 가운데, 오는 12월 9일(D-2) 브로드컴(AVGO, 예상 EPS $3.45)의 실적 발표가 예정되어 있습니다. 브로드컴의 AI 칩 및 맞춤형 ASIC 매출 가이던스가 향후 기술주 반등 여부를 결정할 핵심 분수령이 될 전망입니다.",
+    "us_bigtech_summary": "2026년 12월 9일(D-1) 브로드컴(AVGO)의 미 장마감 후 실적 발표가 예정되어 있으며, 월가 EPS 예상치는 $3.45로 집계되었습니다. 미 필라델피아 반도체 지수(SOXX)가 소폭 상승한 가운데 반도체 및 AI 섹터의 투자 심리가 주목받고 있습니다.",
     "us_official_calendar": [
       {
         "date": "2026-12-09",
-        "dday": 2,
+        "dday": 1,
         "symbol": "AVGO",
         "kr_name": "브로드컴",
         "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
@@ -83,68 +83,74 @@
         "quarter": "Oct/2026"
       }
     ],
-    "kr_macro_summary": "미국 필라델피아 반도체 지수 폭락 여파로 국내 반도체 대형주 중심의 외국인 수급 이탈 및 변동성 확대가 불가피한 상황입니다. 원/달러 환율 추이와 외국인 수급을 주시하며 브로드컴 실적 발표 전까지 성급한 추격 매수를 자제하고 보수적으로 대응해야 합니다.",
-    "earnings_alert_level": "HIGH_VOLATILITY",
+    "kr_macro_summary": "원/달러 환율은 1,313.50원으로 안정세를 보이고 있으며, 외국인 수급 및 거시경제 측면의 특이 매크로 뉴스는 부재합니다. 국내 주요 감시 종목들은 현재 DART 상 공식 IR 일정 등록이 완료되지 않았거나 발표가 완료된 상태입니다.",
+    "earnings_alert_level": "NORMAL",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "SOXX -6.60% 급락으로 장초반 갭하락 가능성 고조, 외국인 순매수 전환 확인 전까지 신규 매수 보류.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록 (조회공시 답변 미확정 상태)",
+        "memo": "풍문 또는 보도 관련 조회공시 미확정 답변이 존재하므로 변동성 확대에 유의하며 추격 매수 자제",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "458,182"
       },
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "AI 반도체 투심 악화에 따른 변동성 확대 구간이므로 차분히 관망, 12/9 브로드컴 실적 확인 후 대응.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록 (기존 실적 발표 완료)",
+        "memo": "HBM 수요 및 메모리 가격 흐름을 모니터링하며 기술적 지지선 중심 분할 접근",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "2,929,091"
       },
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "반도체 약세 대비 방어적 성격을 띨 수 있으나 전체 외국인 매도세 강하게 분출 시 관망 유지.",
+        "earnings_status": "📊 2026-12-01 영업(잠정)실적(공정공시) 발표 완료",
+        "memo": "로보틱스 및 본업 판매 반등 추이를 확인하며 실적 컨센서스 부합 여부 위주로 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "481,667"
       },
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "기초 체력 견조 및 배당 모멘텀 보유 종목으로 시장 변동성 확대 시 방어적 포트폴리오 유효.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록 (상각형 조건부 자본증권 발행 공시 진행)",
+        "memo": "안정적인 펀더멘털을 바탕으로 주주환원 정책 및 외국인 수급 연동하여 안정적 보유 위주 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "219,380"
       },
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "미국 기술주 투심 악화 여파 동향 점검 필요, 외인/기관 동수급 유입 확인 시에만 단기 트레이딩.",
+        "earnings_status": "📅 2026-12-01 기업설명회(IR) 개최 안내 공시 완료",
+        "memo": "AI 서비스 관련 모멘텀과 증권사 목표주가 괴리율을 체크하며 단기 변동성 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "292,048"
       },
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 발표 일정 없음 (실적발표 완료 / 향후 일정 미등록)",
-        "memo": "전력 인프라 수요 지속 기대감에도 전체 장세 투심 위축 시 지지선 확인 후 눌림목 진입 검토.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록 (분기별 현황공시 완료)",
+        "memo": "데이터센터 관련 전력기기 모멘텀 유지 여부를 확인하며 눌림목 중심 매수 고려",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "831,158"
       },
       "091160": {
         "name": "KODEX 반도체",
-        "earnings_imminent": true,
-        "earnings_status": "2026-12-09 (D-2) 미 브로드컴(AVGO) 실적 및 SOXX(-6.60%) 급락 연동",
-        "memo": "미국 반도체 지수 급락 영향 직격탄, 장중 외인 선물 수급 및 기술적 지지선 확인 전 절대 매수 금지.",
+        "earnings_imminent": false,
+        "earnings_status": "📅 브로드컴(AVGO) 등 미 반도체 실적 발표 일정 연동",
+        "memo": "익일 새벽 예정된 브로드컴 실적 결과와 미 반도체 지수(SOXX) 연동 흐름을 확인 후 진입",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -195,31 +201,36 @@
         "name": "메리츠금융지주",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "154,167"
       },
       "035720": {
         "name": "카카오",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "43,421"
       },
       "066570": {
         "name": "LG전자",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "243,235"
       },
       "000270": {
         "name": "기아",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "154,750"
       },
       "005490": {
         "name": "POSCO홀딩스",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
-        "ir_dday": null
+        "ir_dday": null,
+        "consensus_target_price": "466,111"
       }
     }
   },
