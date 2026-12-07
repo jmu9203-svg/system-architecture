@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:02:57",
+  "updated_at": "2026-12-08 06:14:10",
   "battery": "84% (⚡ 충전 중, 23.5°C)",
   "market_intel": {
     "updated_at": "2026-12-07 08:31:11",
@@ -224,17 +224,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-08 06:02:22",
-    "checked_ts": 1796677342,
+    "checked_at": "2026-12-08 06:13:06",
+    "checked_ts": 1796677986,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-07",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 2,
-    "scheduler_heartbeat_sec_ago": 11,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 14,
+    "toss_strategy_monitor_sec_ago": 16,
+    "scheduler_heartbeat_sec_ago": 5,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473111,
     "market_opened_today": true,
@@ -8547,375 +8547,40 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-07.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-07.jsonl",
-    "period": "2026-12-07 06:13:03 ~ 2026-12-08 05:59:52",
-    "commit_hash": "ota-6229939, ota-3a99830, ota-9474178, ota-270be14",
-    "total_events": 1640,
-    "error_count": 326,
-    "warn_count": 1191,
+    "file_name": "flight_log_2026-12-08.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-08.jsonl",
+    "period": "2026-12-08 06:13:30 ~ 2026-12-08 06:13:30",
+    "commit_hash": "ota-6229939",
+    "total_events": 1,
+    "error_count": 0,
+    "warn_count": 1,
     "level_counts": {
-      "ERROR": 326,
-      "WARN": 1191,
-      "INFO": 123
+      "WARN": 1
     },
     "categories": {
-      "KIS_API": 338,
-      "MARKET_REGIME": 311,
-      "TOSS_REC_FAIL_CLOSED": 768,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 59,
-      "QUANT_SCREENER": 7,
-      "CHECKPOINT": 70,
-      "TOSS_ORDER": 2,
-      "TOSS_EXIT": 2,
-      "TELEGRAM": 3,
-      "TOSS_API": 14,
-      "TOSS_BALANCE_FAIL_CLOSED": 1,
-      "TOSS_US_FX_FAIL_CLOSED": 1,
-      "TOSS_DECISION_SNAPSHOT": 61,
-      "AI_ENSEMBLE": 3
+      "KIS_API": 1
     },
-    "checkpoints": {
-      "QUANT_SCREENER_KR": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 7,
-        "last_ts": "2026-12-08 00:33:01",
-        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 90종 -> 통과 5종 (['086280', '028050', '009540', '047050', '005830'])"
-      },
-      "QUANT_SCREENER_US": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 2,
-        "last_ts": "2026-12-08 05:36:59",
-        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['V', 'GE', 'RTX', 'KO', 'AMZN']"
-      },
-      "KIS_MONTHLY_ETF": {
-        "OK": 0,
-        "SKIP": 0,
-        "FAIL": 3,
-        "last_ts": "2026-12-07 14:35:26",
-        "last_summary": "[KIS_MONTHLY_ETF] FAIL: 주문 잔량·취소 상태가 일치하지 않습니다."
-      },
-      "KIS_5M_MONITOR": {
-        "OK": 14,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-08 05:01:00",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=105)"
-      },
-      "TOSS_5M_MONITOR": {
-        "OK": 17,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-08 05:59:52",
-        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
-      },
-      "TOSS_SESSION_KR": {
-        "OK": 2,
-        "SKIP": 1,
-        "FAIL": 1,
-        "last_ts": "2026-12-07 14:35:58",
-        "last_summary": "[TOSS_SESSION_KR] SKIP: 매도 0 / 매수 0 / 오류 0 / 게이트=KR 거시 시장 레짐 매수 제한 (🚨 코스피200 레짐 데이터 조회 실패 (신규매수 차단))"
-      },
-      "TOSS_SNIPER_KR": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-07 14:52:21",
-        "last_summary": "[TOSS_SNIPER_KR] OK: 후보 7종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      },
-      "TOSS_SESSION_US": {
-        "OK": 3,
-        "SKIP": 1,
-        "FAIL": 0,
-        "last_ts": "2026-12-08 05:35:26",
-        "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
-      },
-      "AUTO_OTA": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-08 00:53:41",
-        "last_summary": "[AUTO_OTA] OK: OTA 업데이트 적용 완료 (36파일 / reason=manual / changed=quant_screener.py, test_connection.py, toss_advisor.py)"
-      },
-      "TOSS_SNIPER_US": {
-        "OK": 8,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-08 05:55:09",
-        "last_summary": "[TOSS_SNIPER_US] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      }
-    },
-    "top_errors": [
-      {
-        "ts": "2026-12-07 23:13:23",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:14:00",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:14:41",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:33:46",
-        "ver": "ota-270be14",
-        "thread": "MainThread",
-        "loc": "telegram_interactive_bot.py:2801 in send_telegram_chunked()",
-        "lvl": "ERROR",
-        "cat": "TELEGRAM",
-        "msg": "텔레그램 메시지 발송 실패 (HTTP 400): {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Can't find end of the entity starting at",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "http_status": 400,
-          "telegram_response": "{\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 139\"}",
-          "text_snippet": "⚠️ 업데이트 실패(기존 코드 보존됨): HTTPConnectionPool(host='172.30.1.54', port=8080): Max retries exceeded with url: /kis_bot.zip (Caused by NewConnectionError(\"HTTPConnection(host='172.30.1.54', port=8080): Failed to establish a new connection: [Errno 113] No route to host\"))"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:38:37",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:39:14",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:39:52",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:40:32",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:41:13",
-        "ver": "ota-270be14",
-        "thread": "Thread-2 (monitor)",
-        "loc": "test_connection.py:567 in _fetch_naver_price()",
-        "lvl": "ERROR",
-        "cat": "KIS_API",
-        "msg": "네이버 시세 조회 실패 (069500)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 470, in _make_request\n    self._validate_conn(conn)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 1125, in _validate_conn\n    conn.connect()\n    ~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 878, in connect\n    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(\n                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<14 lines>...\n        assert_fingerprint=self.assert_fingerprint,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 1080, in _ssl_wrap_socket_and_match_hostname\n    ssl_sock = ssl_wrap_socket(\n        sock=sock,\n    ...<8 lines>...\n        tls_in_tls=tls_in_tls,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 437, in ssl_wrap_socket\n    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/ssl_.py\", line 481, in _ssl_wrap_socket_impl\n    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 455, in wrap_socket\n    return self.sslsocket_class._create(\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n        sock=sock,\n        ^^^^^^^^^^\n    ...<5 lines>...\n        session=session\n        ^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1076, in _create\n    self.do_handshake()\n    ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1372, in do_handshake\n    self._sslobj.do_handshake()\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^\nTimeoutError: _ssl.c:1064: The handshake operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 494, in _make_request\n    raise new_e\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 472, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/test_connection.py\", line 541, in _fetch_naver_price\n    r_nav = requests.get(\n        f\"https://m.stock.naver.com/api/stock/{stock_code}/basic\",\n        headers={\"User-Agent\": \"Mozilla/5.0\"},\n        timeout=5\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 87, in get\n    return request(\"get\", url, params=params, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='m.stock.naver.com', port=443): Read timed out. (read timeout=5)\n"
-        }
-      },
-      {
-        "ts": "2026-12-07 23:45:00",
-        "ver": "ota-270be14",
-        "thread": "Thread-345 (_worker)",
-        "loc": "quant_screener.py:1359 in run_us_quant_screening()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[QUANT_SCREENER_US] FAIL: 스캔 0/30종 -> 동적 []",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "QUANT_SCREENER_US",
-          "status": "FAIL",
-          "scanned": 0,
-          "dynamic_count": 0,
-          "elapsed_sec": 39.06
-        }
-      }
-    ],
-    "top_code_locations": [
-      [
-        "test_connection.py:567 in _fetch_naver_price()",
-        311
-      ],
-      [
-        "quant_screener.py:827 in run_quant_screening()",
-        7
-      ],
-      [
-        "telegram_interactive_bot.py:257 in _send_monthly_kis_briefing()",
-        3
-      ],
-      [
-        "quant_screener.py:1359 in run_us_quant_screening()",
-        2
-      ],
-      [
-        "telegram_interactive_bot.py:2801 in send_telegram_chunked()",
-        2
-      ]
-    ],
-    "top_api_codes": [
-      [
-        "ReadTimeout",
-        7
-      ],
-      [
-        "HTTP_400",
-        7
-      ]
-    ],
+    "checkpoints": {},
+    "top_errors": [],
+    "top_code_locations": [],
+    "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 1385,
-      "Thread-207 (_worker)": 3,
-      "Thread-208 (_worker)": 1,
-      "Thread-222 (_worker)": 36,
-      "MainThread": 6,
-      "Thread-226 (_worker)": 1,
-      "Thread-230 (_worker)": 2,
-      "Thread-238 (_worker)": 3,
-      "Thread-242 (_worker)": 2,
-      "Thread-246 (_worker)": 38,
-      "Thread-250 (_worker)": 1,
-      "Thread-254 (_worker)": 2,
-      "Thread-258 (_worker)": 1,
-      "Thread-266 (_worker)": 2,
-      "Thread-270 (_worker)": 1,
-      "Thread-274 (_worker)": 1,
-      "Thread-278 (_worker)": 23,
-      "Thread-282 (_worker)": 2,
-      "Thread-286 (_worker)": 4,
-      "Thread-290 (_worker)": 2,
-      "Thread-292 (_worker)": 1,
-      "Thread-293 (_worker)": 1,
-      "Thread-294 (_worker)": 26,
-      "Thread-298 (_worker)": 1,
-      "Thread-345 (_worker)": 17,
-      "Thread-5 (_worker)": 2,
-      "ThreadPoolExecutor-0_0": 1,
-      "Thread-6 (_w)": 2,
-      "Thread-8 (_worker)": 22,
-      "ThreadPoolExecutor-7_0": 2,
-      "Thread-10 (_worker)": 1,
-      "Thread-14 (_worker)": 1,
-      "Thread-17 (_worker)": 22,
-      "Thread-19 (_worker)": 1,
-      "Thread-23 (_worker)": 1,
-      "Thread-26 (_worker)": 22,
-      "Thread-28 (_worker)": 1
+      "Thread-2 (monitor)": 1
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 364,
+      "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 61,
+      "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
-      "orders_executed": 2,
-      "telegram_delivery_fails": 3,
-      "toss_orders_executed": 4,
+      "orders_executed": 0,
+      "telegram_delivery_fails": 0,
+      "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 770,
+      "guardrail_blocks": 0,
       "watchdog_recoveries": 0
     }
   },
@@ -9197,7 +8862,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-08 06:02:22"
+    "balance_as_of": "2026-12-08 06:13:06"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9404,10 +9069,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 458.51,
+        "lastPrice": 459.38,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -3.5,
-        "profitLossAmount": -16.67,
+        "profitLossRate": -3.32,
+        "profitLossAmount": -15.8,
         "rsi": 32.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9443,7 +9108,7 @@
         "quant_factors": {
           "ma20": 497.41,
           "above_ma20": false,
-          "ma20_gap_pct": -7.8,
+          "ma20_gap_pct": -7.6,
           "ma60": 512.97,
           "ma20_above_ma60": false,
           "rsi": 32.5,
@@ -9453,7 +9118,7 @@
           "atr_pct": 3.32,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 68.0,
+          "vol_ratio_pct": 69.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +1.8%)",
           "wick_penalty": false,
           "rs_alpha_pct": -11.8,
@@ -9475,10 +9140,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 287.65,
+        "lastPrice": 287.9,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -1.72,
-        "profitLossAmount": -10.083029,
+        "profitLossRate": -1.63,
+        "profitLossAmount": -9.583029,
         "rsi": 47.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9514,7 +9179,7 @@
         "quant_factors": {
           "ma20": 285.43,
           "above_ma20": true,
-          "ma20_gap_pct": 0.8,
+          "ma20_gap_pct": 0.9,
           "ma60": 316.26,
           "ma20_above_ma60": false,
           "rsi": 47.0,
@@ -9524,7 +9189,7 @@
           "atr_pct": 4.16,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 62.0,
+          "vol_ratio_pct": 63.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 2.8,
@@ -9595,7 +9260,7 @@
           "atr_pct": 2.63,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 89.0,
+          "vol_ratio_pct": 101.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 5.8,
@@ -9666,7 +9331,7 @@
           "atr_pct": 2.35,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 86.0,
+          "vol_ratio_pct": 87.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 1.4,
@@ -9688,10 +9353,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 96.34,
+        "lastPrice": 96.35,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 9.45,
-        "profitLossAmount": 33.28,
+        "profitLossRate": 9.46,
+        "profitLossAmount": 33.32,
         "rsi": 53.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9759,10 +9424,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 203.16,
+        "lastPrice": 202.81,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": -0.36,
-        "profitLossAmount": -0.74,
+        "profitLossRate": -0.53,
+        "profitLossAmount": -1.09,
         "rsi": 57.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9798,7 +9463,7 @@
         "quant_factors": {
           "ma20": 198.57,
           "above_ma20": true,
-          "ma20_gap_pct": 2.3,
+          "ma20_gap_pct": 2.1,
           "ma60": 193.73,
           "ma20_above_ma60": true,
           "rsi": 57.7,
@@ -9808,7 +9473,7 @@
           "atr_pct": 2.1,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 83.0,
+          "vol_ratio_pct": 98.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.9,
@@ -9830,10 +9495,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.48,
+        "lastPrice": 35.51,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.42,
-        "profitLossAmount": 9.4056,
+        "profitLossRate": 3.51,
+        "profitLossAmount": 9.6456,
         "rsi": 53.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9869,7 +9534,7 @@
         "quant_factors": {
           "ma20": 35.35,
           "above_ma20": true,
-          "ma20_gap_pct": 0.4,
+          "ma20_gap_pct": 0.5,
           "ma60": 34.51,
           "ma20_above_ma60": true,
           "rsi": 53.5,
@@ -9996,7 +9661,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-07.jsonl",
+      "active_file": "flight_log_2026-12-08.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
