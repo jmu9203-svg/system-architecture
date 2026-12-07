@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:25:24",
+  "updated_at": "2026-12-08 06:26:43",
   "battery": "84% (⚡ 충전 중, 23.5°C)",
   "market_intel": {
     "updated_at": "2026-12-07 08:31:11",
@@ -224,16 +224,16 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-08 06:24:18",
-    "checked_ts": 1796678658,
+    "checked_at": "2026-12-08 06:25:35",
+    "checked_ts": 1796678735,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-07",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 11,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 28,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 1,
     "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473111,
@@ -8549,23 +8549,69 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-08.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-08.jsonl",
-    "period": "2026-12-08 06:13:30 ~ 2026-12-08 06:24:44",
-    "commit_hash": "ota-6229939",
-    "total_events": 2,
-    "error_count": 0,
-    "warn_count": 2,
+    "period": "2026-12-08 06:13:30 ~ 2026-12-08 06:26:02",
+    "commit_hash": "ota-310f4bc, ota-6229939",
+    "total_events": 5,
+    "error_count": 1,
+    "warn_count": 3,
     "level_counts": {
-      "WARN": 2
+      "WARN": 3,
+      "INFO": 1,
+      "ERROR": 1
     },
     "categories": {
-      "KIS_API": 2
+      "KIS_API": 3,
+      "CHECKPOINT": 2
     },
-    "checkpoints": {},
-    "top_errors": [],
-    "top_code_locations": [],
+    "checkpoints": {
+      "AUTO_OTA": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-08 06:25:29",
+        "last_summary": "[AUTO_OTA] OK: OTA 업데이트 적용 완료 (36파일 / reason=auto_patch / changed=shared_utils.py, strategy_plan.json, telegram_interactive_bot.py, toss_advisor.py, toss_index.html)"
+      },
+      "TOSS_5M_MONITOR": {
+        "OK": 0,
+        "SKIP": 0,
+        "FAIL": 1,
+        "last_ts": "2026-12-08 06:25:53",
+        "last_summary": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)"
+      }
+    },
+    "top_errors": [
+      {
+        "ts": "2026-12-08 06:25:53",
+        "ver": "ota-310f4bc",
+        "thread": "Thread-2 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": false,
+          "us_open": true,
+          "sells": 0,
+          "errors": 6
+        }
+      }
+    ],
+    "top_code_locations": [
+      [
+        "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        1
+      ]
+    ],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2
+      "Thread-2 (monitor)": 4,
+      "Thread-30 (_worker)": 1
     },
     "stats": {
       "api_throttles": 0,
@@ -8637,6 +8683,10 @@
       "us_require_breakout_20d": true,
       "us_ma20_break_buffer_pct": 1.5,
       "us_ma20_break_min_days": 4,
+      "enable_us_extended_hours_exit": true,
+      "us_extended_exit_confirm_ticks": 2,
+      "us_extended_limit_buffer_pct": 0.8,
+      "us_extended_confirm_max_age_sec": 1200,
       "allowed_windows_kst": [
         "10:00-15:15"
       ],
@@ -8862,7 +8912,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-08 06:24:19"
+    "balance_as_of": "2026-12-08 06:25:35"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8979,7 +9029,7 @@
           "vol_ratio_pct": 78.0,
           "candle_desc": "윗꼬리 양봉 저항(고점 대비 -3.0%)",
           "wick_penalty": true,
-          "rs_alpha_pct": 7.7,
+          "rs_alpha_pct": null,
           "flow_short": "외 -6.0만 · 기 -8.0만",
           "quant_score": 75,
           "ai_catalyst_score": 2,
@@ -9050,7 +9100,7 @@
           "vol_ratio_pct": 62.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 4.2,
+          "rs_alpha_pct": null,
           "flow_short": "외 +2.3만 · 기 -1.0만",
           "quant_score": 80,
           "ai_catalyst_score": 0,
@@ -9069,10 +9119,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 458.77,
+        "lastPrice": 458.8,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -3.45,
-        "profitLossAmount": -16.41,
+        "profitLossRate": -3.44,
+        "profitLossAmount": -16.38,
         "rsi": 32.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9121,7 +9171,7 @@
           "vol_ratio_pct": 69.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +1.8%)",
           "wick_penalty": false,
-          "rs_alpha_pct": -11.8,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 44,
           "ai_catalyst_score": 0,
@@ -9140,10 +9190,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 287.65,
+        "lastPrice": 287.64,
         "averagePurchasePrice": 292.691514,
         "profitLossRate": -1.72,
-        "profitLossAmount": -10.083029,
+        "profitLossAmount": -10.103029,
         "rsi": 47.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9192,7 +9242,7 @@
           "vol_ratio_pct": 63.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 2.8,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 64,
           "ai_catalyst_score": 0,
@@ -9263,7 +9313,7 @@
           "vol_ratio_pct": 101.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 5.8,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9334,7 +9384,7 @@
           "vol_ratio_pct": 87.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 1.4,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 46,
           "ai_catalyst_score": 0,
@@ -9405,7 +9455,7 @@
           "vol_ratio_pct": 97.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 2.4,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 57,
           "ai_catalyst_score": 0,
@@ -9476,7 +9526,7 @@
           "vol_ratio_pct": 98.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 8.9,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 1,
@@ -9495,10 +9545,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.5,
+        "lastPrice": 35.49,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.48,
-        "profitLossAmount": 9.5656,
+        "profitLossRate": 3.45,
+        "profitLossAmount": 9.4856,
         "rsi": 53.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9547,7 +9597,7 @@
           "vol_ratio_pct": 91.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 2.6,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 1,
@@ -9618,7 +9668,7 @@
           "vol_ratio_pct": 96.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 1.7,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 41,
           "ai_catalyst_score": 0,
