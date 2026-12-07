@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 07:11:52",
+  "updated_at": "2026-12-08 07:18:05",
   "battery": "84% (⚡ 충전 중, 24.6°C)",
   "market_intel": {
     "updated_at": "2026-12-07 08:31:11",
@@ -224,17 +224,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-08 07:11:12",
-    "checked_ts": 1796681472,
+    "checked_at": "2026-12-08 07:17:01",
+    "checked_ts": 1796681821,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-08",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 11,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 25,
+    "scheduler_heartbeat_sec_ago": 10,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2459811,
     "market_opened_today": false,
@@ -8546,19 +8546,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-08.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-08.jsonl",
-    "period": "2026-12-08 06:13:30 ~ 2026-12-08 07:11:30",
+    "period": "2026-12-08 06:13:30 ~ 2026-12-08 07:17:26",
     "commit_hash": "ota-7849905, ota-310f4bc, ota-6229939",
-    "total_events": 18,
-    "error_count": 9,
-    "warn_count": 7,
+    "total_events": 20,
+    "error_count": 10,
+    "warn_count": 8,
     "level_counts": {
-      "WARN": 7,
+      "WARN": 8,
       "INFO": 2,
-      "ERROR": 9
+      "ERROR": 10
     },
     "categories": {
-      "KIS_API": 7,
-      "CHECKPOINT": 11
+      "KIS_API": 8,
+      "CHECKPOINT": 12
     },
     "checkpoints": {
       "AUTO_OTA": {
@@ -8571,8 +8571,8 @@
       "TOSS_5M_MONITOR": {
         "OK": 0,
         "SKIP": 0,
-        "FAIL": 9,
-        "last_ts": "2026-12-08 07:11:30",
+        "FAIL": 10,
+        "last_ts": "2026-12-08 07:17:17",
         "last_summary": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)"
       }
     },
@@ -8765,12 +8765,33 @@
           "sells": 0,
           "errors": 6
         }
+      },
+      {
+        "ts": "2026-12-08 07:17:17",
+        "ver": "ota-7849905",
+        "thread": "Thread-3 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": false,
+          "us_open": true,
+          "sells": 0,
+          "errors": 6
+        }
       }
     ],
     "top_code_locations": [
       [
         "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        9
+        10
       ]
     ],
     "top_api_codes": [],
@@ -8778,7 +8799,7 @@
       "Thread-2 (monitor)": 7,
       "Thread-30 (_worker)": 1,
       "Thread-7 (_worker)": 1,
-      "Thread-3 (monitor)": 9
+      "Thread-3 (monitor)": 11
     },
     "stats": {
       "api_throttles": 0,
@@ -9079,7 +9100,7 @@
         "qty": 0
       }
     ],
-    "balance_as_of": "2026-12-08 07:11:12"
+    "balance_as_of": "2026-12-08 07:17:01"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9286,10 +9307,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 459.32,
+        "lastPrice": 459.64,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -3.33,
-        "profitLossAmount": -15.86,
+        "profitLossRate": -3.27,
+        "profitLossAmount": -15.54,
         "rsi": 32.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9325,7 +9346,7 @@
         "quant_factors": {
           "ma20": 497.41,
           "above_ma20": false,
-          "ma20_gap_pct": -7.7,
+          "ma20_gap_pct": -7.6,
           "ma60": 512.97,
           "ma20_above_ma60": false,
           "rsi": 32.5,
@@ -9357,10 +9378,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 287.91,
+        "lastPrice": 288.2,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -1.63,
-        "profitLossAmount": -9.563029,
+        "profitLossRate": -1.53,
+        "profitLossAmount": -8.983029,
         "rsi": 47.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9396,7 +9417,7 @@
         "quant_factors": {
           "ma20": 285.43,
           "above_ma20": true,
-          "ma20_gap_pct": 0.9,
+          "ma20_gap_pct": 1.0,
           "ma60": 316.26,
           "ma20_above_ma60": false,
           "rsi": 47.0,
@@ -9428,10 +9449,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 64.72,
+        "lastPrice": 64.68,
         "averagePurchasePrice": 62.89,
-        "profitLossRate": 2.9,
-        "profitLossAmount": 1.83,
+        "profitLossRate": 2.84,
+        "profitLossAmount": 1.79,
         "rsi": 61.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9467,7 +9488,7 @@
         "quant_factors": {
           "ma20": 61.94,
           "above_ma20": true,
-          "ma20_gap_pct": 4.5,
+          "ma20_gap_pct": 4.4,
           "ma60": 61.61,
           "ma20_above_ma60": true,
           "rsi": 61.0,
@@ -9641,10 +9662,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 203.21,
+        "lastPrice": 203.24,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": -0.33,
-        "profitLossAmount": -0.69,
+        "profitLossRate": -0.32,
+        "profitLossAmount": -0.66,
         "rsi": 57.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9680,7 +9701,7 @@
         "quant_factors": {
           "ma20": 198.57,
           "above_ma20": true,
-          "ma20_gap_pct": 2.3,
+          "ma20_gap_pct": 2.4,
           "ma60": 193.73,
           "ma20_above_ma60": true,
           "rsi": 57.7,
@@ -9712,10 +9733,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.49,
+        "lastPrice": 35.5,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 3.45,
-        "profitLossAmount": 9.4856,
+        "profitLossRate": 3.48,
+        "profitLossAmount": 9.5656,
         "rsi": 53.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
