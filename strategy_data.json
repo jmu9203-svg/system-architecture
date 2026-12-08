@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:50:38",
+  "updated_at": "2026-12-09 06:51:58",
   "battery": "85% (⚡ 충전 중, 24.4°C)",
   "market_intel": {
     "updated_at": "2026-12-08 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-09 06:49:16",
-    "checked_ts": 1796766556,
+    "checked_at": "2026-12-09 06:50:47",
+    "checked_ts": 1796766647,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-08",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 10,
-    "toss_bot_sec_ago": 3,
-    "toss_strategy_monitor_sec_ago": 14,
-    "scheduler_heartbeat_sec_ago": 24,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 1,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2458088,
     "market_opened_today": true,
@@ -8565,26 +8565,35 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-09.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-09.jsonl",
-    "period": "2026-12-09 06:13:42 ~ 2026-12-09 06:49:36",
-    "commit_hash": "ota-c0f818f",
-    "total_events": 11,
-    "error_count": 7,
-    "warn_count": 4,
+    "period": "2026-12-09 06:13:42 ~ 2026-12-09 06:51:20",
+    "commit_hash": "ota-ddaf2f3, ota-c0f818f",
+    "total_events": 15,
+    "error_count": 8,
+    "warn_count": 5,
     "level_counts": {
-      "ERROR": 7,
-      "WARN": 4
+      "ERROR": 8,
+      "WARN": 5,
+      "INFO": 2
     },
     "categories": {
-      "CHECKPOINT": 7,
-      "KIS_API": 4
+      "CHECKPOINT": 9,
+      "KIS_API": 5,
+      "TELEGRAM": 1
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 0,
+        "OK": 1,
         "SKIP": 0,
         "FAIL": 7,
-        "last_ts": "2026-12-09 06:49:34",
-        "last_summary": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)"
+        "last_ts": "2026-12-09 06:51:12",
+        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
+      },
+      "AUTO_OTA": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-09 06:50:41",
+        "last_summary": "[AUTO_OTA] OK: OTA 업데이트 적용 완료 (36파일 / reason=auto_patch / changed=toss_advisor.py)"
       }
     },
     "top_errors": [
@@ -8734,17 +8743,40 @@
           "sells": 0,
           "errors": 5
         }
+      },
+      {
+        "ts": "2026-12-09 06:50:41",
+        "ver": "ota-c0f818f",
+        "thread": "Thread-78 (_worker)",
+        "loc": "telegram_interactive_bot.py:2871 in send_telegram_chunked()",
+        "lvl": "ERROR",
+        "cat": "TELEGRAM",
+        "msg": "텔레그램 통신 예외: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
+        "error_type": "ReadTimeout",
+        "error_str": "HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "error_type": "ReadTimeout",
+          "error_str": "HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
+          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 540, in _make_request\n    response = conn.getresponse()\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 638, in getresponse\n    httplib_response = super().getresponse()\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 1459, in getresponse\n    response.begin()\n    ~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 336, in begin\n    version, status, reason = self._read_status()\n                              ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 297, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/telegram_interactive_bot.py\", line 2857, in send_telegram_chunked\n    res = requests.post(url, json=payload, timeout=timeout)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 134, in post\n    return request(\"post\", url, data=data, json=json, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)\n"
+        }
       }
     ],
     "top_code_locations": [
       [
         "toss_advisor.py:8389 in run_toss_emergency_monitor()",
         7
+      ],
+      [
+        "telegram_interactive_bot.py:2871 in send_telegram_chunked()",
+        1
       ]
     ],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 11
+      "Thread-2 (monitor)": 13,
+      "Thread-78 (_worker)": 2
     },
     "stats": {
       "api_throttles": 0,
@@ -8756,7 +8788,7 @@
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 0,
+      "telegram_delivery_fails": 1,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
       "guardrail_blocks": 0,
@@ -9045,7 +9077,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-09 06:49:16"
+    "balance_as_of": "2026-12-09 06:50:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9162,7 +9194,7 @@
           "vol_ratio_pct": 73.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +3.6%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 5.7,
+          "rs_alpha_pct": null,
           "flow_short": "외 -7.3만 · 기 -3.9만",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9233,7 +9265,7 @@
           "vol_ratio_pct": 100.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +4.6%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 7.2,
+          "rs_alpha_pct": null,
           "flow_short": "외 +1.7만 · 기 +2.5만",
           "quant_score": 86,
           "ai_catalyst_score": 2,
@@ -9252,10 +9284,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 284.37,
+        "lastPrice": 284.41,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -2.84,
-        "profitLossAmount": -16.643029,
+        "profitLossRate": -2.82,
+        "profitLossAmount": -16.563029,
         "rsi": 45.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9304,7 +9336,7 @@
           "vol_ratio_pct": 70.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.0%)",
           "wick_penalty": true,
-          "rs_alpha_pct": 2.6,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 64,
           "ai_catalyst_score": 2,
@@ -9375,7 +9407,7 @@
           "vol_ratio_pct": 135.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -4.2%)",
           "wick_penalty": true,
-          "rs_alpha_pct": 3.8,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9446,7 +9478,7 @@
           "vol_ratio_pct": 141.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +5.8%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 5.4,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 64,
           "ai_catalyst_score": 1,
@@ -9517,7 +9549,7 @@
           "vol_ratio_pct": 79.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 4.9,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9588,7 +9620,7 @@
           "vol_ratio_pct": 74.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 7.6,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 2,
@@ -9659,7 +9691,7 @@
           "vol_ratio_pct": 80.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 3.6,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
           "ai_catalyst_score": 0,
@@ -9730,7 +9762,7 @@
           "vol_ratio_pct": 68.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 3.8,
+          "rs_alpha_pct": null,
           "flow_short": "미국장 (미제공)",
           "quant_score": 52,
           "ai_catalyst_score": 0,
