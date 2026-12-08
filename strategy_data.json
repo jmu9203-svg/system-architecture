@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 13:38:23",
+  "updated_at": "2026-12-08 13:47:03",
   "battery": "78% (🔋 배터리 사용 중, 23.0°C)",
   "market_intel": {
     "updated_at": "2026-12-08 08:30:22",
@@ -235,8 +235,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-08 13:37:45",
-    "checked_ts": 1796704665,
+    "checked_at": "2026-12-08 13:44:40",
+    "checked_ts": 1796705080,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-08",
@@ -244,27 +244,27 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 4,
     "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 10,
-    "scheduler_heartbeat_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 6,
+    "scheduler_heartbeat_sec_ago": 15,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2458088,
     "market_opened_today": true,
     "opening_confirmed": true,
-    "current_fund_eval": 2460263,
+    "current_fund_eval": 2460108,
     "peak_fund_eval": 2466503,
     "peak_budget_basis": 2500000,
-    "cur_dd_pct": -0.25,
+    "cur_dd_pct": -0.26,
     "mdd_pct": -0.29,
-    "fund_return_pct": -1.59,
+    "fund_return_pct": -1.6,
     "kospi200_base_price": 87886,
-    "kospi200_cur_price": 82590,
-    "kospi200_return_pct": -6.03,
-    "alpha_pct": 4.44,
+    "kospi200_cur_price": 82435,
+    "kospi200_return_pct": -6.2,
+    "alpha_pct": 4.6,
     "sector_map": {
-      "기타·분산섹터": 2104760,
-      "미국증시·글로벌빅테크": 71085
+      "기타·분산섹터": 2104620,
+      "미국증시·글로벌빅테크": 71070
     },
-    "sector_summary_str": "기타·분산섹터: 2,104,760원(시드대비 84.2%) | 미국증시·글로벌빅테크: 71,085원(시드대비 2.8%)",
+    "sector_summary_str": "기타·분산섹터: 2,104,620원(시드대비 84.2%) | 미국증시·글로벌빅테크: 71,070원(시드대비 2.8%)",
     "max_per_sector_krw": 1000000,
     "bought_today": [
       "TOSS:086280",
@@ -274,8 +274,8 @@
     "sold_today": [],
     "daily_stop_loss_count": 0,
     "stop_loss_history": {},
-    "daily_pnl_krw": 2175,
-    "daily_pnl_pct": 0.09,
+    "daily_pnl_krw": 2020,
+    "daily_pnl_pct": 0.08,
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
@@ -296,8 +296,8 @@
   "mdd_defense": {
     "scale": 1.0,
     "level": "NORMAL",
-    "cur_dd_pct": -0.25,
-    "reason": "고점 대비 -0.25% (정상 비중)"
+    "cur_dd_pct": -0.26,
+    "reason": "고점 대비 -0.26% (정상 비중)"
   },
   "ai_audit": {
     "updated_at": "2026-12-04 14:30:47",
@@ -8563,24 +8563,24 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-08.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-08.jsonl",
-    "period": "2026-12-08 06:13:30 ~ 2026-12-08 13:38:02",
+    "period": "2026-12-08 06:13:30 ~ 2026-12-08 13:46:22",
     "commit_hash": "ota-2b3a92e, ota-6229939, ota-7849905, ota-afc6e73, ota-310f4bc",
-    "total_events": 284,
-    "error_count": 164,
-    "warn_count": 38,
+    "total_events": 289,
+    "error_count": 167,
+    "warn_count": 40,
     "level_counts": {
-      "WARN": 38,
+      "WARN": 40,
       "INFO": 82,
-      "ERROR": 164
+      "ERROR": 167
     },
     "categories": {
-      "KIS_API": 36,
-      "CHECKPOINT": 190,
+      "KIS_API": 37,
+      "CHECKPOINT": 193,
       "TOSS_DECISION_SNAPSHOT": 53,
       "TELEGRAM": 2,
       "TOSS_ORDER": 1,
       "WATCHDOG_PEAK_REBASE": 1,
-      "AI_ENSEMBLE": 1
+      "AI_ENSEMBLE": 2
     },
     "checkpoints": {
       "AUTO_OTA": {
@@ -8593,8 +8593,8 @@
       "TOSS_5M_MONITOR": {
         "OK": 0,
         "SKIP": 0,
-        "FAIL": 134,
-        "last_ts": "2026-12-08 13:38:02",
+        "FAIL": 137,
+        "last_ts": "2026-12-08 13:44:59",
         "last_summary": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)"
       },
       "QUANT_SCREENER_KR": {
@@ -8641,69 +8641,6 @@
       }
     },
     "top_errors": [
-      {
-        "ts": "2026-12-08 13:16:08",
-        "ver": "ota-2b3a92e",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": true,
-          "us_open": true,
-          "sells": 0,
-          "errors": 6
-        }
-      },
-      {
-        "ts": "2026-12-08 13:19:13",
-        "ver": "ota-2b3a92e",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": true,
-          "us_open": true,
-          "sells": 0,
-          "errors": 6
-        }
-      },
-      {
-        "ts": "2026-12-08 13:21:19",
-        "ver": "ota-2b3a92e",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": true,
-          "us_open": true,
-          "sells": 0,
-          "errors": 6
-        }
-      },
       {
         "ts": "2026-12-08 13:23:39",
         "ver": "ota-2b3a92e",
@@ -8850,12 +8787,75 @@
           "sells": 0,
           "errors": 6
         }
+      },
+      {
+        "ts": "2026-12-08 13:40:33",
+        "ver": "ota-2b3a92e",
+        "thread": "Thread-2 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": true,
+          "us_open": true,
+          "sells": 0,
+          "errors": 6
+        }
+      },
+      {
+        "ts": "2026-12-08 13:42:38",
+        "ver": "ota-2b3a92e",
+        "thread": "Thread-2 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": true,
+          "us_open": true,
+          "sells": 0,
+          "errors": 6
+        }
+      },
+      {
+        "ts": "2026-12-08 13:44:59",
+        "ver": "ota-2b3a92e",
+        "thread": "Thread-2 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 6건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": true,
+          "us_open": true,
+          "sells": 0,
+          "errors": 6
+        }
       }
     ],
     "top_code_locations": [
       [
         "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        134
+        137
       ],
       [
         "telegram_interactive_bot.py:257 in _send_monthly_kis_briefing()",
@@ -8872,7 +8872,7 @@
     ],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 71,
+      "Thread-2 (monitor)": 75,
       "Thread-30 (_worker)": 23,
       "Thread-7 (_worker)": 3,
       "Thread-3 (monitor)": 108,
@@ -8914,7 +8914,8 @@
       "Thread-8 (_worker)": 2,
       "Thread-9 (_worker)": 1,
       "Thread-10 (_worker)": 1,
-      "ThreadPoolExecutor-3_0": 1
+      "ThreadPoolExecutor-3_0": 1,
+      "ThreadPoolExecutor-9_0": 1
     },
     "stats": {
       "api_throttles": 0,
@@ -9215,7 +9216,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-08 13:37:45"
+    "balance_as_of": "2026-12-08 13:44:40"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9284,8 +9285,8 @@
         "averagePurchasePrice": 68500.0,
         "profitLossRate": -1.45,
         "profitLossAmount": -1000.0,
-        "rsi": 62.4,
-        "investor_summary": "최근(12-08) 순매수: 외인 -121,545주, 기관 +17,000주 | [5일누적: 외인 +334,443주, 기관 -401,529주]",
+        "rsi": 62.6,
+        "investor_summary": "최근(12-08) 순매수: 외인 -127,014주, 기관 +17,000주 | [5일누적: 외인 +328,974주, 기관 -401,529주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 83,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9317,12 +9318,12 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 63170.0,
+          "ma20": 63175.0,
           "above_ma20": true,
-          "ma20_gap_pct": 6.9,
-          "ma60": 56402.5,
+          "ma20_gap_pct": 6.8,
+          "ma60": 56404.17,
           "ma20_above_ma60": true,
-          "rsi": 62.4,
+          "rsi": 62.6,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9330,10 +9331,10 @@
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
           "vol_ratio_pct": 78.0,
-          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.1%)",
+          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.3%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 4.6,
-          "flow_short": "외 -12.2만 · 기 +1.7만",
+          "rs_alpha_pct": 4.8,
+          "flow_short": "외 -12.7만 · 기 +1.7만",
           "quant_score": 80,
           "ai_catalyst_score": 3,
           "ai_fatal_risk": false,
@@ -9351,12 +9352,12 @@
         "marketCountry": "KR",
         "currency": "KRW",
         "quantity": 4.0,
-        "lastPrice": 213000.0,
+        "lastPrice": 212500.0,
         "averagePurchasePrice": 209250.0,
-        "profitLossRate": 1.79,
-        "profitLossAmount": 15000.0,
-        "rsi": 59.8,
-        "investor_summary": "최근(12-08) 순매수: 외인 +12,710주, 기관 +3,000주 | [5일누적: 외인 +136,838주, 기관 -23,705주]",
+        "profitLossRate": 1.55,
+        "profitLossAmount": 13000.0,
+        "rsi": 59.5,
+        "investor_summary": "최근(12-08) 순매수: 외인 +12,937주, 기관 +3,000주 | [5일누적: 외인 +137,065주, 기관 -23,705주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 87,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9388,12 +9389,12 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 203180.0,
+          "ma20": 203155.0,
           "above_ma20": true,
-          "ma20_gap_pct": 4.8,
-          "ma60": 196375.0,
+          "ma20_gap_pct": 4.6,
+          "ma60": 196366.67,
           "ma20_above_ma60": true,
-          "rsi": 59.8,
+          "rsi": 59.5,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9401,9 +9402,9 @@
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
           "vol_ratio_pct": 110.0,
-          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +4.2%)",
+          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +3.9%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 7.2,
+          "rs_alpha_pct": 6.9,
           "flow_short": "외 +1.3만 · 기 +3.0천",
           "quant_score": 86,
           "ai_catalyst_score": 1,
@@ -9422,40 +9423,40 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 459.76,
+        "lastPrice": 459.73,
         "averagePurchasePrice": 475.18,
-        "profitLossRate": -3.24,
-        "profitLossAmount": -15.42,
+        "profitLossRate": -3.25,
+        "profitLossAmount": -15.45,
         "rsi": 33.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 43,
+        "ai_score": 44,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -1점)] (Groq:gpt-oss-120b(통과 촉매-1), Google:3.5-flash-lite(통과 촉매-1))] 마이크로소프트는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으며, RSI가 30대 초반으로 과매도 상태입니다. 최근 뉴스는 주가 하락 원인으로 OpenAI 성장 둔화 등을 언급하고 있어 단기적인 하방 압력이 존재하지만, 구조적 펀더멘털 변화는 아직 없습니다.",
-        "checked_at": "2026-12-08 09:42:01",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:flash-lite-latest(통과 촉매+1))] 마이크로소프트는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으며, RSI가 저조해 매도 압력이 존재합니다. 다만 일부 애널리스트의 매수 의견과 AI·클라우드 수요 지속 기대가 단기 반등 가능성을 시사합니다.",
+        "checked_at": "2026-12-08 13:45:03",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 44,
-        "ai_catalyst_score": -1,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 72,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": -1
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 72,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": -1
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 -1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9477,7 +9478,7 @@
           "rs_alpha_pct": -11.6,
           "flow_short": "미국장 (미제공)",
           "quant_score": 44,
-          "ai_catalyst_score": -1,
+          "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9493,17 +9494,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 288.9,
+        "lastPrice": 288.83,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -1.29,
-        "profitLossAmount": -7.583029,
+        "profitLossRate": -1.31,
+        "profitLossAmount": -7.723029,
         "rsi": 47.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 66,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 제미니 나노 모델의 사용자 참여도 급증 및 AI 확장 기대감으로 알파벳 주가가 상승세를 보이며 긍정적인 모멘텀을 형성하고 있습니다. 거래량이 20일 평균을 밑돌며 음봉 조정을 거치고 있으나, 현금흐름 전망과 기술적 지지선을 바탕으로 안정적인 홀딩 관점이 유효합니다.",
-        "checked_at": "2026-12-08 09:42:07",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:flash-lite-latest(통과 촉매+3))] 알파벳 A는 20일 이동평균 위에서 거래되고 최근 양봉이 지속돼 단기 상승 추세를 보이고 있습니다. 최신 뉴스에서 AI 확장 및 현금 흐름 전망이 긍정적으로 평가돼 단기적인 상승 모멘텀이 기대됩니다.",
+        "checked_at": "2026-12-08 13:45:14",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 64,
         "ai_catalyst_score": 2,
@@ -9530,10 +9531,10 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 285.47,
+          "ma20": 285.46,
           "above_ma20": true,
           "ma20_gap_pct": 1.2,
-          "ma60": 315.26,
+          "ma60": 315.25,
           "ma20_above_ma60": false,
           "rsi": 47.8,
           "breakout_10d": false,
@@ -9573,8 +9574,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 브리스톨 마이어스 스큅은 20일선 위에서 단기 상승 추세를 유지하며 완만한 음봉 조정을 거치고 있습니다. 밸류에이션 매력과 안정적인 주가 흐름이 이어지고 있으나 특별한 대형 촉매는 부재합니다.",
-        "checked_at": "2026-12-08 09:42:15",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:flash-lite-latest(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 상승 추세와 함께 거래량이 유입되며 20일선 위에서 양호한 반등세를 보이고 있습니다. 메가머저 루머 소강 속 파이프라인 가치에 대한 평가가 이어지며 중립적인 모멘텀을 유지하고 있습니다.",
+        "checked_at": "2026-12-08 13:45:20",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 0,
@@ -9642,22 +9643,22 @@
         "rsi": 44.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 46,
+        "ai_score": 41,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+0))] 찰스 슈왑은 20일선 하회 및 거래량 다소 부진으로 단기 조정 국면을 지나고 있습니다. 다만 CEO 스캔들 등 치명적 리스크는 확인되지 않아 표준 기술적 기준에 따른 대응이 유효합니다.",
-        "checked_at": "2026-12-08 09:42:24",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:flash-lite-latest(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 20일선 하회 및 음봉 조정 국면이나, 고객들의 종목 매수세와 긍정적 시장 평가가 유입되고 있습니다. 실적 및 거시경제 측면의 치명적 리스크는 부재하며 표준 수급 기준에 따른 대응이 필요합니다.",
+        "checked_at": "2026-12-08 13:45:27",
         "decision_engine": "QUANT_DECIDES",
-        "quant_score": 46,
+        "quant_score": 41,
         "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
@@ -9689,7 +9690,7 @@
           "wick_penalty": false,
           "rs_alpha_pct": 2.2,
           "flow_short": "미국장 (미제공)",
-          "quant_score": 46,
+          "quant_score": 41,
           "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
@@ -9710,13 +9711,13 @@
         "averagePurchasePrice": 88.02,
         "profitLossRate": 9.32,
         "profitLossAmount": 32.84,
-        "rsi": 53.2,
+        "rsi": 53.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 57,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+0))] 코카콜라는 20일선 아래에서 음봉 조정을 거치며 단기 횡보 흐름을 보이고 있으나, 특별한 치명적 악재는 발견되지 않았습니다. 현재 RSI와 거래량 지표 모두 중립적인 수준을 유지하고 있어 기존의 기술적 수급 기준에 따른 대응이 유효합니다.",
-        "checked_at": "2026-12-08 09:42:33",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:flash-lite-latest(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 코카콜라는 단기 조정 국면에서 거래량이 증가하며 20일선 아래에서 음봉 조정을 받고 있습니다. 특별한 치명적 악재는 부재하나 기술적으로는 단기 모멘텀 관리가 필요한 시점입니다.",
+        "checked_at": "2026-12-08 13:45:37",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 57,
         "ai_catalyst_score": 0,
@@ -9725,10 +9726,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
@@ -9748,7 +9749,7 @@
           "ma20_gap_pct": -0.6,
           "ma60": 92.62,
           "ma20_above_ma60": true,
-          "rsi": 53.2,
+          "rsi": 53.1,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9758,7 +9759,7 @@
           "vol_ratio_pct": 145.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 4.3,
+          "rs_alpha_pct": 4.2,
           "flow_short": "미국장 (미제공)",
           "quant_score": 57,
           "ai_catalyst_score": 0,
@@ -9786,8 +9787,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 76,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 최근 9거래일간의 가파른 상승세 이후 단기 음봉 조정을 거치며 숨 고르기에 돌입했습니다. 방위산업 섹터 내 탄탄한 수주 잔고 모멘텀이 유효하나, 일부 증권사의 투자의견 중립(Hold) 제시로 단기 변동성에 유의할 필요가 있습니다.",
-        "checked_at": "2026-12-08 09:42:43",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:flash-lite-latest(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+1))] 방산 섹터 전반의 수주 잔고(Backlog) 강세와 기관의 혼조세 속에서 RTX는 20일선 위에서 완만한 단기 상승 추세를 유지하고 있습니다. 거래량이 평균을 상회하며 음봉 조정을 거치고 있으나 특별한 치명적 리스크는 확인되지 않습니다.",
+        "checked_at": "2026-12-08 13:45:46",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 1,
@@ -9796,18 +9797,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
@@ -9857,8 +9858,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 안정적인 배당 성장과 장기 투자 매력을 강조하는 긍정적인 언론 보도가 이어지며 투자 심리를 지지하고 있습니다. 20일 이동평균선 상회 및 완만한 수급 흐름 속에서 양호한 방어력을 유지하고 있습니다.",
-        "checked_at": "2026-12-08 09:43:10",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] SCHD는 20일선을 상회하며 안정적인 단기 상승 추세와 양호한 거래량을 유지하고 있습니다. 배당 관련 긍정적 평가가 이어지고 있으나 특별한 대형 호재나 악재는 없어 중립적인 흐름을 보이고 있습니다.",
+        "checked_at": "2026-12-08 13:46:11",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 0,
@@ -9919,10 +9920,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 5.0,
-        "lastPrice": 100.48,
+        "lastPrice": 100.49,
         "averagePurchasePrice": 100.62,
-        "profitLossRate": -0.13,
-        "profitLossAmount": -0.7,
+        "profitLossRate": -0.12,
+        "profitLossAmount": -0.65,
         "rsi": 42.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
