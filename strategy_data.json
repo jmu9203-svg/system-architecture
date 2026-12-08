@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:20:16",
+  "updated_at": "2026-12-09 06:26:26",
   "battery": "85% (⚡ 충전 중, 24.4°C)",
   "market_intel": {
     "updated_at": "2026-12-08 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-09 06:19:38",
-    "checked_ts": 1796764778,
+    "checked_at": "2026-12-09 06:25:24",
+    "checked_ts": 1796765124,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-08",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 8,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 21,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 22,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2458088,
     "market_opened_today": true,
@@ -8565,25 +8565,25 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-09.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-09.jsonl",
-    "period": "2026-12-09 06:13:42 ~ 2026-12-09 06:19:56",
+    "period": "2026-12-09 06:13:42 ~ 2026-12-09 06:25:48",
     "commit_hash": "ota-c0f818f",
-    "total_events": 3,
-    "error_count": 2,
-    "warn_count": 1,
+    "total_events": 5,
+    "error_count": 3,
+    "warn_count": 2,
     "level_counts": {
-      "ERROR": 2,
-      "WARN": 1
+      "ERROR": 3,
+      "WARN": 2
     },
     "categories": {
-      "CHECKPOINT": 2,
-      "KIS_API": 1
+      "CHECKPOINT": 3,
+      "KIS_API": 2
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
         "OK": 0,
         "SKIP": 0,
-        "FAIL": 2,
-        "last_ts": "2026-12-09 06:19:56",
+        "FAIL": 3,
+        "last_ts": "2026-12-09 06:25:40",
         "last_summary": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)"
       }
     },
@@ -8629,17 +8629,38 @@
           "sells": 0,
           "errors": 5
         }
+      },
+      {
+        "ts": "2026-12-09 06:25:40",
+        "ver": "ota-c0f818f",
+        "thread": "Thread-2 (monitor)",
+        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
+        "lvl": "ERROR",
+        "cat": "CHECKPOINT",
+        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
+        "error_type": "",
+        "error_str": "",
+        "raw_snippet": "",
+        "msg_cd": null,
+        "ctx": {
+          "pipeline": "TOSS_5M_MONITOR",
+          "status": "FAIL",
+          "kr_active": false,
+          "us_open": true,
+          "sells": 0,
+          "errors": 5
+        }
       }
     ],
     "top_code_locations": [
       [
         "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        2
+        3
       ]
     ],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 3
+      "Thread-2 (monitor)": 5
     },
     "stats": {
       "api_throttles": 0,
@@ -8940,7 +8961,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-09 06:19:38"
+    "balance_as_of": "2026-12-09 06:25:25"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9147,10 +9168,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 284.32,
+        "lastPrice": 284.31,
         "averagePurchasePrice": 292.691514,
         "profitLossRate": -2.86,
-        "profitLossAmount": -16.743029,
+        "profitLossAmount": -16.763029,
         "rsi": 45.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9218,10 +9239,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 62.12,
+        "lastPrice": 62.2,
         "averagePurchasePrice": 62.89,
-        "profitLossRate": -1.22,
-        "profitLossAmount": -0.77,
+        "profitLossRate": -1.09,
+        "profitLossAmount": -0.69,
         "rsi": 50.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9257,7 +9278,7 @@
         "quant_factors": {
           "ma20": 61.93,
           "above_ma20": true,
-          "ma20_gap_pct": 0.3,
+          "ma20_gap_pct": 0.4,
           "ma60": 61.58,
           "ma20_above_ma60": true,
           "rsi": 50.0,
@@ -9338,7 +9359,7 @@
           "atr_pct": 2.54,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 139.0,
+          "vol_ratio_pct": 141.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +5.8%)",
           "wick_penalty": false,
           "rs_alpha_pct": 5.4,
@@ -9360,10 +9381,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 96.91,
+        "lastPrice": 96.94,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 10.09,
-        "profitLossAmount": 35.56,
+        "profitLossRate": 10.13,
+        "profitLossAmount": 35.68,
         "rsi": 56.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9399,7 +9420,7 @@
         "quant_factors": {
           "ma20": 96.88,
           "above_ma20": true,
-          "ma20_gap_pct": 0.0,
+          "ma20_gap_pct": 0.1,
           "ma60": 92.63,
           "ma20_above_ma60": true,
           "rsi": 56.3,
@@ -9431,10 +9452,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 203.59,
+        "lastPrice": 203.94,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": -0.15,
-        "profitLossAmount": -0.31,
+        "profitLossRate": 0.01,
+        "profitLossAmount": 0.04,
         "rsi": 58.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9470,7 +9491,7 @@
         "quant_factors": {
           "ma20": 198.94,
           "above_ma20": true,
-          "ma20_gap_pct": 2.3,
+          "ma20_gap_pct": 2.5,
           "ma60": 193.86,
           "ma20_above_ma60": true,
           "rsi": 58.3,
