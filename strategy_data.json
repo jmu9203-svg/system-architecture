@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:57:46",
+  "updated_at": "2026-12-09 07:04:00",
   "battery": "85% (⚡ 충전 중, 24.4°C)",
   "market_intel": {
     "updated_at": "2026-12-08 08:30:22",
@@ -235,20 +235,20 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-09 06:57:06",
-    "checked_ts": 1796767026,
+    "checked_at": "2026-12-09 07:02:55",
+    "checked_ts": 1796767375,
     "balance_ok": true,
     "accounting_v": 2,
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 11,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 20,
-    "scheduler_heartbeat_sec_ago": 5,
+    "main_bot_sec_ago": 6,
+    "toss_bot_sec_ago": 3,
+    "toss_strategy_monitor_sec_ago": 9,
+    "scheduler_heartbeat_sec_ago": 4,
     "monitor_heartbeat_sec_ago": 0,
-    "opening_fund_eval": 2458088,
-    "market_opened_today": true,
+    "opening_fund_eval": 2468798,
+    "market_opened_today": false,
     "opening_confirmed": true,
     "current_fund_eval": 2468798,
     "peak_fund_eval": 4172068,
@@ -266,18 +266,12 @@
     },
     "sector_summary_str": "기타·분산섹터: 2,113,160원(시드대비 84.5%) | 미국증시·글로벌빅테크: 71,220원(시드대비 2.8%)",
     "max_per_sector_krw": 1000000,
-    "bought_today": [
-      "TOSS:086280",
-      "360750",
-      "357870"
-    ],
-    "sold_today": [
-      "TOSS:MSFT"
-    ],
+    "bought_today": [],
+    "sold_today": [],
     "daily_stop_loss_count": 0,
     "stop_loss_history": {},
-    "daily_pnl_krw": 10710,
-    "daily_pnl_pct": 0.44,
+    "daily_pnl_krw": 0,
+    "daily_pnl_pct": 0.0,
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
@@ -8565,19 +8559,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-09.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-09.jsonl",
-    "period": "2026-12-09 06:13:42 ~ 2026-12-09 06:51:20",
+    "period": "2026-12-09 06:13:42 ~ 2026-12-09 07:03:20",
     "commit_hash": "ota-ddaf2f3, ota-c0f818f",
-    "total_events": 15,
+    "total_events": 16,
     "error_count": 8,
-    "warn_count": 5,
+    "warn_count": 6,
     "level_counts": {
       "ERROR": 8,
-      "WARN": 5,
+      "WARN": 6,
       "INFO": 2
     },
     "categories": {
       "CHECKPOINT": 9,
-      "KIS_API": 5,
+      "KIS_API": 6,
       "TELEGRAM": 1
     },
     "checkpoints": {
@@ -8775,7 +8769,7 @@
     ],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 13,
+      "Thread-2 (monitor)": 14,
       "Thread-78 (_worker)": 2
     },
     "stats": {
@@ -9077,7 +9071,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-09 06:57:06"
+    "balance_as_of": "2026-12-09 07:02:55"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9284,10 +9278,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 2.0,
-        "lastPrice": 284.35,
+        "lastPrice": 284.4,
         "averagePurchasePrice": 292.691514,
-        "profitLossRate": -2.84,
-        "profitLossAmount": -16.683029,
+        "profitLossRate": -2.83,
+        "profitLossAmount": -16.583029,
         "rsi": 45.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9497,10 +9491,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 4.0,
-        "lastPrice": 97.05,
+        "lastPrice": 97.04,
         "averagePurchasePrice": 88.02,
-        "profitLossRate": 10.25,
-        "profitLossAmount": 36.12,
+        "profitLossRate": 10.24,
+        "profitLossAmount": 36.08,
         "rsi": 56.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9688,7 +9682,7 @@
           "atr_pct": 1.49,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 80.0,
+          "vol_ratio_pct": 81.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 3.7,
@@ -9759,7 +9753,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 68.0,
+          "vol_ratio_pct": 69.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 3.9,
