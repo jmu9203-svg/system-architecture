@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:08:38",
+  "updated_at": "2026-12-10 06:14:55",
   "battery": "85% (⚡ 충전 중, 23.0°C)",
   "market_intel": {
     "updated_at": "2026-12-09 08:30:31",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-10 06:08:01",
-    "checked_ts": 1796850481,
+    "checked_at": "2026-12-10 06:13:47",
+    "checked_ts": 1796850827,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-09",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
+    "main_bot_sec_ago": 0,
     "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 1,
-    "scheduler_heartbeat_sec_ago": 17,
+    "toss_strategy_monitor_sec_ago": 17,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2464679,
     "market_opened_today": true,
@@ -8562,321 +8562,40 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-09.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-09.jsonl",
-    "period": "2026-12-09 06:13:42 ~ 2026-12-10 06:08:19",
-    "commit_hash": "ota-ddaf2f3, ota-c0f818f",
-    "total_events": 494,
-    "error_count": 8,
-    "warn_count": 97,
+    "file_name": "flight_log_2026-12-10.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-10.jsonl",
+    "period": "2026-12-10 06:14:12 ~ 2026-12-10 06:14:14",
+    "commit_hash": "ota-ddaf2f3",
+    "total_events": 3,
+    "error_count": 0,
+    "warn_count": 1,
     "level_counts": {
-      "ERROR": 8,
-      "WARN": 97,
-      "INFO": 389
+      "WARN": 1,
+      "INFO": 2
     },
     "categories": {
-      "CHECKPOINT": 76,
-      "KIS_API": 95,
-      "TELEGRAM": 3,
-      "TOSS_DECISION_SNAPSHOT": 311,
-      "TOSS_SNIPER_TRIGGER": 1,
-      "TOSS_KR_ENTRY_SIZING": 1,
-      "TOSS_BUY_EXEC_SNAPSHOT": 1,
-      "TOSS_ORDER": 3,
-      "AI_ENSEMBLE": 1,
-      "TOSS_EXIT": 2
+      "KIS_API": 1,
+      "TOSS_DECISION_SNAPSHOT": 2
     },
-    "checkpoints": {
-      "TOSS_5M_MONITOR": {
-        "OK": 25,
-        "SKIP": 0,
-        "FAIL": 7,
-        "last_ts": "2026-12-10 06:08:19",
-        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
-      },
-      "AUTO_OTA": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-09 06:50:41",
-        "last_summary": "[AUTO_OTA] OK: OTA 업데이트 적용 완료 (36파일 / reason=auto_patch / changed=toss_advisor.py)"
-      },
-      "QUANT_SCREENER_KR": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-09 14:35:58",
-        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 89종 -> 통과 7종 (['011200', '086280', '068270', '003490', '042660'])"
-      },
-      "QUANT_SCREENER_US": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-10 05:35:19",
-        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['V', 'GE', 'RTX', 'PG', 'PANW']"
-      },
-      "KIS_MONTHLY_ETF": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-09 09:00:22",
-        "last_summary": "[KIS_MONTHLY_ETF] OK: 2026-12 월간 배분을 이미 완료했습니다."
-      },
-      "KIS_5M_MONITOR": {
-        "OK": 14,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-10 05:40:29",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=414)"
-      },
-      "TOSS_SESSION_KR": {
-        "OK": 5,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-09 14:35:23",
-        "last_summary": "[TOSS_SESSION_KR] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
-      },
-      "TOSS_SNIPER_KR": {
-        "OK": 5,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-09 14:20:06",
-        "last_summary": "[TOSS_SNIPER_KR] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      },
-      "TOSS_SESSION_US": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-10 05:35:39",
-        "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
-      },
-      "TOSS_SNIPER_US": {
-        "OK": 7,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-10 05:55:19",
-        "last_summary": "[TOSS_SNIPER_US] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      }
-    },
-    "top_errors": [
-      {
-        "ts": "2026-12-09 06:13:42",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:19:56",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:25:40",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:31:50",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:37:36",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:43:49",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:49:34",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-2 (monitor)",
-        "loc": "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        "lvl": "ERROR",
-        "cat": "CHECKPOINT",
-        "msg": "[TOSS_5M_MONITOR] FAIL: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 5건)",
-        "error_type": "",
-        "error_str": "",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "pipeline": "TOSS_5M_MONITOR",
-          "status": "FAIL",
-          "kr_active": false,
-          "us_open": true,
-          "sells": 0,
-          "errors": 5
-        }
-      },
-      {
-        "ts": "2026-12-09 06:50:41",
-        "ver": "ota-c0f818f",
-        "thread": "Thread-78 (_worker)",
-        "loc": "telegram_interactive_bot.py:2871 in send_telegram_chunked()",
-        "lvl": "ERROR",
-        "cat": "TELEGRAM",
-        "msg": "텔레그램 통신 예외: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
-        "error_type": "ReadTimeout",
-        "error_str": "HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
-        "raw_snippet": "",
-        "msg_cd": null,
-        "ctx": {
-          "error_type": "ReadTimeout",
-          "error_str": "HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)",
-          "traceback": "Traceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 540, in _make_request\n    response = conn.getresponse()\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connection.py\", line 638, in getresponse\n    httplib_response = super().getresponse()\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 1459, in getresponse\n    response.begin()\n    ~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 336, in begin\n    version, status, reason = self._read_status()\n                              ~~~~~~~~~~~~~~~~~^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/http/client.py\", line 297, in _read_status\n    line = str(self.fp.readline(_MAXLINE + 1), \"iso-8859-1\")\n               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/socket.py\", line 729, in readinto\n    return self._sock.recv_into(b)\n           ~~~~~~~~~~~~~~~~~~~~^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1304, in recv_into\n    return self.read(nbytes, buffer)\n           ~~~~~~~~~^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/ssl.py\", line 1138, in read\n    return self._sslobj.read(len, buffer)\n           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 696, in send\n    resp = conn.urlopen(\n        method=request.method,\n    ...<9 lines>...\n        chunked=chunked,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 847, in urlopen\n    retries = retries.increment(\n        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/retry.py\", line 510, in increment\n    raise reraise(type(error), error, _stacktrace)\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/util/util.py\", line 39, in reraise\n    raise value\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 793, in urlopen\n    response = self._make_request(\n        conn,\n    ...<10 lines>...\n        **response_kw,\n    )\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 542, in _make_request\n    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)\n    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/urllib3/connectionpool.py\", line 373, in _raise_timeout\n    raise ReadTimeoutError(\n        self, url, f\"Read timed out. (read timeout={timeout_value})\"\n    ) from err\nurllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/data/data/com.termux/files/home/telegram_interactive_bot.py\", line 2857, in send_telegram_chunked\n    res = requests.post(url, json=payload, timeout=timeout)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 134, in post\n    return request(\"post\", url, data=data, json=json, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/data/data/com.termux/files/usr/lib/python3.14/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.telegram.org', port=443): Read timed out. (read timeout=12)\n"
-        }
-      }
-    ],
-    "top_code_locations": [
-      [
-        "toss_advisor.py:8389 in run_toss_emergency_monitor()",
-        7
-      ],
-      [
-        "telegram_interactive_bot.py:2871 in send_telegram_chunked()",
-        1
-      ]
-    ],
+    "checkpoints": {},
+    "top_errors": [],
+    "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 293,
-      "Thread-78 (_worker)": 2,
-      "Thread-15 (_worker)": 2,
-      "Thread-16 (_worker)": 1,
-      "Thread-30 (_worker)": 20,
-      "MainThread": 2,
-      "Thread-34 (_worker)": 2,
-      "Thread-38 (_worker)": 1,
-      "Thread-46 (_worker)": 7,
-      "Thread-54 (_worker)": 22,
-      "Thread-66 (_worker)": 1,
-      "Thread-83 (_worker)": 1,
-      "Thread-87 (_worker)": 21,
-      "Thread-99 (_worker)": 1,
-      "Thread-103 (_worker)": 23,
-      "Thread-154 (_worker)": 22,
-      "ThreadPoolExecutor-59_0": 1,
-      "Thread-155 (_worker)": 1,
-      "Thread-159 (_worker)": 1,
-      "Thread-162 (_worker)": 21,
-      "Thread-164 (_worker)": 1,
-      "Thread-168 (_worker)": 1,
-      "Thread-171 (_worker)": 22,
-      "Thread-173 (_worker)": 1,
-      "Thread-177 (_worker)": 1,
-      "Thread-180 (_worker)": 22,
-      "Thread-182 (_worker)": 1
+      "Thread-2 (monitor)": 3
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 233,
-      "ai_429_retries": 1,
-      "ai_backup_fallbacks": 312,
+      "api_naver_fallbacks": 2,
+      "ai_429_retries": 0,
+      "ai_backup_fallbacks": 2,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
-      "orders_executed": 3,
-      "telegram_delivery_fails": 3,
-      "toss_orders_executed": 5,
+      "orders_executed": 0,
+      "telegram_delivery_fails": 0,
+      "toss_orders_executed": 0,
       "toss_order_failures": 0,
       "guardrail_blocks": 0,
       "watchdog_recoveries": 0
@@ -9164,7 +8883,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-10 06:08:01"
+    "balance_as_of": "2026-12-10 06:13:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9513,10 +9232,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 93.41,
+        "lastPrice": 93.39,
         "averagePurchasePrice": 92.77,
-        "profitLossRate": 0.68,
-        "profitLossAmount": 0.64,
+        "profitLossRate": 0.66,
+        "profitLossAmount": 0.62,
         "rsi": 52.4,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9562,7 +9281,7 @@
           "atr_pct": 2.64,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 87.0,
+          "vol_ratio_pct": 89.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 3.7,
@@ -9633,7 +9352,7 @@
           "atr_pct": 2.02,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 81.0,
+          "vol_ratio_pct": 83.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 6.0,
@@ -9655,10 +9374,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 35.16,
+        "lastPrice": 35.17,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 2.49,
-        "profitLossAmount": 6.8456,
+        "profitLossRate": 2.52,
+        "profitLossAmount": 6.9256,
         "rsi": 49.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9821,7 +9540,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-09.jsonl",
+      "active_file": "flight_log_2026-12-10.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
