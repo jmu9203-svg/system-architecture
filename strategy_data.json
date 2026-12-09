@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:14:55",
+  "updated_at": "2026-12-10 06:20:44",
   "battery": "85% (⚡ 충전 중, 23.0°C)",
   "market_intel": {
     "updated_at": "2026-12-09 08:30:31",
@@ -235,16 +235,16 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-10 06:13:47",
-    "checked_ts": 1796850827,
+    "checked_at": "2026-12-10 06:20:03",
+    "checked_ts": 1796851203,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-09",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 17,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 3,
     "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2464679,
@@ -8883,7 +8883,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-10 06:13:47"
+    "balance_as_of": "2026-12-10 06:20:03"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9210,7 +9210,7 @@
           "atr_pct": 2.66,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 110.0,
+          "vol_ratio_pct": 111.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 2.6,
