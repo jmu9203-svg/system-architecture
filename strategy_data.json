@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-10 08:27:54",
+  "updated_at": "2026-12-10 08:31:23",
   "battery": "85% (⚡ 충전 중, 23.0°C)",
   "market_intel": {
-    "updated_at": "2026-12-09 08:30:31",
+    "updated_at": "2026-12-10 08:30:27",
     "fx_soxx_info": {
-      "usd_krw": "1,320.00",
-      "usd_krw_change": "0.50",
-      "usd_krw_rate": "0.04",
-      "soxx_price": "$130.40",
-      "soxx_pct": "-0.41%",
-      "summary": "원/달러 환율: 1,320.00원 (전일대비 0.50원 / 0.04%) | 미 필라델피아 반도체(SOXX): $130.40 (-0.41%)"
+      "usd_krw": "1,319.50",
+      "usd_krw_change": "0.00",
+      "usd_krw_rate": "0.00",
+      "soxx_price": "$137.00",
+      "soxx_pct": "+0.88%",
+      "summary": "원/달러 환율: 1,319.50원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $137.00 (+0.88%)"
     },
     "fred_macro": {
       "dgs10": {
         "value": "5.01",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": 0.05,
+        "chg_3m": 0.04,
         "trend_3m": "금리 횡보"
       },
       "dgs2": {
-        "value": "4.79",
-        "date": "2026-12-07",
+        "value": "4.83",
+        "date": "2026-12-08",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
       "t10y2y": {
-        "value": "0.18",
-        "date": "2026-12-08",
+        "value": "0.14",
+        "date": "2026-12-09",
         "name": "장단기 금리차(10Y-2Y)",
         "series_id": "T10Y2Y"
       },
@@ -48,10 +48,10 @@
       },
       "macro_3m_regime": {
         "dgs10_cur": 5.01,
-        "dgs10_date": "2026-12-07",
-        "dgs10_prev_3m": 4.96,
-        "dgs10_prev_date": "2026-09-11",
-        "dgs10_chg_3m": 0.05,
+        "dgs10_date": "2026-12-08",
+        "dgs10_prev_3m": 4.97,
+        "dgs10_prev_date": "2026-09-14",
+        "dgs10_chg_3m": 0.04,
         "dgs10_trend": "금리 횡보",
         "rate_rising": false,
         "fx_cur": 1317.46,
@@ -61,9 +61,9 @@
         "fx_chg_3m_pct": -2.09,
         "fx_trend": "환율 보합",
         "fx_weak": false,
-        "macro_summary": "미10Y 5.01%(+0.05%p/3M, 금리 횡보) | 원/달러 1,317.5원(-2.1%/3M, 환율 보합)"
+        "macro_summary": "미10Y 5.01%(+0.04%p/3M, 금리 횡보) | 원/달러 1,317.5원(-2.1%/3M, 환율 보합)"
       },
-      "summary": "미 국채10Y 5.01% | 연준 기준금리 3.88% | 장단기차 0.18%p | 원/달러 1317.46원 | 3개월 추세: 미10Y 5.01%(+0.05%p/3M, 금리 횡보) | 원/달러 1,317.5원(-2.1%/3M, 환율 보합)"
+      "summary": "미 국채10Y 5.01% | 연준 기준금리 3.88% | 장단기차 0.14%p | 원/달러 1317.46원 | 3개월 추세: 미10Y 5.01%(+0.04%p/3M, 금리 횡보) | 원/달러 1,317.5원(-2.1%/3M, 환율 보합)"
     },
     "last_rotation": {
       "rotated": false,
@@ -71,26 +71,26 @@
       "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "2026년 12월 9일(D-0) 브로드컴(AVGO)이 미국 장 마감 후 실적을 발표할 예정이며, 월가 EPS 예상치는 $3.45입니다. 필라델피아 반도체 지수(SOXX)가 소폭 하락(-0.41%)하며 관망세가 유입되고 있습니다.",
+    "us_bigtech_summary": "12월 17일(D-7) 마이크론(MU)의 실적발표가 예정되어 있으며 월가 EPS 예상치는 $37.95입니다. 필라델피아 반도체 지수(SOXX)는 +0.88% 상승하며 양호한 흐름을 보이고 있습니다.",
     "us_official_calendar": [
       {
-        "date": "2026-12-09",
-        "dday": 0,
-        "symbol": "AVGO",
-        "kr_name": "브로드컴",
+        "date": "2026-12-17",
+        "dday": 7,
+        "symbol": "MU",
+        "kr_name": "마이크론",
         "time_desc": "미 장마감 후(한국시간 익일 새벽 05:00경)",
-        "eps_forecast": "$3.45",
-        "quarter": "Oct/2026"
+        "eps_forecast": "$37.95",
+        "quarter": "Nov/2026"
       }
     ],
-    "kr_macro_summary": "원/달러 환율은 1,320.00원으로 안정세를 보이고 있으나, 코스피 5,200~5,300선 부근에서 외국인의 대규모 매도 공세가 이어지며 수급 변동성에 주의가 필요합니다. 미국 금리 결정 및 글로벌 기술주 흐름에 연동된 보수적 접근이 요구됩니다.",
-    "earnings_alert_level": "CAUTION",
+    "kr_macro_summary": "원/달러 환율은 1,319.50원으로 안정세를 보이고 있으나, 코스피 고점 경계감과 함께 외국인 수급의 변동성이 확대되고 있습니다. 국내 주요 종목들은 공식 IR 일정이 미등록(발표 완료) 상태로 개별 수급과 뉴욕 기술주 흐름에 연동되고 있습니다.",
+    "earnings_alert_level": "NORMAL",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "금일 유상증자 및 타법인 출자 공시 발생 및 외국인 수급 이탈 우려가 있으므로 추격 매수 자제 및 실적 확인 후 분할 매수",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "증권사 목표주가(462,857원) 및 HBM4 모멘텀을 주시하며 외국인 순매도 수급 유입 시 분할 매수 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -99,8 +99,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "풍문 또는 보도에 대한 부인 공시 및 브로드컴 실적 발표 직전인 만큼 변동성 확대에 대비해 신규 진입을 유보하고 관망",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "HBM 독점력에 따른 실적 상향 기조 유지 중이나 마이크론 실적 발표(12/17) 전까지 추격 매수 자제",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -109,8 +109,8 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "최근 잠정실적 공시 이후 로보틱스와 본업 모멘텀을 주시하되, 지수 전반의 외인 매도세 완화 여부 확인 후 대응",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "로보틱스 및 4분기 판매 반등 모멘텀을 확인하며 박스권 하단 중심의 보수적 접근",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -119,8 +119,8 @@
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "상각형 조건부 자본증권 발행 공시 및 안정적 펀더멘털을 바탕으로 조정 시 방어적 관점의 분할 접근 유효",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "업종 내 최고 수준의 안정감을 바탕으로 주주환원 정책 및 외국인 수급 연동 매매 집행",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -129,8 +129,8 @@
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(기업설명회 진행 중)",
-        "memo": "AI 사업 기회와 위협 요인이 혼재되어 있으므로, IR 개최 이후 제시되는 가이던스와 외국인 수급 방향성 체크 후 진입",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "AI 서비스 확대에 따른 기회 요인을 모니터링하되 기술주 조정 시 분할 접근",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -139,8 +139,8 @@
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
-        "memo": "데이터센터 및 전력기기 모멘텀은 유효하나 증시 전반의 변동성 확대 구간이므로 지지선 확인 후 보수적 접근",
+        "earnings_status": "공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "데이터센터 향 모멘텀과 마진 추이를 확인하며 변동성 이용 단기 트레이딩 수행",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -149,8 +149,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미국 브로드컴(AVGO) 실적 발표 및 SOXX 지수 흐름 연동",
-        "memo": "브로드컴 실적 및 미국 반도체 섹터의 방향성이 결정될 때까지 적극적인 베팅을 자제하고 지표 확인 우선",
+        "earnings_status": "12월 17일 마이크론 실적발표 대기 중",
+        "memo": "SOXX 지수 반등세($137.00)를 추종하되 미 빅테크 실적 대기 기간이므로 비중 조절 필요",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -8559,19 +8559,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-10.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-10.jsonl",
-    "period": "2026-12-10 06:14:12 ~ 2026-12-10 08:27:15",
+    "period": "2026-12-10 06:14:12 ~ 2026-12-10 08:30:27",
     "commit_hash": "ota-ddaf2f3",
-    "total_events": 32,
+    "total_events": 34,
     "error_count": 0,
     "warn_count": 12,
     "level_counts": {
       "WARN": 12,
-      "INFO": 20
+      "INFO": 22
     },
     "categories": {
       "KIS_API": 12,
       "TOSS_DECISION_SNAPSHOT": 18,
-      "CHECKPOINT": 2
+      "CHECKPOINT": 4
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8580,13 +8580,28 @@
         "FAIL": 0,
         "last_ts": "2026-12-10 08:09:18",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
+      },
+      "QUANT_SCREENER_KR": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-10 08:30:24",
+        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 88종 -> 통과 2종 (['068270', '086280'])"
+      },
+      "QUANT_SCREENER_US": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-10 08:30:27",
+        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['V', 'GE', 'RTX', 'AAPL', 'ABBV']"
       }
     },
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 32
+      "Thread-2 (monitor)": 32,
+      "Thread-197 (_worker)": 2
     },
     "stats": {
       "api_throttles": 0,
