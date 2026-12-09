@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:57:14",
+  "updated_at": "2026-12-10 07:03:30",
   "battery": "85% (⚡ 충전 중, 23.0°C)",
   "market_intel": {
     "updated_at": "2026-12-09 08:30:31",
@@ -235,20 +235,20 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-10 06:56:35",
-    "checked_ts": 1796853395,
+    "checked_at": "2026-12-10 07:02:25",
+    "checked_ts": 1796853745,
     "balance_ok": true,
     "accounting_v": 2,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 13,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 4,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 6,
+    "toss_strategy_monitor_sec_ago": 24,
     "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
-    "opening_fund_eval": 2464679,
-    "market_opened_today": true,
+    "opening_fund_eval": 2460894,
+    "market_opened_today": false,
     "opening_confirmed": true,
     "current_fund_eval": 2460894,
     "peak_fund_eval": 4172068,
@@ -266,17 +266,12 @@
     },
     "sector_summary_str": "기타·분산섹터: 2,105,460원(시드대비 84.2%) | 미국증시·글로벌빅테크: 70,770원(시드대비 2.8%)",
     "max_per_sector_krw": 1000000,
-    "bought_today": [
-      "TOSS:011200"
-    ],
-    "sold_today": [
-      "TOSS:GOOGL",
-      "TOSS:KO"
-    ],
+    "bought_today": [],
+    "sold_today": [],
     "daily_stop_loss_count": 0,
     "stop_loss_history": {},
-    "daily_pnl_krw": -3785,
-    "daily_pnl_pct": -0.15,
+    "daily_pnl_krw": 0,
+    "daily_pnl_pct": 0.0,
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
@@ -8564,31 +8559,31 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-10.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-10.jsonl",
-    "period": "2026-12-10 06:14:12 ~ 2026-12-10 06:50:44",
+    "period": "2026-12-10 06:14:12 ~ 2026-12-10 07:02:51",
     "commit_hash": "ota-ddaf2f3",
-    "total_events": 12,
+    "total_events": 15,
     "error_count": 0,
-    "warn_count": 4,
+    "warn_count": 5,
     "level_counts": {
-      "WARN": 4,
-      "INFO": 8
+      "WARN": 5,
+      "INFO": 10
     },
     "categories": {
-      "KIS_API": 4,
-      "TOSS_DECISION_SNAPSHOT": 8
+      "KIS_API": 5,
+      "TOSS_DECISION_SNAPSHOT": 10
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 12
+      "Thread-2 (monitor)": 15
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 8,
+      "api_naver_fallbacks": 10,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 8,
+      "ai_backup_fallbacks": 10,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8883,7 +8878,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-10 06:56:35"
+    "balance_as_of": "2026-12-10 07:02:25"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
