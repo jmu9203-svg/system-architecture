@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 07:26:16",
-  "battery": "85% (⚡ 충전 중, 23.3°C)",
+  "updated_at": "2026-12-11 07:32:05",
+  "battery": "85% (⚡ 충전 중, 22.2°C)",
   "market_intel": {
     "updated_at": "2026-12-10 08:30:27",
     "fx_soxx_info": {
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-11 07:25:13",
-    "checked_ts": 1796941513,
+    "checked_at": "2026-12-11 07:31:25",
+    "checked_ts": 1796941885,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-11",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 10,
-    "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 15,
-    "scheduler_heartbeat_sec_ago": 1,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 27,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2452966,
     "market_opened_today": false,
@@ -275,7 +275,7 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "85% (⚡ 충전 중, 23.3°C)",
+    "battery_str": "85% (⚡ 충전 중, 22.2°C)",
     "battery_pct": 85,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
@@ -8905,7 +8905,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-11 07:25:13"
+    "balance_as_of": "2026-12-11 07:31:25"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9325,10 +9325,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.36,
+        "lastPrice": 34.35,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 0.16,
-        "profitLossAmount": 0.4456,
+        "profitLossRate": 0.13,
+        "profitLossAmount": 0.3656,
         "rsi": 40.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
