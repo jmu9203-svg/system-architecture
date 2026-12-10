@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 15:23:27",
+  "updated_at": "2026-12-10 15:29:37",
   "battery": "74% (🔋 배터리 사용 중, 19.5°C)",
   "market_intel": {
     "updated_at": "2026-12-10 08:30:27",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-10 15:22:50",
-    "checked_ts": 1796883770,
+    "checked_at": "2026-12-10 15:28:35",
+    "checked_ts": 1796884115,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-10",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 14,
-    "scheduler_heartbeat_sec_ago": 22,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 29,
+    "scheduler_heartbeat_sec_ago": 16,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2468766,
     "market_opened_today": true,
@@ -8951,7 +8951,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-10 15:22:50"
+    "balance_as_of": "2026-12-10 15:28:35"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9065,7 +9065,7 @@
           "atr_pct": 5.85,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 50.0,
+          "vol_ratio_pct": 48.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.8%)",
           "wick_penalty": true,
           "rs_alpha_pct": 1.9,
@@ -9136,7 +9136,7 @@
           "atr_pct": 4.83,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 82.0,
+          "vol_ratio_pct": 79.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.0%)",
           "wick_penalty": true,
           "rs_alpha_pct": 9.0,
@@ -9207,7 +9207,7 @@
           "atr_pct": 4.04,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 124.0,
+          "vol_ratio_pct": 120.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 18.2,
