@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 06:13:56",
+  "updated_at": "2026-12-12 06:20:04",
   "battery": "85% (⚡ 충전 중, 20.6°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-12 06:13:16",
-    "checked_ts": 1797023596,
+    "checked_at": "2026-12-12 06:19:03",
+    "checked_ts": 1797023943,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-11",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 2,
-    "toss_strategy_monitor_sec_ago": 4,
-    "scheduler_heartbeat_sec_ago": 16,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 22,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2445484,
     "market_opened_today": true,
@@ -8575,41 +8575,33 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026_W44.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
-    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
-    "commit_hash": "v2.0-live",
-    "total_events": 29,
+    "file_name": "flight_log_2026-12-12.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-12.jsonl",
+    "period": "2026-12-12 06:19:44 ~ 2026-12-12 06:19:44",
+    "commit_hash": "ota-1749a04",
+    "total_events": 1,
     "error_count": 0,
-    "warn_count": 28,
+    "warn_count": 0,
     "level_counts": {
-      "INFO": 1,
-      "WARN": 28
+      "INFO": 1
     },
     "categories": {
-      "KIS_API": 2,
-      "QUANT_AUDITOR": 27
+      "TOSS_DECISION_SNAPSHOT": 1
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
-    "top_api_codes": [
-      [
-        "HTTP_500",
-        1
-      ]
-    ],
+    "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 1,
-      "MainThread": 28
+      "Thread-2 (monitor)": 1
     },
     "stats": {
-      "api_throttles": 1,
-      "api_naver_fallbacks": 3,
+      "api_throttles": 0,
+      "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 0,
+      "ai_backup_fallbacks": 1,
       "ai_parse_failures": 0,
-      "quant_overrides": 27,
+      "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
@@ -8902,7 +8894,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-12 06:13:16"
+    "balance_as_of": "2026-12-12 06:19:04"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9300,7 +9292,7 @@
           "atr_pct": 1.79,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 128.0,
+          "vol_ratio_pct": 129.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 10.3,
@@ -9393,10 +9385,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 5.0,
-        "lastPrice": 100.55,
+        "lastPrice": 100.54,
         "averagePurchasePrice": 100.62,
-        "profitLossRate": -0.06,
-        "profitLossAmount": -0.35,
+        "profitLossRate": -0.07,
+        "profitLossAmount": -0.4,
         "rsi": 50.9,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9488,7 +9480,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026_W44.jsonl",
+      "active_file": "flight_log_2026-12-12.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
