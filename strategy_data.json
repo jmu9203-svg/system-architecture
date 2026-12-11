@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 07:19:59",
+  "updated_at": "2026-12-12 07:25:41",
   "battery": "85% (⚡ 충전 중, 20.6°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-12 07:18:58",
-    "checked_ts": 1797027538,
+    "checked_at": "2026-12-12 07:25:07",
+    "checked_ts": 1797027907,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-12",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 15,
-    "scheduler_heartbeat_sec_ago": 5,
+    "toss_bot_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 25,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8903,7 +8903,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-12 07:18:58"
+    "balance_as_of": "2026-12-12 07:25:07"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9252,10 +9252,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 207.05,
+        "lastPrice": 206.5,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": 1.54,
-        "profitLossAmount": 3.15,
+        "profitLossRate": 1.27,
+        "profitLossAmount": 2.6,
         "rsi": 61.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9291,7 +9291,7 @@
         "quant_factors": {
           "ma20": 199.76,
           "above_ma20": true,
-          "ma20_gap_pct": 3.6,
+          "ma20_gap_pct": 3.4,
           "ma60": 194.37,
           "ma20_above_ma60": true,
           "rsi": 61.2,
@@ -9323,10 +9323,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.09,
+        "lastPrice": 34.1,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -0.62,
-        "profitLossAmount": -1.7144,
+        "profitLossRate": -0.59,
+        "profitLossAmount": -1.6344,
         "rsi": 37.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9362,7 +9362,7 @@
         "quant_factors": {
           "ma20": 35.13,
           "above_ma20": false,
-          "ma20_gap_pct": -3.0,
+          "ma20_gap_pct": -2.9,
           "ma60": 34.55,
           "ma20_above_ma60": true,
           "rsi": 37.0,
@@ -9443,7 +9443,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 86.0,
+          "vol_ratio_pct": 88.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 6.5,
