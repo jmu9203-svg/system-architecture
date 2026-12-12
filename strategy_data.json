@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:08:53",
+  "updated_at": "2026-12-12 12:20:14",
   "battery": "84% (⚡ 충전 중, 19.0°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-12 12:07:50",
-    "checked_ts": 1797044870,
+    "checked_at": "2026-12-12 12:19:00",
+    "checked_ts": 1797045540,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-12",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 11,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 8,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 4,
+    "toss_strategy_monitor_sec_ago": 15,
+    "scheduler_heartbeat_sec_ago": 4,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,20 +8577,20 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-12.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-12.jsonl",
-    "period": "2026-12-12 06:19:44 ~ 2026-12-12 12:08:30",
+    "period": "2026-12-12 06:19:44 ~ 2026-12-12 12:19:53",
     "commit_hash": "ota-1749a04",
-    "total_events": 51,
+    "total_events": 54,
     "error_count": 0,
-    "warn_count": 17,
+    "warn_count": 19,
     "level_counts": {
-      "INFO": 34,
-      "WARN": 17
+      "INFO": 35,
+      "WARN": 19
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 31,
+      "TOSS_DECISION_SNAPSHOT": 32,
       "CHECKPOINT": 3,
-      "KIS_API": 14,
-      "DART_OVERHANG": 1,
+      "KIS_API": 15,
+      "DART_OVERHANG": 2,
       "TELEGRAM": 2
     },
     "checkpoints": {
@@ -8606,14 +8606,14 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 49,
+      "Thread-2 (monitor)": 52,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 31,
+      "ai_backup_fallbacks": 32,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8622,7 +8622,7 @@
       "telegram_delivery_fails": 2,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1,
+      "guardrail_blocks": 2,
       "watchdog_recoveries": 0
     }
   },
@@ -8908,7 +8908,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-12 12:07:50"
+    "balance_as_of": "2026-12-12 12:19:00"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9125,7 +9125,7 @@
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.18%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-12 08:12:59",
+        "checked_at": "2026-12-12 12:19:19",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 31,
         "ai_catalyst_score": 0,
@@ -9142,10 +9142,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 72,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": -1
+            "catalyst_score": 0
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
@@ -9196,7 +9196,7 @@
         "ai_score": 64,
         "ai_action_tip": "현재 24주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.13%(24,700원→24,668원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(4,656,310원)을 아끼고 홀딩 관망하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 +2.8%)으로 Wilder 14일 RSI(57.5)가 조정 구간에 진입했으나, 이미 24주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.13%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-        "checked_at": "2026-12-12 08:13:05",
+        "checked_at": "2026-12-12 12:19:25",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
@@ -9213,10 +9213,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
