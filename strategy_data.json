@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:36:51",
+  "updated_at": "2026-12-12 09:43:08",
   "battery": "84% (⚡ 충전 중, 20.1°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-12 09:36:02",
-    "checked_ts": 1797035762,
+    "checked_at": "2026-12-12 09:42:01",
+    "checked_ts": 1797036121,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-12",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 10,
-    "toss_bot_sec_ago": 11,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 2,
     "toss_strategy_monitor_sec_ago": 18,
-    "scheduler_heartbeat_sec_ago": 2,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,17 +8577,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-12.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-12.jsonl",
-    "period": "2026-12-12 06:19:44 ~ 2026-12-12 09:30:32",
+    "period": "2026-12-12 06:19:44 ~ 2026-12-12 09:42:48",
     "commit_hash": "ota-1749a04",
-    "total_events": 22,
+    "total_events": 23,
     "error_count": 0,
     "warn_count": 2,
     "level_counts": {
-      "INFO": 20,
+      "INFO": 21,
       "WARN": 2
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 17,
+      "TOSS_DECISION_SNAPSHOT": 18,
       "CHECKPOINT": 3,
       "KIS_API": 1,
       "DART_OVERHANG": 1
@@ -8605,13 +8605,13 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 22
+      "Thread-2 (monitor)": 23
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 17,
+      "ai_backup_fallbacks": 18,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8906,7 +8906,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-12 09:36:02"
+    "balance_as_of": "2026-12-12 09:42:02"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8978,13 +8978,13 @@
         "rsi": 56.6,
         "investor_summary": "최근(12-11) 순매수: 외인 -90,490주, 기관 -110,353주 (개인 -50,193주) | [5일누적: 외인 +119,408주, 기관 -876,243주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 67,
+        "ai_score": 66,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 단기적으로는 20일선을 유지하며 상승 추세이지만 외인·기관 순매도와 거래량 감소로 압력이 존재합니다. 다만 수주 후보 61%와 절감 효과 기대가 긍정적인 촉매로 작용해 소폭 상승 가능성이 있습니다.",
-        "checked_at": "2026-12-12 05:42:02",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+2))] 단기적으로 20일선을 유지하며 RSI가 중립 수준이지만 외인·기관 매도가 지속돼 압력이 존재합니다. 수주 후보 61%와 절감 효과 기대가 긍정적이지만, 전반적인 시장 분위기와 외국인 순매도는 상승 모멘텀을 제한합니다.",
+        "checked_at": "2026-12-12 09:42:17",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 65,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -8998,13 +8998,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9026,7 +9026,7 @@
           "rs_alpha_pct": -0.4,
           "flow_short": "외 -9.0만 · 기 -11.0만",
           "quant_score": 65,
-          "ai_catalyst_score": 2,
+          "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9051,8 +9051,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 70,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인 중심의 수급 유입과 함께 단기 상승추세를 유지하고 있으나, 윗꼬리 음봉 저항 및 기술주 조정 압력을 고려해 보수적 대응이 필요합니다. 환율 안정화와 그룹사 모멘텀 속에서 20일선 지지 여부를 확인하며 홀딩 전략을 지속합니다.",
-        "checked_at": "2026-12-12 05:42:07",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 상승 추세 속에서 외국인 수급이 유입되며 20일선을 상회하고 있으나, 고점 대비 윗꼬리 음봉 저항과 환율 변동성에 주의가 필요하다. 전반적인 거시 환경과 개별 종목의 기술적 지표는 양호하나 모멘텀 강도는 중립적인 수준이다.",
+        "checked_at": "2026-12-12 09:42:21",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 0,
@@ -9397,10 +9397,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 5.0,
-        "lastPrice": 100.58,
+        "lastPrice": 100.57,
         "averagePurchasePrice": 100.62,
-        "profitLossRate": -0.03,
-        "profitLossAmount": -0.2,
+        "profitLossRate": -0.04,
+        "profitLossAmount": -0.25,
         "rsi": 50.9,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
