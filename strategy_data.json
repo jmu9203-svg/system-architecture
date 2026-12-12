@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:38:44",
+  "updated_at": "2026-12-12 13:50:06",
   "battery": "84% (⚡ 충전 중, 19.0°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-12 13:37:26",
-    "checked_ts": 1797050246,
+    "checked_at": "2026-12-12 13:48:51",
+    "checked_ts": 1797050931,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-12",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 11,
-    "scheduler_heartbeat_sec_ago": 9,
+    "main_bot_sec_ago": 0,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 5,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,19 +8577,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-12.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-12.jsonl",
-    "period": "2026-12-12 06:19:44 ~ 2026-12-12 13:38:20",
+    "period": "2026-12-12 06:19:44 ~ 2026-12-12 13:49:42",
     "commit_hash": "ota-1749a04",
-    "total_events": 68,
+    "total_events": 70,
     "error_count": 0,
-    "warn_count": 26,
+    "warn_count": 27,
     "level_counts": {
-      "INFO": 42,
-      "WARN": 26
+      "INFO": 43,
+      "WARN": 27
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 39,
+      "TOSS_DECISION_SNAPSHOT": 40,
       "CHECKPOINT": 3,
-      "KIS_API": 22,
+      "KIS_API": 23,
       "DART_OVERHANG": 2,
       "TELEGRAM": 2
     },
@@ -8606,14 +8606,14 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 66,
+      "Thread-2 (monitor)": 68,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 39,
+      "ai_backup_fallbacks": 40,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8908,7 +8908,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-12 13:37:26"
+    "balance_as_of": "2026-12-12 13:48:51"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8983,7 +8983,7 @@
         "ai_score": 66,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+2))] 단기적으로 20일선을 유지하며 RSI가 중립 수준이지만 외인·기관 매도가 지속돼 압력이 존재합니다. 수주 후보 61%와 절감 효과 기대가 긍정적이지만, 전반적인 시장 분위기와 외국인 순매도는 상승 모멘텀을 제한합니다.",
-        "checked_at": "2026-12-12 09:42:17",
+        "checked_at": "2026-12-12 13:49:07",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 65,
         "ai_catalyst_score": 1,
@@ -9053,8 +9053,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 70,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 상승 추세 속에서 외국인 수급이 유입되며 20일선을 상회하고 있으나, 고점 대비 윗꼬리 음봉 저항과 환율 변동성에 주의가 필요하다. 전반적인 거시 환경과 개별 종목의 기술적 지표는 양호하나 모멘텀 강도는 중립적인 수준이다.",
-        "checked_at": "2026-12-12 09:42:21",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인의 꾸준한 순매수세와 단기 상승추세가 유지되며 양호한 흐름을 보이고 있습니다. 다만 최근 윗꼬리 음봉 저항과 지수 전반의 경계감 속에서 모멘텀은 중립 수준에 머물러 있습니다.",
+        "checked_at": "2026-12-12 13:49:13",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 0,
