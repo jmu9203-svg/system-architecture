@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 00:07:23",
+  "updated_at": "2026-12-13 00:18:32",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-13 00:06:20",
-    "checked_ts": 1797087980,
+    "checked_at": "2026-12-13 00:17:31",
+    "checked_ts": 1797088651,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-12",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 9,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 4,
+    "toss_strategy_monitor_sec_ago": 9,
+    "scheduler_heartbeat_sec_ago": 5,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,19 +8577,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-12.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-12.jsonl",
-    "period": "2026-12-12 06:19:44 ~ 2026-12-13 00:07:00",
+    "period": "2026-12-12 06:19:44 ~ 2026-12-13 00:18:09",
     "commit_hash": "ota-1749a04",
-    "total_events": 184,
+    "total_events": 186,
     "error_count": 0,
-    "warn_count": 85,
+    "warn_count": 86,
     "level_counts": {
-      "INFO": 99,
-      "WARN": 85
+      "INFO": 100,
+      "WARN": 86
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 95,
+      "TOSS_DECISION_SNAPSHOT": 96,
       "CHECKPOINT": 3,
-      "KIS_API": 79,
+      "KIS_API": 80,
       "DART_OVERHANG": 4,
       "TELEGRAM": 2,
       "TOSS_API": 1
@@ -8612,14 +8612,14 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 182,
+      "Thread-2 (monitor)": 184,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 95,
+      "ai_backup_fallbacks": 96,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8914,13 +8914,13 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-13 00:06:20"
+    "balance_as_of": "2026-12-13 00:17:31"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
     "account_no": "17601069723",
     "mode": "한·미 우량주 단기 스윙 v3.2 가동 중 (Quant-Decides + 2사 AI 악재거부권·촉매±5점 · ATR≤7% · 이격≤10% · KR 듀얼엔진 필수·데드캣 차단 · 구스냅샷 폴백 차단 · 미국 30선 20일 돌파 · 15분 스나이퍼 · MA20 조기청산 · 삼전/하닉 수동전용 · SCHD·SGOV 영구보호)",
-    "krw_cash": 0,
+    "krw_cash": 4656310,
     "usd_cash": 1737.29,
     "schedule": "국내(10:05·11:35·13:35·14:35 + 15분 스나이퍼) & 미국(23:40·01:35·03:35·05:35 + 15분 스나이퍼) 단기 스윙 자율 매매 + Quant-Decides(2사 AI 악재 거부권·촉매±5점) + 2분 실시간 ATR 손절 · 전량 트레일링(-2.5%p) · MA20(-1% KR/-1.5% US) 추세이탈 조기청산",
     "auto_trade": true,
@@ -9200,9 +9200,9 @@
         "investor_summary": "최근(12-11) 순매수: 외인 -92,890주, 기관 +134,199주 (개인 -15,125주) | [5일누적: 외인 +2,755,443주, 기관 +396,551주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 64,
-        "ai_action_tip": "현재 원화 예수금(0원)으로 1주(23,900원) 매수가 불가하므로 추가 입금 전까지 홀딩 관망 (국내주식 소수점 매수 불가)",
+        "ai_action_tip": "현재 24주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.13%(24,700원→24,668원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(4,656,310원)을 아끼고 홀딩 관망하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 +2.8%)으로 Wilder 14일 RSI(57.5)가 조정 구간에 진입했으나, 이미 24주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.13%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-        "checked_at": "2026-12-13 00:06:39",
+        "checked_at": "2026-12-13 00:17:49",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
