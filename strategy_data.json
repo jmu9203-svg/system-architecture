@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 21:03:05",
+  "updated_at": "2026-12-13 21:14:25",
   "battery": "84% (⚡ 충전 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-13 21:01:58",
-    "checked_ts": 1797163318,
+    "checked_at": "2026-12-13 21:13:14",
+    "checked_ts": 1797163994,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-13",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 14,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 25,
-    "scheduler_heartbeat_sec_ago": 6,
+    "main_bot_sec_ago": 8,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 7,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,19 +8577,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-13.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-13.jsonl",
-    "period": "2026-12-13 06:16:30 ~ 2026-12-13 21:02:42",
+    "period": "2026-12-13 06:16:30 ~ 2026-12-13 21:14:01",
     "commit_hash": "ota-1749a04",
-    "total_events": 167,
+    "total_events": 170,
     "error_count": 0,
-    "warn_count": 86,
+    "warn_count": 88,
     "level_counts": {
-      "WARN": 86,
-      "INFO": 81
+      "WARN": 88,
+      "INFO": 82
     },
     "categories": {
-      "KIS_API": 81,
-      "TOSS_DECISION_SNAPSHOT": 80,
-      "DART_OVERHANG": 3,
+      "KIS_API": 82,
+      "TOSS_DECISION_SNAPSHOT": 81,
+      "DART_OVERHANG": 4,
       "TELEGRAM": 2,
       "AI_ENSEMBLE": 1
     },
@@ -8598,7 +8598,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 164,
+      "Thread-2 (monitor)": 167,
       "MainThread": 2,
       "ThreadPoolExecutor-194_0": 1
     },
@@ -8606,7 +8606,7 @@
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 80,
+      "ai_backup_fallbacks": 81,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8615,7 +8615,7 @@
       "telegram_delivery_fails": 2,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 3,
+      "guardrail_blocks": 4,
       "watchdog_recoveries": 0
     }
   },
@@ -8901,7 +8901,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-13 21:01:59"
+    "balance_as_of": "2026-12-13 21:13:15"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9118,7 +9118,7 @@
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.18%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-13 17:06:24",
+        "checked_at": "2026-12-13 21:13:35",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 31,
         "ai_catalyst_score": 2,
