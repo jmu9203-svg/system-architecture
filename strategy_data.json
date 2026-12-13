@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 04:43:54",
+  "updated_at": "2026-12-14 04:55:24",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-14 04:42:54",
-    "checked_ts": 1797190974,
+    "checked_at": "2026-12-14 04:54:02",
+    "checked_ts": 1797191642,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-13",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 14,
-    "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 16,
-    "scheduler_heartbeat_sec_ago": 5,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 24,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,18 +8577,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-13.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-13.jsonl",
-    "period": "2026-12-13 06:16:30 ~ 2026-12-14 04:43:32",
+    "period": "2026-12-13 06:16:30 ~ 2026-12-14 04:55:01",
     "commit_hash": "ota-1749a04",
-    "total_events": 251,
+    "total_events": 253,
     "error_count": 0,
-    "warn_count": 129,
+    "warn_count": 130,
     "level_counts": {
-      "WARN": 129,
-      "INFO": 122
+      "WARN": 130,
+      "INFO": 123
     },
     "categories": {
-      "KIS_API": 122,
-      "TOSS_DECISION_SNAPSHOT": 121,
+      "KIS_API": 123,
+      "TOSS_DECISION_SNAPSHOT": 122,
       "DART_OVERHANG": 5,
       "TELEGRAM": 2,
       "AI_ENSEMBLE": 1
@@ -8598,7 +8598,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 248,
+      "Thread-2 (monitor)": 250,
       "MainThread": 2,
       "ThreadPoolExecutor-194_0": 1
     },
@@ -8606,7 +8606,7 @@
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 121,
+      "ai_backup_fallbacks": 122,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8901,7 +8901,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-14 04:42:54"
+    "balance_as_of": "2026-12-14 04:54:02"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8975,8 +8975,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 65,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] 단기 상승 추세이지만 외인·기관 매도 압력이 지속돼 상승 모멘텀이 약화되고 있습니다. 현재는 특별한 실적·수주 호재가 없어 중립적인 투자 판단이 필요합니다.",
-        "checked_at": "2026-12-14 00:46:56",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] 현재 주가는 20일 이동평균 위에 위치해 단기 상승 추세를 유지하고 있으나 외국인과 기관의 순매도 압력이 지속되고 있다. 주요 뉴스는 기업 실적이나 재무와 무관한 일반 이슈이며, 단기적인 촉매 효과는 제한적이다.",
+        "checked_at": "2026-12-14 04:54:19",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 65,
         "ai_catalyst_score": 0,
@@ -9046,8 +9046,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 71,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+1))] 현대글로비스는 20일 이산 상회 및 외국인 누적 순매수 유입에 힘입어 단기 상승세를 유지하고 있습니다. 다만 단기 고점 부근에서 윗꼬리 음봉 저항이 관측되어 향후 수급 및 기술적 지표의 변화를 모니터링할 필요가 있습니다.",
-        "checked_at": "2026-12-14 00:47:01",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] 현대글로비스는 20일 이동평균 위에서 거래되며 외국인 순매수가 지속돼 단기 상승 모멘텀이 유지되고 있습니다. 다만 캔들 위꼬리 음봉과 고점 대비 저항이 존재해 추가 상승은 신중히 지켜볼 필요가 있습니다.",
+        "checked_at": "2026-12-14 04:54:31",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 1,
