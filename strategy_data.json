@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 12:49:01",
+  "updated_at": "2026-12-13 13:00:22",
   "battery": "84% (⚡ 충전 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-13 12:47:58",
-    "checked_ts": 1797133678,
+    "checked_at": "2026-12-13 12:59:11",
+    "checked_ts": 1797134351,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-13",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 5,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 23,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 13,
+    "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,19 +8577,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-13.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-13.jsonl",
-    "period": "2026-12-13 06:16:30 ~ 2026-12-13 12:48:39",
+    "period": "2026-12-13 06:16:30 ~ 2026-12-13 12:59:57",
     "commit_hash": "ota-1749a04",
-    "total_events": 75,
+    "total_events": 78,
     "error_count": 0,
-    "warn_count": 39,
+    "warn_count": 41,
     "level_counts": {
-      "WARN": 39,
-      "INFO": 36
+      "WARN": 41,
+      "INFO": 37
     },
     "categories": {
-      "KIS_API": 36,
-      "TOSS_DECISION_SNAPSHOT": 36,
-      "DART_OVERHANG": 1,
+      "KIS_API": 37,
+      "TOSS_DECISION_SNAPSHOT": 37,
+      "DART_OVERHANG": 2,
       "TELEGRAM": 2
     },
     "checkpoints": {},
@@ -8597,14 +8597,14 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 73,
+      "Thread-2 (monitor)": 76,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 36,
+      "ai_backup_fallbacks": 37,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8613,7 +8613,7 @@
       "telegram_delivery_fails": 2,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1,
+      "guardrail_blocks": 2,
       "watchdog_recoveries": 0
     }
   },
@@ -8899,7 +8899,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-13 12:47:58"
+    "balance_as_of": "2026-12-13 12:59:11"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9115,31 +9115,31 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.18%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-13 08:53:01",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.18%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+        "checked_at": "2026-12-13 12:59:30",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 31,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": true,
         "manual_only_locked": true,
         "quant_factors": {
@@ -9161,7 +9161,7 @@
           "rs_alpha_pct": -8.8,
           "flow_short": "외 -581.3만 · 기 -118.8만",
           "quant_score": 31,
-          "ai_catalyst_score": 1,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
