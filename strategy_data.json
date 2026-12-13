@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 10:00:44",
+  "updated_at": "2026-12-13 10:12:04",
   "battery": "84% (⚡ 충전 중, 21.2°C)",
   "market_intel": {
     "updated_at": "2026-12-11 08:30:22",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-13 09:59:43",
-    "checked_ts": 1797123583,
+    "checked_at": "2026-12-13 10:10:52",
+    "checked_ts": 1797124252,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-13",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 16,
-    "scheduler_heartbeat_sec_ago": 5,
+    "main_bot_sec_ago": 8,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 24,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442479,
     "market_opened_today": false,
@@ -8577,18 +8577,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-13.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-13.jsonl",
-    "period": "2026-12-13 06:16:30 ~ 2026-12-13 10:00:23",
+    "period": "2026-12-13 06:16:30 ~ 2026-12-13 10:11:44",
     "commit_hash": "ota-1749a04",
-    "total_events": 43,
+    "total_events": 45,
     "error_count": 0,
-    "warn_count": 22,
+    "warn_count": 23,
     "level_counts": {
-      "WARN": 22,
-      "INFO": 21
+      "WARN": 23,
+      "INFO": 22
     },
     "categories": {
-      "KIS_API": 21,
-      "TOSS_DECISION_SNAPSHOT": 21,
+      "KIS_API": 22,
+      "TOSS_DECISION_SNAPSHOT": 22,
       "DART_OVERHANG": 1
     },
     "checkpoints": {},
@@ -8596,13 +8596,13 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 43
+      "Thread-2 (monitor)": 45
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 21,
+      "ai_backup_fallbacks": 22,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8897,7 +8897,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-13 09:59:43"
+    "balance_as_of": "2026-12-13 10:10:52"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9253,22 +9253,22 @@
         "rsi": 61.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 75,
+        "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] RTX는 20일 이동평균 위에서 거래되며 RSI가 60대 중반으로 강세를 유지하고, 거래량도 평균보다 높아 단기 상승 모멘텀이 확인됩니다. 다만 최근 뉴스는 혼재된 평가를 보이며 큰 실적 캘린더가 없어 즉각적인 촉매는 제한적입니다.",
-        "checked_at": "2026-12-13 06:05:05",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+0))] RTX는 최근 9거래일 연속 상승세를 기록하며 시장 대비 우수한 아웃퍼폼 흐름을 지속하고 있습니다. 20일 이평선 상회 및 양봉 유지를 통해 단기 상승 추세가 견조하게 유지되고 있습니다.",
+        "checked_at": "2026-12-13 10:11:13",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
@@ -9279,7 +9279,7 @@
             "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9301,7 +9301,7 @@
           "rs_alpha_pct": 10.7,
           "flow_short": "미국장 (미제공)",
           "quant_score": 75,
-          "ai_catalyst_score": 0,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9326,8 +9326,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 최근 시장 조정 국면 속에서 단기 음봉 조정을 거치고 있으나 배당 및 방어적 성격의 자산으로서 견조한 장기 모멘텀을 유지하고 있습니다. 기술적으로는 20일선 하회 및 RSI 37로 단기 침체 구간에 진입했으나 펀더멘털 상의 치명적 리스크는 부재합니다.",
-        "checked_at": "2026-12-13 06:05:10",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매-1))] 미국 증시 전반의 기술주 조정 압력과 약세장 우려 속에서 단기 음봉 조정을 거치고 있습니다. 배당 및 방어적 자산 특성에 맞춰 퀀트 시스템의 표준 수급 및 기술적 추세 기준에 따른 대응이 필요합니다.",
+        "checked_at": "2026-12-13 10:11:18",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 52,
         "ai_catalyst_score": 0,
@@ -9336,18 +9336,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 1
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 75,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 0
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 72,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": -1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
