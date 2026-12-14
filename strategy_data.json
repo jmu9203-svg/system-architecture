@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:44:25",
+  "updated_at": "2026-12-15 07:50:07",
   "battery": "85% (⚡ 충전 중, 21.1°C)",
   "market_intel": {
     "updated_at": "2026-12-14 08:30:33",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-15 07:43:26",
-    "checked_ts": 1797288206,
+    "checked_at": "2026-12-15 07:49:33",
+    "checked_ts": 1797288573,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-15",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 17,
-    "scheduler_heartbeat_sec_ago": 13,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 24,
+    "scheduler_heartbeat_sec_ago": 5,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2443663,
     "market_opened_today": false,
@@ -8912,14 +8912,14 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-15 07:43:26"
+    "balance_as_of": "2026-12-15 07:49:33"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
     "account_no": "17601069723",
     "mode": "한·미 우량주 단기 스윙 v3.2 가동 중 (Quant-Decides + 2사 AI 악재거부권·촉매±5점 · ATR≤7% · 이격≤10% · KR 듀얼엔진 필수·데드캣 차단 · 구스냅샷 폴백 차단 · 미국 30선 20일 돌파 · 15분 스나이퍼 · MA20 조기청산 · 삼전/하닉 수동전용 · SCHD·SGOV 영구보호)",
     "krw_cash": 3062082,
-    "usd_cash": 1737.66,
+    "usd_cash": 1739.56,
     "schedule": "국내(10:05·11:35·13:35·14:35 + 15분 스나이퍼) & 미국(23:40·01:35·03:35·05:35 + 15분 스나이퍼) 단기 스윙 자율 매매 + Quant-Decides(2사 AI 악재 거부권·촉매±5점) + 2분 실시간 ATR 손절 · 전량 트레일링(-2.5%p) · MA20(-1% KR/-1.5% US) 추세이탈 조기청산",
     "auto_trade": true,
     "use_half_tp": false,
@@ -9261,10 +9261,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 33.68,
+        "lastPrice": 33.69,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -1.81,
-        "profitLossAmount": -4.9944,
+        "profitLossRate": -1.79,
+        "profitLossAmount": -4.9144,
         "rsi": 33.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
