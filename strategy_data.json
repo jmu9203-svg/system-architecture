@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 20:48:06",
-  "battery": "60% (🔋 배터리 사용 중, 19.1°C)",
+  "updated_at": "2026-12-14 20:54:19",
+  "battery": "59% (🔋 배터리 사용 중, 19.2°C)",
   "market_intel": {
     "updated_at": "2026-12-14 08:30:33",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-14 20:47:33",
-    "checked_ts": 1797248853,
+    "checked_at": "2026-12-14 20:53:15",
+    "checked_ts": 1797249195,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-14",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 3,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 20,
+    "main_bot_sec_ago": 12,
+    "toss_bot_sec_ago": 6,
+    "toss_strategy_monitor_sec_ago": 13,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2456254,
     "market_opened_today": true,
@@ -265,8 +265,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "60% (🔋 배터리 사용 중, 19.1°C)",
-    "battery_pct": 60,
+    "battery_str": "59% (🔋 배터리 사용 중, 19.2°C)",
+    "battery_pct": 59,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8584,23 +8584,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-14.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-14.jsonl",
-    "period": "2026-12-14 06:13:10 ~ 2026-12-14 20:41:59",
+    "period": "2026-12-14 06:13:10 ~ 2026-12-14 20:53:54",
     "commit_hash": "ota-a433885, ota-1749a04",
-    "total_events": 281,
+    "total_events": 284,
     "error_count": 0,
-    "warn_count": 90,
+    "warn_count": 92,
     "level_counts": {
-      "WARN": 90,
-      "INFO": 191
+      "WARN": 92,
+      "INFO": 192
     },
     "categories": {
-      "KIS_API": 51,
-      "TOSS_DECISION_SNAPSHOT": 148,
+      "KIS_API": 52,
+      "TOSS_DECISION_SNAPSHOT": 149,
       "CHECKPOINT": 35,
       "TOSS_KR_ENTRY_SIZING": 1,
       "TOSS_BUY_EXEC_SNAPSHOT": 1,
       "TOSS_ORDER": 3,
-      "DART_OVERHANG": 36,
+      "DART_OVERHANG": 37,
       "TELEGRAM": 3,
       "TOSS_EXIT": 2,
       "AI_ENSEMBLE": 1
@@ -8683,14 +8683,14 @@
       "Thread-465 (_worker)": 12,
       "Thread-469 (_worker)": 1,
       "Thread-484 (_worker)": 1,
-      "Thread-3 (monitor)": 61,
+      "Thread-3 (monitor)": 64,
       "ThreadPoolExecutor-0_0": 1
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 80,
       "ai_429_retries": 1,
-      "ai_backup_fallbacks": 149,
+      "ai_backup_fallbacks": 150,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8699,7 +8699,7 @@
       "telegram_delivery_fails": 3,
       "toss_orders_executed": 5,
       "toss_order_failures": 0,
-      "guardrail_blocks": 36,
+      "guardrail_blocks": 37,
       "watchdog_recoveries": 0
     }
   },
@@ -8985,7 +8985,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-14 20:47:33"
+    "balance_as_of": "2026-12-14 20:53:16"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9334,11 +9334,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.19,
+        "lastPrice": 34.21,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -0.33,
-        "profitLossAmount": -0.9144,
-        "rsi": 39.6,
+        "profitLossRate": -0.27,
+        "profitLossAmount": -0.7544,
+        "rsi": 39.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
@@ -9376,7 +9376,7 @@
           "ma20_gap_pct": -2.4,
           "ma60": 34.56,
           "ma20_above_ma60": true,
-          "rsi": 39.6,
+          "rsi": 39.8,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
