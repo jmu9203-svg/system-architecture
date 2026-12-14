@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 07:50:07",
+  "updated_at": "2026-12-15 07:56:13",
   "battery": "85% (⚡ 충전 중, 21.1°C)",
   "market_intel": {
     "updated_at": "2026-12-14 08:30:33",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-15 07:49:33",
-    "checked_ts": 1797288573,
+    "checked_at": "2026-12-15 07:55:14",
+    "checked_ts": 1797288914,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-15",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 24,
-    "scheduler_heartbeat_sec_ago": 5,
+    "main_bot_sec_ago": 11,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 5,
+    "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2443663,
     "market_opened_today": false,
@@ -8584,18 +8584,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-15.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-15.jsonl",
-    "period": "2026-12-15 06:20:47 ~ 2026-12-15 07:43:50",
+    "period": "2026-12-15 06:20:47 ~ 2026-12-15 07:55:37",
     "commit_hash": "ota-a433885",
-    "total_events": 18,
+    "total_events": 20,
     "error_count": 0,
-    "warn_count": 16,
+    "warn_count": 18,
     "level_counts": {
-      "WARN": 16,
+      "WARN": 18,
       "INFO": 2
     },
     "categories": {
-      "KIS_API": 8,
-      "DART_OVERHANG": 8,
+      "KIS_API": 9,
+      "DART_OVERHANG": 9,
       "CHECKPOINT": 2
     },
     "checkpoints": {
@@ -8611,7 +8611,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-3 (monitor)": 18
+      "Thread-3 (monitor)": 20
     },
     "stats": {
       "api_throttles": 0,
@@ -8626,7 +8626,7 @@
       "telegram_delivery_fails": 0,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 8,
+      "guardrail_blocks": 9,
       "watchdog_recoveries": 0
     }
   },
@@ -8912,7 +8912,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-15 07:49:33"
+    "balance_as_of": "2026-12-15 07:55:14"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
