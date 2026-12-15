@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 06:44:39",
+  "updated_at": "2026-12-16 06:50:31",
   "battery": "85% (⚡ 충전 중, 20.6°C)",
   "market_intel": {
     "updated_at": "2026-12-15 08:30:29",
@@ -235,8 +235,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-16 06:43:40",
-    "checked_ts": 1797371020,
+    "checked_at": "2026-12-16 06:49:48",
+    "checked_ts": 1797371388,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-15",
@@ -244,8 +244,8 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 2,
     "toss_bot_sec_ago": 2,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442716,
     "market_opened_today": true,
@@ -8591,23 +8591,33 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-16.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-16.jsonl",
-    "period": "2026-12-16 06:20:19 ~ 2026-12-16 06:44:00",
+    "period": "2026-12-16 06:20:19 ~ 2026-12-16 06:50:06",
     "commit_hash": "ota-59d25b0",
-    "total_events": 3,
+    "total_events": 4,
     "error_count": 0,
     "warn_count": 3,
     "level_counts": {
-      "WARN": 3
+      "WARN": 3,
+      "INFO": 1
     },
     "categories": {
-      "KIS_API": 3
+      "KIS_API": 3,
+      "CHECKPOINT": 1
     },
-    "checkpoints": {},
+    "checkpoints": {
+      "TOSS_5M_MONITOR": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-16 06:50:06",
+        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
+      }
+    },
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 3
+      "Thread-2 (monitor)": 4
     },
     "stats": {
       "api_throttles": 0,
@@ -8909,7 +8919,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-16 06:43:40"
+    "balance_as_of": "2026-12-16 06:49:48"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8984,8 +8994,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 72,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일 이동평균 위에서 거래되고 RSI가 중립 수준을 유지하며 외국인 순매수가 지속돼 단기 상승 모멘텀이 유지됩니다. KR의 자율주행 로봇 사업 확대와 현대차 그룹 퇴직연금 투자 확대는 성장 촉진 요인으로 작용해 긍정적인 촉매로 평가됩니다.",
-        "checked_at": "2026-12-16 02:45:52",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 외국인 순매수와 기관 매도에도 불구하고 20일선 위에서 상승세를 유지하고 있으며, RSI가 과매수 구간에 머물러 단기 상승 모멘텀이 지속될 가능성이 있습니다. 최근 자율주행 로봇 분야 확대와 운송·손보주 대규모 순매수 소식이 긍정적인 촉매로 작용하고 있습니다.",
+        "checked_at": "2026-12-16 06:50:07",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 70,
         "ai_catalyst_score": 2,
