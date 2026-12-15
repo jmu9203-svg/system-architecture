@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 17:46:08",
+  "updated_at": "2026-12-15 17:51:58",
   "battery": "66% (🔋 배터리 사용 중, 17.7°C)",
   "market_intel": {
     "updated_at": "2026-12-15 08:30:29",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-15 17:45:09",
-    "checked_ts": 1797324309,
+    "checked_at": "2026-12-15 17:51:17",
+    "checked_ts": 1797324677,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-15",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 13,
-    "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 7,
-    "scheduler_heartbeat_sec_ago": 1,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 15,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442716,
     "market_opened_today": true,
@@ -8983,7 +8983,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-15 17:45:10"
+    "balance_as_of": "2026-12-15 17:51:17"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9199,9 +9199,9 @@
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
-        "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 방위산업 부문의 탄탄한 수주 잔고와 우호적인 모멘텀이 이어지며 주가가 20일선 위에서 완만한 상승세를 보이고 있습니다. 거래량이 평균 대비 크게 유입되며 매수세가 우위를 점하고 있어 긍정적인 기술적 흐름을 유지하고 있습니다.",
-        "checked_at": "2026-12-15 13:45:33",
+        "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] RTX는 최근 Patriot GEM‑T 대형 계약 수주 소식으로 방산 수주 파이프라인이 강화돼 단기 상승 모멘텀이 기대됩니다. 다만 주가가 약세를 보인다는 의견과 시장 전반의 방산 섹터 변동성을 고려해 상승 여력은 제한적입니다.",
+        "checked_at": "2026-12-15 17:51:34",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9210,18 +9210,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -9271,8 +9271,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 단기 조정 국면 속에서 배당 연속성 유지와 완만한 매크로 환경은 긍정적이나, 최근 거래량이 동반된 하락세로 단기 수급 부담이 존재합니다. 20일 이내 기술적 반등 여부와 거래량 추이를 모니터링하며 표준 퀀트 기준에 따른 대응이 필요합니다.",
-        "checked_at": "2026-12-15 13:45:38",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매-1))] 최근 15년 연속 배당 기록 연장과 견조한 장기 성과에도 불구하고 일부 등급 하향 리포트와 단기 조정 압력을 받고 있습니다. 다만 치명적 리스크는 부재하며, 20일선 부근에서의 거래량 동반 양봉 흐름을 모니터링하며 방어적 관점을 유지할 시점입니다.",
+        "checked_at": "2026-12-15 17:51:39",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 52,
         "ai_catalyst_score": 0,
@@ -9289,10 +9289,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 75,
+            "score": 72,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": -1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
