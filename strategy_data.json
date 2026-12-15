@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 06:38:30",
+  "updated_at": "2026-12-16 06:44:39",
   "battery": "85% (⚡ 충전 중, 20.6°C)",
   "market_intel": {
     "updated_at": "2026-12-15 08:30:29",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-16 06:37:57",
-    "checked_ts": 1797370677,
+    "checked_at": "2026-12-16 06:43:40",
+    "checked_ts": 1797371020,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-15",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 13,
-    "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 17,
-    "scheduler_heartbeat_sec_ago": 7,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 0,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2442716,
     "market_opened_today": true,
@@ -8591,23 +8591,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-16.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-16.jsonl",
-    "period": "2026-12-16 06:20:19 ~ 2026-12-16 06:32:09",
+    "period": "2026-12-16 06:20:19 ~ 2026-12-16 06:44:00",
     "commit_hash": "ota-59d25b0",
-    "total_events": 2,
+    "total_events": 3,
     "error_count": 0,
-    "warn_count": 2,
+    "warn_count": 3,
     "level_counts": {
-      "WARN": 2
+      "WARN": 3
     },
     "categories": {
-      "KIS_API": 2
+      "KIS_API": 3
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2
+      "Thread-2 (monitor)": 3
     },
     "stats": {
       "api_throttles": 0,
@@ -8909,7 +8909,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-16 06:37:57"
+    "balance_as_of": "2026-12-16 06:43:40"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9117,10 +9117,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 199.97,
+        "lastPrice": 199.92,
         "averagePurchasePrice": 203.9,
-        "profitLossRate": -1.92,
-        "profitLossAmount": -3.93,
+        "profitLossRate": -1.95,
+        "profitLossAmount": -3.98,
         "rsi": 48.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9188,10 +9188,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 33.02,
+        "lastPrice": 33.03,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -3.74,
-        "profitLossAmount": -10.2744,
+        "profitLossRate": -3.71,
+        "profitLossAmount": -10.1944,
         "rsi": 29.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
