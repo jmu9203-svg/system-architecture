@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 06:43:39",
+  "updated_at": "2026-12-17 06:49:20",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-16 08:30:30",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-17 06:42:43",
-    "checked_ts": 1797457363,
+    "checked_at": "2026-12-17 06:48:46",
+    "checked_ts": 1797457726,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-16",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 18,
-    "scheduler_heartbeat_sec_ago": 23,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 22,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2445499,
     "market_opened_today": true,
@@ -8919,7 +8919,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-17 06:42:43"
+    "balance_as_of": "2026-12-17 06:48:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8994,8 +8994,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] 현대글로비스는 20일 이동평균 위에서 단기 상승 추세를 유지하고 있으나, 최근 5거래일 음봉 조정과 외국인 순매수 감소가 혼재된 모습을 보이고 있습니다. 현재까지는 CEO 스캔들·재무 악재 등 치명적 리스크가 없으며, 실적 캘린더에 특별한 호재도 없어 중립적인 투자 판단이 필요합니다.",
-        "checked_at": "2026-12-17 02:46:48",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] 현대글로비스는 20일선 위에서 단기 상승 추세를 유지하고 있으나 최근 음봉 조정과 외국인 순매수 감소가 혼재된 모습을 보이고 있습니다. 현재까지는 특별한 실적 발표나 대형 수주 소식이 없어 촉매 효과는 제한적이며, 전반적인 시장 분위기와 외국인 매도세가 리스크 요인으로 작용합니다.",
+        "checked_at": "2026-12-17 06:49:02",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 0,
@@ -9127,10 +9127,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 33.21,
+        "lastPrice": 33.2,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -3.18,
-        "profitLossAmount": -8.7544,
+        "profitLossRate": -3.21,
+        "profitLossAmount": -8.8344,
         "rsi": 31.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9198,10 +9198,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 5.0,
-        "lastPrice": 100.57,
+        "lastPrice": 100.58,
         "averagePurchasePrice": 100.62,
-        "profitLossRate": -0.04,
-        "profitLossAmount": -0.25,
+        "profitLossRate": -0.03,
+        "profitLossAmount": -0.2,
         "rsi": 54.4,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
