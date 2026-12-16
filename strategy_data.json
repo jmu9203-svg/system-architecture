@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 21:36:20",
+  "updated_at": "2026-12-16 21:42:04",
   "battery": "57% (🔋 배터리 사용 중, 18.7°C)",
   "market_intel": {
     "updated_at": "2026-12-16 08:30:30",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-16 21:35:24",
-    "checked_ts": 1797424524,
+    "checked_at": "2026-12-16 21:41:28",
+    "checked_ts": 1797424888,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-16",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 14,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 18,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 9,
+    "scheduler_heartbeat_sec_ago": 6,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2445499,
     "market_opened_today": true,
@@ -8591,28 +8591,28 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-16.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-16.jsonl",
-    "period": "2026-12-16 06:20:19 ~ 2026-12-16 21:35:44",
+    "period": "2026-12-16 06:20:19 ~ 2026-12-16 21:41:44",
     "commit_hash": "ota-59d25b0",
-    "total_events": 174,
+    "total_events": 175,
     "error_count": 0,
     "warn_count": 58,
     "level_counts": {
       "WARN": 58,
-      "INFO": 116
+      "INFO": 117
     },
     "categories": {
       "KIS_API": 52,
-      "CHECKPOINT": 35,
+      "CHECKPOINT": 36,
       "TOSS_DECISION_SNAPSHOT": 80,
       "DART_OVERHANG": 4,
       "TELEGRAM": 3
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 14,
+        "OK": 15,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-16 20:36:19",
+        "last_ts": "2026-12-16 21:41:44",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "QUANT_SCREENER_KR": {
@@ -8662,7 +8662,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 72,
+      "Thread-2 (monitor)": 73,
       "Thread-150 (_worker)": 2,
       "Thread-151 (_worker)": 1,
       "Thread-165 (_worker)": 22,
@@ -8978,7 +8978,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-16 21:35:24"
+    "balance_as_of": "2026-12-16 21:41:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9195,8 +9195,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 57,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -4.5% · 목표트레일링 +6.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] RTX는 현재 20일 이동평균선 아래에 머물며 단기 조정 국면에 있지만 거래량이 평균보다 높고 양봉이 지속돼 매수 압력이 남아 있습니다. 최근 뉴스는 주가가 공정가치에 근접했다는 평가와 시장 위험 논의에 머물러 있어 단기적인 촉매 효과는 제한적입니다.",
-        "checked_at": "2026-12-16 17:38:47",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] RTX는 현재 20일 이동평균선 아래에서 조정 국면에 있으며 RSI가 중립 수준인 46.6을 보이고, 거래량은 평균보다 다소 증가했습니다. 주요 뉴스는 주가 퍼포먼스와 비교 분석에 머물러 있어 단기적인 촉매 효과는 제한적입니다.",
+        "checked_at": "2026-12-16 21:41:47",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 57,
         "ai_catalyst_score": 0,
@@ -9257,11 +9257,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 33.09,
+        "lastPrice": 33.08,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -3.53,
-        "profitLossAmount": -9.7144,
-        "rsi": 30.4,
+        "profitLossRate": -3.56,
+        "profitLossAmount": -9.7944,
+        "rsi": 30.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 56,
@@ -9294,12 +9294,12 @@
         "auto_sell_protected": true,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 34.76,
+          "ma20": 34.75,
           "above_ma20": false,
           "ma20_gap_pct": -4.8,
           "ma60": 34.53,
           "ma20_above_ma60": true,
-          "rsi": 30.4,
+          "rsi": 30.3,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
