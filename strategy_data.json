@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 20:01:31",
-  "battery": "61% (🔋 배터리 사용 중, 17.7°C)",
+  "updated_at": "2026-12-16 20:07:12",
+  "battery": "60% (🔋 배터리 사용 중, 18.3°C)",
   "market_intel": {
     "updated_at": "2026-12-16 08:30:30",
     "fx_soxx_info": {
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-16 20:00:27",
-    "checked_ts": 1797418827,
+    "checked_at": "2026-12-16 20:06:39",
+    "checked_ts": 1797419199,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-16",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 9,
-    "scheduler_heartbeat_sec_ago": 22,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 15,
+    "toss_strategy_monitor_sec_ago": 21,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2445499,
     "market_opened_today": true,
@@ -275,8 +275,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "61% (🔋 배터리 사용 중, 17.7°C)",
-    "battery_pct": 61,
+    "battery_str": "60% (🔋 배터리 사용 중, 18.3°C)",
+    "battery_pct": 60,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8978,7 +8978,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-16 20:00:27"
+    "balance_as_of": "2026-12-16 20:06:39"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9049,7 +9049,7 @@
         "profitLossRate": 1.79,
         "profitLossAmount": 15000.0,
         "rsi": 55.9,
-        "investor_summary": "최근(12-16) 순매수: 외인 +9,619주, 기관 -6,792주 (개인 -2,855주) | [5일누적: 외인 +109,102주, 기관 -70,111주]",
+        "investor_summary": "최근(12-16) 순매수: 외인 +6,740주, 기관 -6,124주 (개인 -2,396주) | [5일누적: 외인 +106,223주, 기관 -69,443주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9097,7 +9097,7 @@
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 6.6,
-          "flow_short": "외 +9.6천 · 기 -6.8천",
+          "flow_short": "외 +6.7천 · 기 -6.1천",
           "quant_score": 75,
           "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
@@ -9120,7 +9120,7 @@
         "profitLossRate": -1.9,
         "profitLossAmount": -68000.0,
         "rsi": 39.9,
-        "investor_summary": "최근(12-16) 순매수: 외인 -1,244,115주, 기관 +727,014주 (개인 +551,417주) | [5일누적: 외인 -17,817,114주, 기관 +3,376,088주]",
+        "investor_summary": "최근(12-16) 순매수: 외인 -1,034,196주, 기관 +720,468주 (개인 +325,227주) | [5일누적: 외인 -17,607,195주, 기관 +3,369,542주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-1.90%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
@@ -9168,7 +9168,7 @@
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +4.8%)",
           "wick_penalty": false,
           "rs_alpha_pct": -9.7,
-          "flow_short": "외 -124.4만 · 기 +72.7만",
+          "flow_short": "외 -103.4만 · 기 +72.0만",
           "quant_score": 41,
           "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
