@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 20:01:08",
+  "updated_at": "2026-12-17 20:07:38",
   "battery": "63% (🔋 배터리 사용 중, 18.7°C)",
   "market_intel": {
     "updated_at": "2026-12-17 08:30:27",
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-17 20:00:39",
-    "checked_ts": 1797505239,
+    "checked_at": "2026-12-17 20:06:19",
+    "checked_ts": 1797505579,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-17",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 13,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 16,
+    "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2454575,
     "market_opened_today": true,
@@ -8591,19 +8591,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-17.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-17.jsonl",
-    "period": "2026-12-17 06:19:17 ~ 2026-12-17 19:54:41",
+    "period": "2026-12-17 06:19:17 ~ 2026-12-17 20:06:56",
     "commit_hash": "ota-59d25b0",
-    "total_events": 161,
+    "total_events": 163,
     "error_count": 0,
-    "warn_count": 46,
+    "warn_count": 47,
     "level_counts": {
-      "WARN": 46,
-      "INFO": 115
+      "WARN": 47,
+      "INFO": 116
     },
     "categories": {
-      "KIS_API": 45,
+      "KIS_API": 46,
       "CHECKPOINT": 34,
-      "TOSS_DECISION_SNAPSHOT": 80,
+      "TOSS_DECISION_SNAPSHOT": 81,
       "TELEGRAM": 2
     },
     "checkpoints": {
@@ -8661,7 +8661,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 63,
+      "Thread-2 (monitor)": 65,
       "Thread-331 (_worker)": 2,
       "Thread-332 (_worker)": 1,
       "Thread-346 (_worker)": 21,
@@ -8680,9 +8680,9 @@
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 80,
+      "api_naver_fallbacks": 81,
       "ai_429_retries": 2,
-      "ai_backup_fallbacks": 80,
+      "ai_backup_fallbacks": 81,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8978,7 +8978,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-17 20:00:39"
+    "balance_as_of": "2026-12-17 20:06:19"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9049,7 +9049,7 @@
         "profitLossRate": 3.7,
         "profitLossAmount": 31000.0,
         "rsi": 58.9,
-        "investor_summary": "최근(12-17) 순매수: 외인 -6,353주, 기관 +12,822주 (개인 -7,190주) | [5일누적: 외인 +93,102주, 기관 -53,057주]",
+        "investor_summary": "최근(12-17) 순매수: 외인 -8,346주, 기관 +13,950주 (개인 -6,615주) | [5일누적: 외인 +91,109주, 기관 -51,929주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9097,7 +9097,7 @@
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.1%)",
           "wick_penalty": false,
           "rs_alpha_pct": 7.4,
-          "flow_short": "외 -6.4천 · 기 +1.3만",
+          "flow_short": "외 -8.3천 · 기 +1.4만",
           "quant_score": 80,
           "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
@@ -9120,7 +9120,7 @@
         "profitLossRate": 1.57,
         "profitLossAmount": 56000.0,
         "rsi": 44.5,
-        "investor_summary": "최근(12-17) 순매수: 외인 -2,382,355주, 기관 +1,866,974주 (개인 +555,377주) | [5일누적: 외인 -20,605,639주, 기관 +4,590,578주]",
+        "investor_summary": "최근(12-17) 순매수: 외인 -1,716,507주, 기관 +2,521,516주 (개인 -735,228주) | [5일누적: 외인 -19,939,791주, 기관 +5,245,120주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.57%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
@@ -9168,7 +9168,7 @@
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.7%)",
           "wick_penalty": false,
           "rs_alpha_pct": -7.8,
-          "flow_short": "외 -238.2만 · 기 +186.7만",
+          "flow_short": "외 -171.7만 · 기 +252.2만",
           "quant_score": 46,
           "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
