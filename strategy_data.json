@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 16:15:18",
-  "battery": "72% (🔋 배터리 사용 중, 18.8°C)",
+  "updated_at": "2026-12-17 16:21:02",
+  "battery": "71% (🔋 배터리 사용 중, 19.0°C)",
   "market_intel": {
     "updated_at": "2026-12-17 08:30:27",
     "fx_soxx_info": {
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-17 16:14:19",
-    "checked_ts": 1797491659,
+    "checked_at": "2026-12-17 16:20:28",
+    "checked_ts": 1797492028,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-17",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 19,
-    "scheduler_heartbeat_sec_ago": 12,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 28,
+    "scheduler_heartbeat_sec_ago": 6,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2454575,
     "market_opened_today": true,
@@ -275,8 +275,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "72% (🔋 배터리 사용 중, 18.8°C)",
-    "battery_pct": 72,
+    "battery_str": "71% (🔋 배터리 사용 중, 19.0°C)",
+    "battery_pct": 71,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8978,7 +8978,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-17 16:14:20"
+    "balance_as_of": "2026-12-17 16:20:29"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9152,10 +9152,10 @@
         "auto_sell_protected": true,
         "manual_only_locked": true,
         "quant_factors": {
-          "ma20": 182640.0,
+          "ma20": 182645.0,
           "above_ma20": false,
           "ma20_gap_pct": -2.2,
-          "ma60": 214610.0,
+          "ma60": 214611.67,
           "ma20_above_ma60": false,
           "rsi": 42.9,
           "breakout_10d": false,
@@ -9164,7 +9164,7 @@
           "atr_pct": 5.34,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 91.0,
+          "vol_ratio_pct": 92.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": -8.6,
