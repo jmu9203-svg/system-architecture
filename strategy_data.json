@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 07:31:45",
-  "battery": "84% (⚡ 충전 중, 20.2°C)",
+  "updated_at": "2026-12-18 07:38:01",
+  "battery": "84% (⚡ 충전 중, 19.1°C)",
   "market_intel": {
     "updated_at": "2026-12-17 08:30:27",
     "fx_soxx_info": {
@@ -235,17 +235,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-18 07:31:15",
-    "checked_ts": 1797546675,
+    "checked_at": "2026-12-18 07:36:54",
+    "checked_ts": 1797547014,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-18",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 13,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 15,
+    "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2472779,
     "market_opened_today": false,
@@ -275,7 +275,7 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "84% (⚡ 충전 중, 20.2°C)",
+    "battery_str": "84% (⚡ 충전 중, 19.1°C)",
     "battery_pct": 84,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
@@ -8591,26 +8591,26 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-18.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-18.jsonl",
-    "period": "2026-12-18 06:13:38 ~ 2026-12-18 07:25:17",
+    "period": "2026-12-18 06:13:38 ~ 2026-12-18 07:37:20",
     "commit_hash": "ota-59d25b0",
-    "total_events": 13,
+    "total_events": 15,
     "error_count": 0,
-    "warn_count": 7,
+    "warn_count": 8,
     "level_counts": {
-      "WARN": 7,
-      "INFO": 6
+      "WARN": 8,
+      "INFO": 7
     },
     "categories": {
-      "KIS_API": 7,
+      "KIS_API": 8,
       "TOSS_DECISION_SNAPSHOT": 5,
-      "CHECKPOINT": 1
+      "CHECKPOINT": 2
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 1,
+        "OK": 2,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-18 06:31:43",
+        "last_ts": "2026-12-18 07:37:08",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       }
     },
@@ -8618,7 +8618,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 13
+      "Thread-2 (monitor)": 15
     },
     "stats": {
       "api_throttles": 0,
@@ -8920,7 +8920,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-18 07:31:15"
+    "balance_as_of": "2026-12-18 07:36:55"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9135,12 +9135,12 @@
         "rsi": 39.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 57,
+        "ai_score": 55,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+0))] SCHD는 20일선 아래에서 단기 조정을 받고 있으나 거래량이 안정세를 유지하며 큰 충격 없이 방어력을 보이고 있습니다. 연말 배당 및 포트폴리오 재편 관련 일반적인 분석 기사 외에 치명적인 리스크나 급등 촉매는 부재합니다.",
-        "checked_at": "2026-12-18 03:35:30",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균 아래에서 단기 조정 국면에 있으며 RSI가 40 수준으로 매도 압력이 남아 있습니다. 반도체 섹터 호재와 배당 ETF에 대한 긍정적 언급이 있지만, 단기 기술적 약세가 상쇄되어 특별한 매수·매도 신호는 없습니다.",
+        "checked_at": "2026-12-18 07:37:12",
         "decision_engine": "QUANT_DECIDES",
-        "quant_score": 57,
+        "quant_score": 52,
         "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
@@ -9182,7 +9182,7 @@
           "wick_penalty": false,
           "rs_alpha_pct": -1.2,
           "flow_short": "미국장 (미제공)",
-          "quant_score": 57,
+          "quant_score": 52,
           "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
