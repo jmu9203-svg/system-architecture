@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:32:32",
+  "updated_at": "2026-12-18 08:38:44",
   "battery": "84% (⚡ 충전 중, 19.1°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,8 +225,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-18 08:32:03",
-    "checked_ts": 1797550323,
+    "checked_at": "2026-12-18 08:37:41",
+    "checked_ts": 1797550661,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-18",
@@ -234,8 +234,8 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 14,
     "toss_bot_sec_ago": 14,
-    "toss_strategy_monitor_sec_ago": 22,
-    "scheduler_heartbeat_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 1,
+    "scheduler_heartbeat_sec_ago": 24,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2472641,
     "market_opened_today": false,
@@ -8581,26 +8581,26 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-18.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-18.jsonl",
-    "period": "2026-12-18 06:13:38 ~ 2026-12-18 08:30:23",
+    "period": "2026-12-18 06:13:38 ~ 2026-12-18 08:38:01",
     "commit_hash": "ota-59d25b0",
-    "total_events": 21,
+    "total_events": 23,
     "error_count": 0,
-    "warn_count": 12,
+    "warn_count": 13,
     "level_counts": {
-      "WARN": 12,
-      "INFO": 9
+      "WARN": 13,
+      "INFO": 10
     },
     "categories": {
-      "KIS_API": 12,
+      "KIS_API": 13,
       "TOSS_DECISION_SNAPSHOT": 5,
-      "CHECKPOINT": 4
+      "CHECKPOINT": 5
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 2,
+        "OK": 3,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-18 07:37:08",
+        "last_ts": "2026-12-18 08:37:56",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "QUANT_SCREENER_KR": {
@@ -8622,7 +8622,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 19,
+      "Thread-2 (monitor)": 21,
       "Thread-512 (_worker)": 2
     },
     "stats": {
@@ -8925,7 +8925,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-18 08:32:03"
+    "balance_as_of": "2026-12-18 08:37:41"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8991,11 +8991,11 @@
         "marketCountry": "KR",
         "currency": "KRW",
         "quantity": 4.0,
-        "lastPrice": 219000.0,
+        "lastPrice": 219500.0,
         "averagePurchasePrice": 209250.0,
-        "profitLossRate": 4.65,
-        "profitLossAmount": 39000.0,
-        "rsi": 60.3,
+        "profitLossRate": 4.89,
+        "profitLossAmount": 41000.0,
+        "rsi": 60.7,
         "investor_summary": "최근(12-17) 순매수: 외인 -8,424주, 기관 +14,212주 (개인 -6,799주) | [5일누적: 외인 +91,031주, 기관 -51,667주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
@@ -9028,12 +9028,12 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 209015.0,
+          "ma20": 209040.0,
           "above_ma20": true,
-          "ma20_gap_pct": 4.8,
-          "ma60": 198050.0,
+          "ma20_gap_pct": 5.0,
+          "ma60": 198058.33,
           "ma20_above_ma60": true,
-          "rsi": 60.3,
+          "rsi": 60.7,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9041,9 +9041,9 @@
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
           "vol_ratio_pct": 5.0,
-          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.3%)",
+          "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.6%)",
           "wick_penalty": false,
-          "rs_alpha_pct": 8.9,
+          "rs_alpha_pct": 9.2,
           "flow_short": "외 -8.4천 · 기 +1.4만",
           "quant_score": 80,
           "ai_catalyst_score": 2,
@@ -9062,17 +9062,17 @@
         "marketCountry": "KR",
         "currency": "KRW",
         "quantity": 20.0,
-        "lastPrice": 179700.0,
+        "lastPrice": 179900.0,
         "averagePurchasePrice": 178100.0,
-        "profitLossRate": 0.89,
-        "profitLossAmount": 32000.0,
-        "rsi": 43.7,
+        "profitLossRate": 1.01,
+        "profitLossAmount": 36000.0,
+        "rsi": 43.8,
         "investor_summary": "최근(12-17) 순매수: 외인 -1,532,057주, 기관 +2,554,149주 (개인 -952,108주) | [5일누적: 외인 -19,755,341주, 기관 +5,277,753주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
-        "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+0.89%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+0.89%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-18 08:32:19",
+        "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+1.01%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+1.01%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+        "checked_at": "2026-12-18 08:37:59",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 46,
         "ai_catalyst_score": 1,
@@ -9099,12 +9099,12 @@
         "auto_sell_protected": true,
         "manual_only_locked": true,
         "quant_factors": {
-          "ma20": 182690.0,
+          "ma20": 182700.0,
           "above_ma20": false,
-          "ma20_gap_pct": -1.6,
-          "ma60": 213058.33,
+          "ma20_gap_pct": -1.5,
+          "ma60": 213061.67,
           "ma20_above_ma60": false,
-          "rsi": 43.7,
+          "rsi": 43.8,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9114,7 +9114,7 @@
           "vol_ratio_pct": 11.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": -0.2,
+          "rs_alpha_pct": -0.1,
           "flow_short": "외 -153.2만 · 기 +255.4만",
           "quant_score": 46,
           "ai_catalyst_score": 1,
@@ -9253,7 +9253,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 109.0,
+          "vol_ratio_pct": 110.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 1.7,
