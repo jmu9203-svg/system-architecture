@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 08:50:35",
+  "updated_at": "2026-12-18 08:56:18",
   "battery": "84% (⚡ 충전 중, 19.1°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-18 08:49:34",
-    "checked_ts": 1797551374,
+    "checked_at": "2026-12-18 08:55:45",
+    "checked_ts": 1797551745,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-18",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 24,
-    "scheduler_heartbeat_sec_ago": 12,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 5,
+    "scheduler_heartbeat_sec_ago": 8,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2472641,
     "market_opened_today": false,
@@ -8925,7 +8925,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-18 08:49:34"
+    "balance_as_of": "2026-12-18 08:55:45"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9133,10 +9133,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 33.78,
+        "lastPrice": 33.76,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": -1.52,
-        "profitLossAmount": -4.1944,
+        "profitLossRate": -1.58,
+        "profitLossAmount": -4.3544,
         "rsi": 39.1,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
