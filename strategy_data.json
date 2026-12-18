@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:20:54",
+  "updated_at": "2026-12-18 17:27:08",
   "battery": "66% (🔋 배터리 사용 중, 18.0°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-18 17:20:21",
-    "checked_ts": 1797582021,
+    "checked_at": "2026-12-18 17:26:04",
+    "checked_ts": 1797582364,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-18",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 2,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 1,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 18,
+    "scheduler_heartbeat_sec_ago": 19,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2481772,
     "market_opened_today": true,
@@ -8968,7 +8968,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-18 17:20:21"
+    "balance_as_of": "2026-12-18 17:26:04"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9105,17 +9105,17 @@
         "marketCountry": "KR",
         "currency": "KRW",
         "quantity": 20.0,
-        "lastPrice": 177900.0,
+        "lastPrice": 177800.0,
         "averagePurchasePrice": 178100.0,
-        "profitLossRate": -0.11,
-        "profitLossAmount": -4000.0,
+        "profitLossRate": -0.16,
+        "profitLossAmount": -6000.0,
         "rsi": 42.8,
         "investor_summary": "최근(12-18) 순매수: 외인 -452,296주, 기관 -350,101주 (개인 +636,109주) | [5일누적: 외인 -14,394,344주, 기관 +6,115,934주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
-        "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-0.11%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-0.11%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-18 17:14:28",
+        "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(-0.16%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(-0.16%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+        "checked_at": "2026-12-18 17:26:24",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 46,
         "ai_catalyst_score": 0,
