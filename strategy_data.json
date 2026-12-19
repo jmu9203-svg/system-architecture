@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:04:30",
+  "updated_at": "2026-12-19 23:15:45",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-19 23:03:28",
-    "checked_ts": 1797689008,
+    "checked_at": "2026-12-19 23:14:37",
+    "checked_ts": 1797689677,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-19",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 25,
-    "scheduler_heartbeat_sec_ago": 14,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 9,
+    "toss_strategy_monitor_sec_ago": 5,
+    "scheduler_heartbeat_sec_ago": 8,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-19.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-19.jsonl",
-    "period": "2026-12-19 06:13:21 ~ 2026-12-19 23:03:48",
+    "period": "2026-12-19 06:13:21 ~ 2026-12-19 23:14:55",
     "commit_hash": "ota-59d25b0",
-    "total_events": 96,
+    "total_events": 97,
     "error_count": 0,
-    "warn_count": 92,
+    "warn_count": 93,
     "level_counts": {
-      "WARN": 92,
+      "WARN": 93,
       "INFO": 4
     },
     "categories": {
-      "KIS_API": 91,
+      "KIS_API": 92,
       "CHECKPOINT": 3,
       "TELEGRAM": 2
     },
@@ -8608,7 +8608,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 94,
+      "Thread-2 (monitor)": 95,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 1
     },
@@ -8912,7 +8912,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-19 23:03:28"
+    "balance_as_of": "2026-12-19 23:14:38"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8985,33 +8985,33 @@
         "rsi": 62.0,
         "investor_summary": "최근(12-18) 순매수: 외인 -48,833주, 기관 +109,298주 (개인 -59,942주) | [5일누적: 외인 -85,490주, 기관 +162,634주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 82,
+        "ai_score": 81,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일 이동평균 위에서 상승세를 유지하고 RSI가 과매수 구간에 머물며 기관 순매수가 활발합니다. AI 인재 확보와 공정거래 우수기업 선정 등 긍정적 뉴스가 단기 모멘텀을 지원하고 있습니다.",
-        "checked_at": "2026-12-19 19:08:56",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] 기관 순매수와 거래량 급증이 지속되며 단기 상승 추세를 유지하고 있습니다. 최근 AI 인재 수혈 및 K‑뷰티 역직구 호조 등 긍정적 뉴스가 단기 모멘텀을 지원합니다.",
+        "checked_at": "2026-12-19 23:14:55",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9033,7 +9033,7 @@
           "rs_alpha_pct": 4.6,
           "flow_short": "외 -4.9만 · 기 +10.9만",
           "quant_score": 80,
-          "ai_catalyst_score": 2,
+          "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
