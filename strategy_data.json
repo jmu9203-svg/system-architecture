@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 14:53:21",
+  "updated_at": "2026-12-19 15:04:33",
   "battery": "84% (⚡ 충전 중, 19.3°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,16 +225,16 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-19 14:52:14",
-    "checked_ts": 1797659534,
+    "checked_at": "2026-12-19 15:03:29",
+    "checked_ts": 1797660209,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-19",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 16,
+    "main_bot_sec_ago": 4,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 1,
     "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-19.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-19.jsonl",
-    "period": "2026-12-19 06:13:21 ~ 2026-12-19 14:52:36",
+    "period": "2026-12-19 06:13:21 ~ 2026-12-19 15:03:47",
     "commit_hash": "ota-59d25b0",
-    "total_events": 52,
+    "total_events": 53,
     "error_count": 0,
-    "warn_count": 48,
+    "warn_count": 49,
     "level_counts": {
-      "WARN": 48,
+      "WARN": 49,
       "INFO": 4
     },
     "categories": {
-      "KIS_API": 47,
+      "KIS_API": 48,
       "CHECKPOINT": 3,
       "TELEGRAM": 2
     },
@@ -8608,7 +8608,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 50,
+      "Thread-2 (monitor)": 51,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 1
     },
@@ -8912,7 +8912,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-19 14:52:14"
+    "balance_as_of": "2026-12-19 15:03:30"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8987,8 +8987,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+1))] AI 인재 수혈과 현대차 기술력 강화 소식이 긍정적인 성장 모멘텀을 제공하고, 외국인 투자자는 반도체 매도 후 배터리·바이오·손보주에 재진입하면서 기관 순매수가 이어져 수급이 견조합니다.",
-        "checked_at": "2026-12-19 10:58:09",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 기관 순매수와 거래량 급증으로 단기 상승 모멘텀이 유지되고 있으며, 최근 기업들의 공정거래 우수기업 선정 및 AI 인재 수혈 등 긍정적인 뉴스가 흐름을 뒷받침합니다. 다만 반도체 지수 하락과 글로벌 기술주 조정 압력이 존재해 신중한 매수 타이밍이 필요합니다.",
+        "checked_at": "2026-12-19 15:03:46",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 2,
@@ -8997,18 +8997,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 1
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 81,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 2
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 78,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": 1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
