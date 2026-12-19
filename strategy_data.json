@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 03:55:23",
+  "updated_at": "2026-12-20 04:06:33",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-20 03:54:27",
-    "checked_ts": 1797706467,
+    "checked_at": "2026-12-20 04:05:32",
+    "checked_ts": 1797707132,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-19",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 8,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 21,
-    "scheduler_heartbeat_sec_ago": 18,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 27,
+    "scheduler_heartbeat_sec_ago": 9,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-19.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-19.jsonl",
-    "period": "2026-12-19 06:13:21 ~ 2026-12-20 03:54:45",
+    "period": "2026-12-19 06:13:21 ~ 2026-12-20 04:05:49",
     "commit_hash": "ota-59d25b0",
-    "total_events": 123,
+    "total_events": 124,
     "error_count": 0,
-    "warn_count": 119,
+    "warn_count": 120,
     "level_counts": {
-      "WARN": 119,
+      "WARN": 120,
       "INFO": 4
     },
     "categories": {
-      "KIS_API": 117,
+      "KIS_API": 118,
       "CHECKPOINT": 3,
       "TELEGRAM": 2,
       "TOSS_API": 1
@@ -8614,7 +8614,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 121,
+      "Thread-2 (monitor)": 122,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 1
     },
@@ -8918,7 +8918,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-20 03:54:27"
+    "balance_as_of": "2026-12-20 04:05:33"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8991,13 +8991,13 @@
         "rsi": 62.0,
         "investor_summary": "최근(12-18) 순매수: 외인 -48,833주, 기관 +109,298주 (개인 -59,942주) | [5일누적: 외인 -85,490주, 기관 +162,634주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 62,
-        "ai_action_tip": "현재 원화 예수금(0원)으로 1주(221,500원) 매수가 불가하므로 추가 입금 전까지 홀딩 관망 (국내주식 소수점 매수 불가)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] 기관 순매수와 거래량 급증이 지속되며 단기 상승 추세를 유지하고 있습니다. 최근 AI 인재 수혈 및 K‑뷰티 역직구 호조 등 긍정적 뉴스가 단기 모멘텀을 지원합니다. (단, 현재 원화 예수금 0원으로는 1주 추가 매수가 물리적으로 불가능하여 보유 관망합니다.)",
-        "checked_at": "2026-12-19 23:59:50",
+        "ai_score": 82,
+        "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+2))] 기관 중심의 수급 유입과 함께 20일선 위에서 안정적인 단기 상승 추세를 유지하고 있습니다. 대외 매크로 및 개별 종목 관련 치명적 리스크는 부재한 상태입니다.",
+        "checked_at": "2026-12-20 04:05:49",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9011,13 +9011,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9039,7 +9039,7 @@
           "rs_alpha_pct": 4.6,
           "flow_short": "외 -4.9만 · 기 +10.9만",
           "quant_score": 80,
-          "ai_catalyst_score": 1,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
