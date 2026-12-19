@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:48:55",
+  "updated_at": "2026-12-20 08:00:04",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-20 07:47:56",
-    "checked_ts": 1797720476,
+    "checked_at": "2026-12-20 07:59:03",
+    "checked_ts": 1797721143,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-20",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 2,
-    "toss_strategy_monitor_sec_ago": 18,
-    "scheduler_heartbeat_sec_ago": 24,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 25,
+    "scheduler_heartbeat_sec_ago": 16,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,23 +8581,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-20.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-20.jsonl",
-    "period": "2026-12-20 06:19:09 ~ 2026-12-20 07:48:15",
+    "period": "2026-12-20 06:19:09 ~ 2026-12-20 07:59:23",
     "commit_hash": "ota-59d25b0",
-    "total_events": 9,
+    "total_events": 10,
     "error_count": 0,
-    "warn_count": 9,
+    "warn_count": 10,
     "level_counts": {
-      "WARN": 9
+      "WARN": 10
     },
     "categories": {
-      "KIS_API": 9
+      "KIS_API": 10
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 9
+      "Thread-2 (monitor)": 10
     },
     "stats": {
       "api_throttles": 0,
@@ -8899,7 +8899,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-20 07:47:56"
+    "balance_as_of": "2026-12-20 07:59:03"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
