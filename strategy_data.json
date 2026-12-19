@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 00:00:49",
+  "updated_at": "2026-12-20 00:12:01",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-19 23:59:32",
-    "checked_ts": 1797692372,
+    "checked_at": "2026-12-20 00:10:57",
+    "checked_ts": 1797693057,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-19",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 2,
+    "main_bot_sec_ago": 0,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 24,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-19.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-19.jsonl",
-    "period": "2026-12-19 06:13:21 ~ 2026-12-19 23:59:53",
+    "period": "2026-12-19 06:13:21 ~ 2026-12-20 00:11:17",
     "commit_hash": "ota-59d25b0",
-    "total_events": 102,
+    "total_events": 103,
     "error_count": 0,
-    "warn_count": 98,
+    "warn_count": 99,
     "level_counts": {
-      "WARN": 98,
+      "WARN": 99,
       "INFO": 4
     },
     "categories": {
-      "KIS_API": 96,
+      "KIS_API": 97,
       "CHECKPOINT": 3,
       "TELEGRAM": 2,
       "TOSS_API": 1
@@ -8614,7 +8614,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 100,
+      "Thread-2 (monitor)": 101,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 1
     },
@@ -8918,13 +8918,13 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-19 23:59:32"
+    "balance_as_of": "2026-12-20 00:10:57"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
     "account_no": "17601069723",
     "mode": "한·미 우량주 단기 스윙 v3.2 가동 중 (Quant-Decides + 2사 AI 악재거부권·촉매±5점 · ATR≤7% · 이격≤10% · KR 듀얼엔진 필수·데드캣 차단 · 구스냅샷 폴백 차단 · 미국 30선 20일 돌파 · 15분 스나이퍼 · MA20 조기청산 · 삼전/하닉 수동전용 · SCHD·SGOV 영구보호)",
-    "krw_cash": 0,
+    "krw_cash": 4355489,
     "usd_cash": 1938.0,
     "schedule": "국내(10:05·11:35·13:35·14:35 + 15분 스나이퍼) & 미국(23:40·01:35·03:35·05:35 + 15분 스나이퍼) 단기 스윙 자율 매매 + Quant-Decides(2사 AI 악재 거부권·촉매±5점) + 2분 실시간 ATR 손절 · 전량 트레일링(-2.5%p) · MA20(-1% KR/-1.5% US) 추세이탈 조기청산",
     "auto_trade": true,
