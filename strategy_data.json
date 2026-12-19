@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:52:46",
+  "updated_at": "2026-12-20 02:03:58",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-20 01:51:42",
-    "checked_ts": 1797699102,
+    "checked_at": "2026-12-20 02:02:55",
+    "checked_ts": 1797699775,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-19",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 8,
-    "scheduler_heartbeat_sec_ago": 5,
+    "main_bot_sec_ago": 8,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 20,
+    "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-19.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-19.jsonl",
-    "period": "2026-12-19 06:13:21 ~ 2026-12-20 01:52:03",
+    "period": "2026-12-19 06:13:21 ~ 2026-12-20 02:03:19",
     "commit_hash": "ota-59d25b0",
-    "total_events": 112,
+    "total_events": 113,
     "error_count": 0,
-    "warn_count": 108,
+    "warn_count": 109,
     "level_counts": {
-      "WARN": 108,
+      "WARN": 109,
       "INFO": 4
     },
     "categories": {
-      "KIS_API": 106,
+      "KIS_API": 107,
       "CHECKPOINT": 3,
       "TELEGRAM": 2,
       "TOSS_API": 1
@@ -8614,7 +8614,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 110,
+      "Thread-2 (monitor)": 111,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 1
     },
@@ -8918,7 +8918,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-20 01:51:42"
+    "balance_as_of": "2026-12-20 02:02:55"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9135,8 +9135,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 62,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으나 양봉이 지속되고 거래량이 평균보다 약간 증가해 매수 압력이 완만히 존재합니다. 배당 중심 ETF 특성상 큰 실적 변동은 없으며, 단기적으로는 기술주 전반의 조정 압력이 리스크 요인으로 작용합니다.",
-        "checked_at": "2026-12-19 21:56:37",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으나 거래량이 평균보다 다소 높고 양봉이 지속돼 매수세가 유지되고 있습니다. 배당 중심 ETF 특성상 큰 실적 변동이 없으며, 단기 기술적 압력은 제한적이어서 긍정적인 모멘텀으로 평가됩니다.",
+        "checked_at": "2026-12-20 02:03:12",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 62,
         "ai_catalyst_score": 0,
@@ -9145,18 +9145,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 1
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 75,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 0
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 78,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": 1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
