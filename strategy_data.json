@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 06:32:03",
+  "updated_at": "2026-12-21 06:43:18",
   "battery": "85% (⚡ 충전 중, 20.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-21 06:31:02",
-    "checked_ts": 1797802262,
+    "checked_at": "2026-12-21 06:42:14",
+    "checked_ts": 1797802934,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-20",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 3,
-    "toss_strategy_monitor_sec_ago": 11,
-    "scheduler_heartbeat_sec_ago": 18,
+    "main_bot_sec_ago": 11,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 23,
+    "scheduler_heartbeat_sec_ago": 14,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,23 +8581,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-21.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-21.jsonl",
-    "period": "2026-12-21 06:20:14 ~ 2026-12-21 06:31:22",
+    "period": "2026-12-21 06:20:14 ~ 2026-12-21 06:42:39",
     "commit_hash": "ota-59d25b0",
-    "total_events": 2,
+    "total_events": 3,
     "error_count": 0,
-    "warn_count": 2,
+    "warn_count": 3,
     "level_counts": {
-      "WARN": 2
+      "WARN": 3
     },
     "categories": {
-      "KIS_API": 2
+      "KIS_API": 3
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2
+      "Thread-2 (monitor)": 3
     },
     "stats": {
       "api_throttles": 0,
@@ -8899,7 +8899,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-21 06:31:02"
+    "balance_as_of": "2026-12-21 06:42:14"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9116,8 +9116,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 62,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균선 아래에서 단기 조정 국면에 있으나 거래량이 평균보다 다소 높고 양봉이 지속돼 매수 압력이 유지되고 있습니다. 반도체 지수 하락과 실적 발표 부재 등 단기 변동성 요인은 있지만, 배당 중심의 방어적 특성과 연말 배당기준일 변경에 따른 주주환원 모멘텈이 긍정적인 촉매로 작용할 전망입니다.",
-        "checked_at": "2026-12-21 02:37:33",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균선 아래에 위치하지만 양봉이 지속되고 거래량이 평균보다 약간 증가해 단기 조정 국면을 보이고 있습니다. 반도체 지수 하락과 실적 발표 일정 부재로 단기 변동성은 제한적이며, 배당·수익성 중심의 방어적 특성이 유지됩니다.",
+        "checked_at": "2026-12-21 06:42:33",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 62,
         "ai_catalyst_score": 0,
