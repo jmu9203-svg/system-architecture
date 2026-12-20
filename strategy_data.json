@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 09:51:20",
+  "updated_at": "2026-12-20 10:02:29",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-20 09:50:20",
-    "checked_ts": 1797727820,
+    "checked_at": "2026-12-20 10:01:27",
+    "checked_ts": 1797728487,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-20",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 12,
-    "scheduler_heartbeat_sec_ago": 17,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 18,
+    "scheduler_heartbeat_sec_ago": 9,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,24 +8581,24 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-20.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-20.jsonl",
-    "period": "2026-12-20 06:19:09 ~ 2026-12-20 09:50:41",
+    "period": "2026-12-20 06:19:09 ~ 2026-12-20 10:01:48",
     "commit_hash": "ota-59d25b0",
-    "total_events": 21,
+    "total_events": 22,
     "error_count": 0,
-    "warn_count": 20,
+    "warn_count": 21,
     "level_counts": {
-      "WARN": 20,
+      "WARN": 21,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 21
+      "KIS_API": 22
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 21
+      "Thread-2 (monitor)": 22
     },
     "stats": {
       "api_throttles": 0,
@@ -8900,7 +8900,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-20 09:50:21"
+    "balance_as_of": "2026-12-20 10:01:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
