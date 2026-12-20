@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 00:24:14",
+  "updated_at": "2026-12-21 00:35:31",
   "battery": "70% (🔋 배터리 사용 중, 18.8°C)",
   "market_intel": {
     "updated_at": "2026-12-18 08:30:23",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-21 00:23:12",
-    "checked_ts": 1797780192,
+    "checked_at": "2026-12-21 00:34:23",
+    "checked_ts": 1797780863,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-20",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 25,
-    "scheduler_heartbeat_sec_ago": 3,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 6,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497941,
     "market_opened_today": false,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-20.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-20.jsonl",
-    "period": "2026-12-20 06:19:09 ~ 2026-12-21 00:23:33",
+    "period": "2026-12-20 06:19:09 ~ 2026-12-21 00:34:40",
     "commit_hash": "ota-59d25b0",
-    "total_events": 101,
+    "total_events": 102,
     "error_count": 0,
-    "warn_count": 100,
+    "warn_count": 101,
     "level_counts": {
-      "WARN": 100,
+      "WARN": 101,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 99,
+      "KIS_API": 100,
       "TELEGRAM": 2
     },
     "checkpoints": {},
@@ -8599,7 +8599,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 99,
+      "Thread-2 (monitor)": 100,
       "MainThread": 1,
       "Thread-3 (toss_worker)": 1
     },
@@ -8903,7 +8903,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-21 00:23:13"
+    "balance_as_of": "2026-12-21 00:34:23"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8978,8 +8978,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일 이동평균 위에서 상승세를 유지하고 RSI가 과매수 구간에 진입했으며, 기관 순매수와 외인 순매도가 혼재된 흐름을 보이고 있습니다. 최근 발표된 감사위원 교체와 글로벌 거점 확대 소식은 긍정적인 투자 심리를 부추기지만, 큰 실적 발표나 신규 자본 조달 일정이 없어 단기적인 촉매 효과는 제한적입니다.",
-        "checked_at": "2026-12-20 20:28:17",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 기관 순매수와 거래량 급증으로 단기 상승 모멘텀이 유지되고 있으며, 20일선 위에서의 양봉 캔들은 추가 상승 가능성을 시사합니다. 다만 반도체 지수 하락과 외국인 순매도 압력이 존재해 단기 변동성에 주의가 필요합니다.",
+        "checked_at": "2026-12-21 00:34:40",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 2,
