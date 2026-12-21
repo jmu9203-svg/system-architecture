@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 06:07:47",
+  "updated_at": "2026-12-22 06:14:04",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-21 08:30:31",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-22 06:07:12",
-    "checked_ts": 1797887232,
+    "checked_at": "2026-12-22 06:12:56",
+    "checked_ts": 1797887576,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-21",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 4,
-    "scheduler_heartbeat_sec_ago": 16,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 3,
+    "toss_strategy_monitor_sec_ago": 18,
+    "scheduler_heartbeat_sec_ago": 10,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2505199,
     "market_opened_today": true,
@@ -8579,141 +8579,42 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-21.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-21.jsonl",
-    "period": "2026-12-21 06:20:14 ~ 2026-12-22 06:01:28",
+    "file_name": "flight_log_2026-12-22.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-22.jsonl",
+    "period": "2026-12-22 06:13:19 ~ 2026-12-22 06:13:22",
     "commit_hash": "ota-59d25b0",
-    "total_events": 406,
+    "total_events": 2,
     "error_count": 0,
-    "warn_count": 93,
+    "warn_count": 1,
     "level_counts": {
-      "WARN": 93,
-      "INFO": 313
+      "WARN": 1,
+      "INFO": 1
     },
     "categories": {
-      "KIS_API": 88,
-      "CHECKPOINT": 62,
-      "TOSS_DECISION_SNAPSHOT": 243,
-      "TELEGRAM": 2,
-      "DART_OVERHANG": 1,
-      "TOSS_PULLBACK_TIME_GUARD": 2,
-      "TOSS_KR_ENTRY_SIZING": 1,
-      "TOSS_BUY_EXEC_SNAPSHOT": 2,
-      "TOSS_ORDER": 2,
-      "AI_ENSEMBLE": 3
+      "KIS_API": 1,
+      "TOSS_DECISION_SNAPSHOT": 1
     },
-    "checkpoints": {
-      "QUANT_SCREENER_KR": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-21 14:35:59",
-        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 89종 -> 통과 7종 (['000250', '003550', '086280', '028050', '010120'])"
-      },
-      "QUANT_SCREENER_US": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-22 05:36:00",
-        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['AMZN', 'V', 'RTX', 'TSLA', 'PANW']"
-      },
-      "KIS_MONTHLY_ETF": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-21 09:00:21",
-        "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
-      },
-      "TOSS_5M_MONITOR": {
-        "OK": 21,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-22 06:01:17",
-        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
-      },
-      "KIS_5M_MONITOR": {
-        "OK": 14,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-22 05:42:54",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=2347)"
-      },
-      "TOSS_SESSION_KR": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-21 14:35:29",
-        "last_summary": "[TOSS_SESSION_KR] OK: 매도 0 / 매수 1 / 오류 0 / 게이트=NONE"
-      },
-      "TOSS_SNIPER_KR": {
-        "OK": 5,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-21 14:50:06",
-        "last_summary": "[TOSS_SNIPER_KR] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      },
-      "TOSS_SESSION_US": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-22 05:35:34",
-        "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
-      },
-      "TOSS_SNIPER_US": {
-        "OK": 6,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-22 05:10:19",
-        "last_summary": "[TOSS_SNIPER_US] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      }
-    },
+    "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 205,
-      "Thread-799 (_worker)": 2,
-      "Thread-800 (_worker)": 1,
-      "Thread-814 (_worker)": 21,
-      "Thread-3 (toss_worker)": 1,
-      "MainThread": 1,
-      "Thread-818 (_worker)": 1,
-      "Thread-834 (_worker)": 1,
-      "Thread-838 (_worker)": 24,
-      "Thread-850 (_worker)": 1,
-      "Thread-859 (_worker)": 1,
-      "Thread-867 (_worker)": 1,
-      "Thread-871 (_worker)": 22,
-      "Thread-887 (_worker)": 25,
-      "Thread-891 (_worker)": 1,
-      "Thread-938 (_worker)": 24,
-      "ThreadPoolExecutor-273_0": 1,
-      "Thread-939 (_worker)": 1,
-      "Thread-944 (_worker)": 1,
-      "Thread-946 (_worker)": 21,
-      "ThreadPoolExecutor-280_0": 1,
-      "Thread-949 (_worker)": 1,
-      "ThreadPoolExecutor-283_0": 1,
-      "Thread-953 (_worker)": 1,
-      "Thread-955 (_worker)": 22,
-      "Thread-958 (_worker)": 1,
-      "Thread-962 (_worker)": 1,
-      "Thread-964 (_worker)": 22
+      "Thread-2 (monitor)": 2
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 162,
-      "ai_429_retries": 1,
-      "ai_backup_fallbacks": 245,
+      "api_naver_fallbacks": 1,
+      "ai_429_retries": 0,
+      "ai_backup_fallbacks": 1,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
-      "orders_executed": 2,
-      "telegram_delivery_fails": 2,
-      "toss_orders_executed": 2,
+      "orders_executed": 0,
+      "telegram_delivery_fails": 0,
+      "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1,
+      "guardrail_blocks": 0,
       "watchdog_recoveries": 0
     }
   },
@@ -9000,7 +8901,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-22 06:07:12"
+    "balance_as_of": "2026-12-22 06:12:56"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9350,10 +9251,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 5.0,
-        "lastPrice": 100.29,
+        "lastPrice": 100.3,
         "averagePurchasePrice": 100.62,
-        "profitLossRate": -0.32,
-        "profitLossAmount": -1.65,
+        "profitLossRate": -0.31,
+        "profitLossAmount": -1.6,
         "rsi": 30.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9421,10 +9322,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 268.8,
+        "lastPrice": 268.94,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.0,
-        "profitLossAmount": 0.004,
+        "profitLossRate": 0.05,
+        "profitLossAmount": 0.144,
         "rsi": 60.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9516,7 +9417,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-21.jsonl",
+      "active_file": "flight_log_2026-12-22.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
