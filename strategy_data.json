@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 15:33:36",
+  "updated_at": "2026-12-21 15:39:50",
   "battery": "74% (🔋 배터리 사용 중, 18.0°C)",
   "market_intel": {
     "updated_at": "2026-12-21 08:30:31",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-21 15:33:03",
-    "checked_ts": 1797834783,
+    "checked_at": "2026-12-21 15:38:46",
+    "checked_ts": 1797835126,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-21",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 6,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 20,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2505199,
     "market_opened_today": true,
@@ -8972,7 +8972,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-21 15:33:03"
+    "balance_as_of": "2026-12-21 15:38:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9043,7 +9043,7 @@
         "profitLossRate": 7.52,
         "profitLossAmount": 63000.0,
         "rsi": 64.4,
-        "investor_summary": "최근(12-18) 순매수: 외인 -48,833주, 기관 +109,298주 (개인 -59,942주) | [5일누적: 외인 -85,490주, 기관 +162,634주]",
+        "investor_summary": "최근(12-21) 순매수: 외인 -17,507주, 기관 +15,041주 (개인 +593주) | [5일누적: 외인 -89,493주, 기관 +166,842주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9091,7 +9091,7 @@
           "candle_desc": "윗꼬리 양봉 저항(고점 대비 -2.2%)",
           "wick_penalty": true,
           "rs_alpha_pct": 7.3,
-          "flow_short": "외 -4.9만 · 기 +10.9만",
+          "flow_short": "외 -1.8만 · 기 +1.5만",
           "quant_score": 75,
           "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
@@ -9114,7 +9114,7 @@
         "profitLossRate": 4.21,
         "profitLossAmount": 150000.0,
         "rsi": 48.2,
-        "investor_summary": "최근(12-18) 순매수: 외인 -1,178,529주, 기관 +51,292주 (개인 +798,403주) | [5일누적: 외인 -15,120,577주, 기관 +6,517,327주]",
+        "investor_summary": "최근(12-21) 순매수: 외인 -1,536,973주, 기관 +3,030,724주 (개인 -1,355,681주) | [5일누적: 외인 -9,897,928주, 기관 +7,464,661주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+4.21%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
@@ -9162,7 +9162,7 @@
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +4.7%)",
           "wick_penalty": false,
           "rs_alpha_pct": -8.1,
-          "flow_short": "외 -117.9만 · 기 +5.1만",
+          "flow_short": "외 -153.7만 · 기 +303.1만",
           "quant_score": 69,
           "ai_catalyst_score": 3,
           "ai_fatal_risk": false,
@@ -9185,7 +9185,7 @@
         "profitLossRate": 0.21,
         "profitLossAmount": 200.0,
         "rsi": 52.9,
-        "investor_summary": "최근(12-18) 순매수: 외인 -38주, 기관 -4,930주 (개인 +6,247주) | [5일누적: 외인 -152,073주, 기관 -276,319주]",
+        "investor_summary": "최근(12-21) 순매수: 외인 -102,885주, 기관 +357,477주 (개인 -253,373주) | [5일누적: 외인 -260,040주, 기관 +277,017주]",
         "ai_decision": "홀딩 관망",
         "ai_score": 81,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
@@ -9233,7 +9233,7 @@
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +3.1%)",
           "wick_penalty": false,
           "rs_alpha_pct": -1.3,
-          "flow_short": "외 -38 · 기 -4.9천",
+          "flow_short": "외 -10.3만 · 기 +35.7만",
           "quant_score": 80,
           "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
