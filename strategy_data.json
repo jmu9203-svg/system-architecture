@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 00:54:06",
+  "updated_at": "2026-12-22 01:00:55",
   "battery": "85% (⚡ 충전 중, 20.9°C)",
   "market_intel": {
     "updated_at": "2026-12-21 08:30:31",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-22 00:53:04",
-    "checked_ts": 1797868384,
+    "checked_at": "2026-12-22 01:00:22",
+    "checked_ts": 1797868822,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-21",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 3,
-    "scheduler_heartbeat_sec_ago": 0,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 20,
+    "scheduler_heartbeat_sec_ago": 13,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2505199,
     "market_opened_today": true,
@@ -8581,18 +8581,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-21.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-21.jsonl",
-    "period": "2026-12-21 06:20:14 ~ 2026-12-22 00:53:30",
+    "period": "2026-12-21 06:20:14 ~ 2026-12-22 00:56:17",
     "commit_hash": "ota-59d25b0",
-    "total_events": 279,
+    "total_events": 280,
     "error_count": 0,
     "warn_count": 69,
     "level_counts": {
       "WARN": 69,
-      "INFO": 210
+      "INFO": 211
     },
     "categories": {
       "KIS_API": 66,
-      "CHECKPOINT": 41,
+      "CHECKPOINT": 42,
       "TOSS_DECISION_SNAPSHOT": 161,
       "TELEGRAM": 2,
       "DART_OVERHANG": 1,
@@ -8625,10 +8625,10 @@
         "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
       },
       "TOSS_5M_MONITOR": {
-        "OK": 15,
+        "OK": 16,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-21 23:54:23",
+        "last_ts": "2026-12-22 00:56:17",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "KIS_5M_MONITOR": {
@@ -8671,7 +8671,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 150,
+      "Thread-2 (monitor)": 151,
       "Thread-799 (_worker)": 2,
       "Thread-800 (_worker)": 1,
       "Thread-814 (_worker)": 21,
@@ -8990,7 +8990,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-22 00:53:05"
+    "balance_as_of": "2026-12-22 01:00:22"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9389,7 +9389,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 152.0,
+          "vol_ratio_pct": 150.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -6.6,
@@ -9411,10 +9411,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 268.39,
+        "lastPrice": 268.27,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": -0.15,
-        "profitLossAmount": -0.406,
+        "profitLossRate": -0.19,
+        "profitLossAmount": -0.526,
         "rsi": 59.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9448,7 +9448,7 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 256.22,
+          "ma20": 256.21,
           "above_ma20": true,
           "ma20_gap_pct": 4.7,
           "ma60": 256.02,
@@ -9460,7 +9460,7 @@
           "atr_pct": 2.69,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 74.0,
+          "vol_ratio_pct": 73.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 2.4,
