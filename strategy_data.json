@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 06:44:02",
+  "updated_at": "2026-12-23 06:49:56",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-22 08:30:29",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-23 06:42:58",
-    "checked_ts": 1797975778,
+    "checked_at": "2026-12-23 06:49:10",
+    "checked_ts": 1797976150,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-22",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 9,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 21,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2505509,
     "market_opened_today": true,
@@ -8579,41 +8579,33 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026_W44.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
-    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
-    "commit_hash": "v2.0-live",
-    "total_events": 29,
+    "file_name": "flight_log_2026-12-23.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-23.jsonl",
+    "period": "2026-12-23 06:49:29 ~ 2026-12-23 06:49:29",
+    "commit_hash": "ota-c68e854",
+    "total_events": 1,
     "error_count": 0,
-    "warn_count": 28,
+    "warn_count": 1,
     "level_counts": {
-      "INFO": 1,
-      "WARN": 28
+      "WARN": 1
     },
     "categories": {
-      "KIS_API": 2,
-      "QUANT_AUDITOR": 27
+      "KIS_API": 1
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
-    "top_api_codes": [
-      [
-        "HTTP_500",
-        1
-      ]
-    ],
+    "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 1,
-      "MainThread": 28
+      "Thread-2 (monitor)": 1
     },
     "stats": {
-      "api_throttles": 1,
-      "api_naver_fallbacks": 3,
+      "api_throttles": 0,
+      "api_naver_fallbacks": 0,
       "ai_429_retries": 0,
       "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 27,
+      "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
@@ -8907,7 +8899,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-23 06:42:58"
+    "balance_as_of": "2026-12-23 06:49:10"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8982,8 +8974,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 78,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] SK온과 현대글로비스가 북미 배터리 시장 물류 동맹을 체결하며 성장 모멘텀이 강화되고, 외인·기관 순매수와 20일선 위 상승세가 지속되고 있어 긍정적 흐름이 유지됩니다. 다만 단기 변동성은 제한적이며, 현재는 추가 상승 여력이 충분히 확보된 상태입니다.",
-        "checked_at": "2026-12-23 02:48:11",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 현대글로비스는 20일선 위에서 상승 추세를 유지하고 있으며 외인·기관 순매수가 이어지고 있습니다. 최근 SK온과의 북미 배터리 물류 동맹 소식이 물류망 확대와 시너지 기대감으로 단기적인 호재로 작용하고 있습니다.",
+        "checked_at": "2026-12-23 06:49:29",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 76,
         "ai_catalyst_score": 2,
@@ -9124,8 +9116,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 78,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 외국인과 기관의 순매수가 꾸준히 이어지며 수급이 강세를 보이고, 20일선 위에서 상승 추세를 유지하고 있습니다. 최근 한화자산운용의 주요 주주 진입과 해상운임 호조 기대감이 추가적인 상승 모멘텀을 제공할 것으로 보입니다.",
-        "checked_at": "2026-12-23 02:48:24",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 외국인과 기관의 지속적인 순매수와 20일 이동평균선 위에서의 상승세가 긍정적인 수급 흐름을 보여줍니다. 최근 한화자산운용의 주요 주주 진입과 해운·운송주에 대한 외인 관심 증가가 단기적인 상승 촉매로 작용할 가능성이 높습니다.",
+        "checked_at": "2026-12-23 06:49:38",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 76,
         "ai_catalyst_score": 2,
@@ -9328,10 +9320,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 272.89,
+        "lastPrice": 272.86,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.52,
-        "profitLossAmount": 4.094,
+        "profitLossRate": 1.51,
+        "profitLossAmount": 4.064,
         "rsi": 62.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9423,7 +9415,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026_W44.jsonl",
+      "active_file": "flight_log_2026-12-23.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
