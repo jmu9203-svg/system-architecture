@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 21:08:49",
-  "battery": "60% (🔋 배터리 사용 중, 16.4°C)",
+  "updated_at": "2026-12-22 21:15:03",
+  "battery": "59% (🔋 배터리 사용 중, 16.9°C)",
   "market_intel": {
     "updated_at": "2026-12-22 08:30:29",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-22 21:08:12",
-    "checked_ts": 1797941292,
+    "checked_at": "2026-12-22 21:13:59",
+    "checked_ts": 1797941639,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-22",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 2,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 6,
+    "toss_strategy_monitor_sec_ago": 16,
+    "scheduler_heartbeat_sec_ago": 24,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2505509,
     "market_opened_today": true,
@@ -265,8 +265,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "60% (🔋 배터리 사용 중, 16.4°C)",
-    "battery_pct": 60,
+    "battery_str": "59% (🔋 배터리 사용 중, 16.9°C)",
+    "battery_pct": 59,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8581,18 +8581,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-22.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-22.jsonl",
-    "period": "2026-12-22 06:13:19 ~ 2026-12-22 21:02:39",
+    "period": "2026-12-22 06:13:19 ~ 2026-12-22 21:14:39",
     "commit_hash": "ota-c68e854, ota-59d25b0",
-    "total_events": 220,
+    "total_events": 222,
     "error_count": 0,
-    "warn_count": 63,
+    "warn_count": 64,
     "level_counts": {
-      "WARN": 63,
-      "INFO": 157
+      "WARN": 64,
+      "INFO": 158
     },
     "categories": {
-      "KIS_API": 60,
-      "TOSS_DECISION_SNAPSHOT": 119,
+      "KIS_API": 61,
+      "TOSS_DECISION_SNAPSHOT": 120,
       "CHECKPOINT": 37,
       "AI_ENSEMBLE": 1,
       "TELEGRAM": 2,
@@ -8660,7 +8660,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 139,
+      "Thread-2 (monitor)": 141,
       "Thread-981 (_worker)": 2,
       "Thread-982 (_worker)": 1,
       "ThreadPoolExecutor-301_0": 1,
@@ -8681,7 +8681,7 @@
       "api_throttles": 0,
       "api_naver_fallbacks": 74,
       "ai_429_retries": 1,
-      "ai_backup_fallbacks": 119,
+      "ai_backup_fallbacks": 120,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8977,7 +8977,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-22 21:08:12"
+    "balance_as_of": "2026-12-22 21:13:59"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9260,7 +9260,7 @@
         "averagePurchasePrice": 34.3043,
         "profitLossRate": 0.22,
         "profitLossAmount": 0.6056,
-        "rsi": 47.7,
+        "rsi": 47.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 62,
@@ -9298,7 +9298,7 @@
           "ma20_gap_pct": -1.0,
           "ma60": 34.6,
           "ma20_above_ma60": true,
-          "rsi": 47.7,
+          "rsi": 47.6,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9398,11 +9398,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 269.75,
+        "lastPrice": 269.69,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.35,
-        "profitLossAmount": 0.954,
-        "rsi": 60.8,
+        "profitLossRate": 0.33,
+        "profitLossAmount": 0.894,
+        "rsi": 60.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
@@ -9437,10 +9437,10 @@
         "quant_factors": {
           "ma20": 257.0,
           "above_ma20": true,
-          "ma20_gap_pct": 5.0,
+          "ma20_gap_pct": 4.9,
           "ma60": 256.44,
           "ma20_above_ma60": true,
-          "rsi": 60.8,
+          "rsi": 60.7,
           "breakout_10d": true,
           "breakout_20d": true,
           "engine_status": "20일 돌파",
