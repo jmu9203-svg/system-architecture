@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-23 08:25:23",
+  "updated_at": "2026-12-23 08:31:27",
   "battery": "85% (⚡ 충전 중, 19.8°C)",
   "market_intel": {
-    "updated_at": "2026-12-22 08:30:29",
+    "updated_at": "2026-12-23 08:30:35",
     "fx_soxx_info": {
-      "usd_krw": "1,334.50",
-      "usd_krw_change": "-1.00",
-      "usd_krw_rate": "-0.07",
-      "soxx_price": "$147.0207",
-      "soxx_pct": "-0.34%",
-      "summary": "원/달러 환율: 1,334.50원 (전일대비 -1.00원 / -0.07%) | 미 필라델피아 반도체(SOXX): $147.0207 (-0.34%)"
+      "usd_krw": "1,338.50",
+      "usd_krw_change": "0.00",
+      "usd_krw_rate": "0.00",
+      "soxx_price": "$141.21",
+      "soxx_pct": "+0.43%",
+      "summary": "원/달러 환율: 1,338.50원 (전일대비 0.00원 / 0.00%) | 미 필라델피아 반도체(SOXX): $141.21 (+0.43%)"
     },
     "fred_macro": {
       "dgs10": {
-        "value": "4.98",
-        "date": "2026-12-18",
+        "value": "5.02",
+        "date": "2026-12-21",
         "name": "10년물 국채금리",
         "series_id": "DGS10",
-        "chg_3m": -0.2,
+        "chg_3m": -0.15,
         "trend_3m": "금리 횡보"
       },
       "dgs2": {
-        "value": "4.81",
-        "date": "2026-12-18",
+        "value": "4.86",
+        "date": "2026-12-21",
         "name": "2년물 국채금리",
         "series_id": "DGS2"
       },
       "t10y2y": {
-        "value": "0.16",
-        "date": "2026-12-21",
+        "value": "0.17",
+        "date": "2026-12-22",
         "name": "장단기 금리차(10Y-2Y)",
         "series_id": "T10Y2Y"
       },
@@ -47,11 +47,11 @@
         "trend_3m": "환율 보합"
       },
       "macro_3m_regime": {
-        "dgs10_cur": 4.98,
-        "dgs10_date": "2026-12-18",
-        "dgs10_prev_3m": 5.18,
-        "dgs10_prev_date": "2026-09-24",
-        "dgs10_chg_3m": -0.2,
+        "dgs10_cur": 5.02,
+        "dgs10_date": "2026-12-21",
+        "dgs10_prev_3m": 5.17,
+        "dgs10_prev_date": "2026-09-25",
+        "dgs10_chg_3m": -0.15,
         "dgs10_trend": "금리 횡보",
         "rate_rising": false,
         "fx_cur": 1341.06,
@@ -61,9 +61,9 @@
         "fx_chg_3m_pct": -2.07,
         "fx_trend": "환율 보합",
         "fx_weak": false,
-        "macro_summary": "미10Y 4.98%(-0.20%p/3M, 금리 횡보) | 원/달러 1,341.1원(-2.1%/3M, 환율 보합)"
+        "macro_summary": "미10Y 5.02%(-0.15%p/3M, 금리 횡보) | 원/달러 1,341.1원(-2.1%/3M, 환율 보합)"
       },
-      "summary": "미 국채10Y 4.98% | 연준 기준금리 3.88% | 장단기차 0.16%p | 원/달러 1341.06원 | 3개월 추세: 미10Y 4.98%(-0.20%p/3M, 금리 횡보) | 원/달러 1,341.1원(-2.1%/3M, 환율 보합)"
+      "summary": "미 국채10Y 5.02% | 연준 기준금리 3.88% | 장단기차 0.17%p | 원/달러 1341.06원 | 3개월 추세: 미10Y 5.02%(-0.15%p/3M, 금리 횡보) | 원/달러 1,341.1원(-2.1%/3M, 환율 보합)"
     },
     "last_rotation": {
       "rotated": false,
@@ -71,16 +71,16 @@
       "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적 발표 일정은 없으며, 최근 엔비디아 급락 등 AI 빅테크 중심의 주가 조정 분위기가 이어지고 있습니다. 미 필라델피아 반도체 지수(SOXX)는 소폭 하락(-0.34%) 마감하며 관망세를 보이고 있습니다.",
+    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적 발표 일정은 없으며, 최근 엔비디아 급락 등 AI 빅테크 조정 국면 속 신중한 접근이 요구됩니다. 미 필라델피아 반도체 지수(SOXX)는 소폭 반등(+0.43%)했으나 시장 변동성 관리가 필요합니다.",
     "us_official_calendar": [],
-    "kr_macro_summary": "원/달러 환율은 1,334.50원으로 전일 대비 소폭 하락(-1.00원)하며 안정세를 보이고 있고 특이 매크로 이슈는 부재합니다. 국내 주요 종목들은 연말 배당기준일 설정 및 자사주 취득 공시 등 주주환원 관련 공시가 집중되고 있습니다.",
+    "kr_macro_summary": "원/달러 환율은 1,338.50원으로 보합세를 보이고 있으며, 외국인 수급 및 매크로 환경은 안정적입니다. 주요 기업들의 연말 배당기준일 변경 및 주주환원 공시가 이어지고 있습니다.",
     "earnings_alert_level": "NORMAL",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "증권가 목표가 조정 및 B2C 수요 둔화 우려가 상존하므로, 장중 외인 수급 방향성과 바닥권 지지력을 확인하며 분할 매수 대응할 것.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "4Q26 프리뷰 실적 개선 기대감과 DART 대량보유 공시를 주시하며 분할 매수 관점 유지",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -89,8 +89,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "자기주식 취득 결과 공시 및 HBM 모멘텀이 유효하나, 미국 반도체 지수 약세 연동 여부를 모니터링하며 보수적 접근 유지.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "HBM 모멘텀과 메모리 가격 상향 리포트를 반영하여 추세 추종 매매 집행",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -99,8 +99,8 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "배당기준일 변경 안내 및 로보틱스/본업 모멘텀 점검 중이며, 박스권 하단에서 기관·외인 수급 유입 시에만 제한적 매수.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "배당기준일 변경 공시 및 로보틱스 본업 전환 기대감을 고려해 저점 분할 매수",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -109,8 +109,8 @@
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "주식소각 결정 및 주주환원율 60% 기대감이 반영되고 있으므로, 장중 눌림목 발생 시 안정적인 저점 매수 관점 유지.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "주주환원율 60% 가시화 및 주식소각 공시 모멘텀을 활용한 긍정적 비중 확대",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -119,8 +119,8 @@
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "물류 투자 및 커머스 성장성 점검이 필요하며, 기술주 투자 심리 악화 시 추격 매수를 자제하고 지지선 반등 여부 확인.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "물류 투자 및 커머스 성장성 점검 후 박스권 트레이딩 대응",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -129,8 +129,8 @@
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록(발표 완료 상태)",
-        "memo": "신규 시설 투자 공시와 데이터센터 전력기기 모멘텀이 지속되므로, 변동성 확대 시 분할 매수 유효.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "신규 시설 투자 공시 및 데이터센터 전력 수요 호조에 따른 실적 성장세 추종",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -139,8 +139,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "한·미 반도체 공식 실적발표 시즌 종료 및 연동 구간",
-        "memo": "미국 반도체 지수(SOXX) 하락세와 삼성전자·SK하이닉스 주가 흐름을 동시 추종하므로, 장중 급격한 추격 매수보다는 지수 안정화 후 진입.",
+        "earnings_status": "📅 공식 확정 IR 일정 미등록(또는 발표 완료)",
+        "memo": "미국 반도체 지수(SOXX) 반등 흐름과 연동하여 단기 변동성 활용 매매",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-23 08:24:48",
-    "checked_ts": 1797981888,
+    "checked_at": "2026-12-23 08:30:31",
+    "checked_ts": 1797982231,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-23",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 28,
-    "scheduler_heartbeat_sec_ago": 14,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 6,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2499421,
     "market_opened_today": false,
@@ -8581,18 +8581,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-23.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-23.jsonl",
-    "period": "2026-12-23 06:49:29 ~ 2026-12-23 08:01:03",
+    "period": "2026-12-23 06:49:29 ~ 2026-12-23 08:30:35",
     "commit_hash": "ota-c68e854",
-    "total_events": 3,
+    "total_events": 5,
     "error_count": 0,
     "warn_count": 1,
     "level_counts": {
       "WARN": 1,
-      "INFO": 2
+      "INFO": 4
     },
     "categories": {
       "KIS_API": 1,
-      "CHECKPOINT": 2
+      "CHECKPOINT": 4
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8601,13 +8601,28 @@
         "FAIL": 0,
         "last_ts": "2026-12-23 08:01:03",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
+      },
+      "QUANT_SCREENER_KR": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-23 08:30:33",
+        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 88종 -> 통과 6종 (['006800', '051910', '272210', '011200', '032830'])"
+      },
+      "QUANT_SCREENER_US": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-23 08:30:35",
+        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['AMZN', 'PG', 'RTX', 'AVGO', 'PANW']"
       }
     },
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 3
+      "Thread-2 (monitor)": 3,
+      "Thread-137 (_worker)": 2
     },
     "stats": {
       "api_throttles": 0,
@@ -8909,7 +8924,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-23 08:24:49"
+    "balance_as_of": "2026-12-23 08:30:31"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
