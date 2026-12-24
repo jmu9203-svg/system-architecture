@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:35:58",
+  "updated_at": "2026-12-25 03:43:10",
   "battery": "75% (🔋 배터리 사용 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-24 08:30:32",
@@ -225,8 +225,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-25 03:35:17",
-    "checked_ts": 1798137317,
+    "checked_at": "2026-12-25 03:42:14",
+    "checked_ts": 1798137734,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-24",
@@ -234,8 +234,8 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 10,
     "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 1,
-    "scheduler_heartbeat_sec_ago": 6,
+    "toss_strategy_monitor_sec_ago": 28,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2502869,
     "market_opened_today": true,
@@ -8581,19 +8581,19 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-24.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-24.jsonl",
-    "period": "2026-12-24 06:14:48 ~ 2026-12-25 03:35:35",
+    "period": "2026-12-24 06:14:48 ~ 2026-12-25 03:36:16",
     "commit_hash": "ota-c68e854",
-    "total_events": 258,
+    "total_events": 269,
     "error_count": 0,
     "warn_count": 65,
     "level_counts": {
       "WARN": 65,
-      "INFO": 193
+      "INFO": 204
     },
     "categories": {
       "KIS_API": 62,
-      "TOSS_DECISION_SNAPSHOT": 139,
-      "CHECKPOINT": 54,
+      "TOSS_DECISION_SNAPSHOT": 149,
+      "CHECKPOINT": 55,
       "TELEGRAM": 3
     },
     "checkpoints": {
@@ -8626,11 +8626,11 @@
         "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
       },
       "KIS_5M_MONITOR": {
-        "OK": 11,
+        "OK": 12,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-25 02:34:33",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=1112)"
+        "last_ts": "2026-12-25 03:36:05",
+        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=1138)"
       },
       "TOSS_SESSION_KR": {
         "OK": 4,
@@ -8665,7 +8665,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 100,
+      "Thread-2 (monitor)": 101,
       "Thread-319 (_worker)": 2,
       "Thread-320 (_worker)": 1,
       "Thread-334 (_worker)": 21,
@@ -8685,13 +8685,13 @@
       "Thread-465 (_worker)": 21,
       "Thread-467 (_worker)": 1,
       "Thread-471 (_worker)": 1,
-      "Thread-474 (_worker)": 12
+      "Thread-474 (_worker)": 22
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 89,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 139,
+      "ai_backup_fallbacks": 149,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8987,7 +8987,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-25 03:35:17"
+    "balance_as_of": "2026-12-25 03:42:14"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9346,8 +9346,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 20일 이동평균 위에서 양봉이 이어지며 거래량이 평균보다 상승해 단기 상승세를 유지하고 있습니다. 최근 배당 소폭 인상과 긍정적인 ETF 평가가 투자 매력을 약간 높이며, 큰 악재는 확인되지 않아 보유를 지속할 만합니다.",
-        "checked_at": "2026-12-25 01:35:34",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균 위에서 상승 추세를 유지하고 있으며, 양봉이 지속돼 단기 매수 분위기가 형성돼 있습니다. 최근 배당 소폭 상승과 고배당 ETF에 대한 긍정적 언급이 투자 매력을 더해 단기적인 촉매 효과가 기대됩니다.",
+        "checked_at": "2026-12-25 03:35:44",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 1,
@@ -9356,18 +9356,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
@@ -9386,7 +9386,7 @@
           "atr_pct": 1.37,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 90.0,
+          "vol_ratio_pct": 87.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -4.9,
@@ -9418,7 +9418,7 @@
         "ai_score": 68,
         "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] SGOV의 14일 RSI(39.2)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-        "checked_at": "2026-12-25 02:53:23",
+        "checked_at": "2026-12-25 03:35:48",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 46,
         "ai_catalyst_score": 0,
@@ -9457,7 +9457,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 121.0,
+          "vol_ratio_pct": 118.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9479,17 +9479,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 273.8,
+        "lastPrice": 273.88,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.86,
-        "profitLossAmount": 5.004,
+        "profitLossRate": 1.89,
+        "profitLossAmount": 5.084,
         "rsi": 63.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+1))] 단기 상승 추세 속에서 제프 베이조스의 주식 매각 관련 주주 소송 뉴스가 보도되었으나 펀더멘털에 직결되는 치명적 악재는 아닙니다. 20일선 위에서 완만한 조정 양상을 보이며 표준적인 기술적 흐름을 유지하고 있습니다.",
-        "checked_at": "2026-12-25 01:35:47",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 최근 5거래일 동안 5.7% 이상 상승하며 단기 상승 추세를 유지하고 있으나, 거래량은 평균 대비 다소 위축된 음봉 조정을 보이고 있습니다. 뉴스로는 AI 관련 영화 관련 이슈 및 뉴욕 배달 규제 법적 구제 소식이 전해졌으나 주가에 미치는 직접적인 촉매 영향은 제한적입니다.",
+        "checked_at": "2026-12-25 03:35:57",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9498,18 +9498,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 0
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 78,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 1
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 75,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": 0
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
@@ -9518,7 +9518,7 @@
         "quant_factors": {
           "ma20": 259.69,
           "above_ma20": true,
-          "ma20_gap_pct": 5.4,
+          "ma20_gap_pct": 5.5,
           "ma60": 257.35,
           "ma20_above_ma60": true,
           "rsi": 63.8,
@@ -9528,7 +9528,7 @@
           "atr_pct": 2.39,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 48.0,
+          "vol_ratio_pct": 47.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.6,
