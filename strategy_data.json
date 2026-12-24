@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:57:16",
+  "updated_at": "2026-12-25 04:04:08",
   "battery": "74% (🔋 배터리 사용 중, 19.8°C)",
   "market_intel": {
     "updated_at": "2026-12-24 08:30:32",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-25 03:56:16",
-    "checked_ts": 1798138576,
+    "checked_at": "2026-12-25 04:03:31",
+    "checked_ts": 1798139011,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-24",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 3,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 14,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 14,
+    "scheduler_heartbeat_sec_ago": 24,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2502869,
     "market_opened_today": true,
@@ -8581,17 +8581,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-24.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-24.jsonl",
-    "period": "2026-12-24 06:14:48 ~ 2026-12-25 03:55:15",
+    "period": "2026-12-24 06:14:48 ~ 2026-12-25 04:03:49",
     "commit_hash": "ota-c68e854",
-    "total_events": 272,
+    "total_events": 273,
     "error_count": 0,
-    "warn_count": 65,
+    "warn_count": 66,
     "level_counts": {
-      "WARN": 65,
+      "WARN": 66,
       "INFO": 207
     },
     "categories": {
-      "KIS_API": 63,
+      "KIS_API": 64,
       "TOSS_DECISION_SNAPSHOT": 149,
       "CHECKPOINT": 57,
       "TELEGRAM": 3
@@ -8665,7 +8665,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 103,
+      "Thread-2 (monitor)": 104,
       "Thread-319 (_worker)": 2,
       "Thread-320 (_worker)": 1,
       "Thread-334 (_worker)": 21,
@@ -8988,7 +8988,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-25 03:56:16"
+    "balance_as_of": "2026-12-25 04:03:31"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9205,31 +9205,31 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-25 00:03:06",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+        "checked_at": "2026-12-25 04:03:49",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 51,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 84,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 3
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 78,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 1
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 75,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": true,
         "manual_only_locked": true,
         "quant_factors": {
@@ -9251,7 +9251,7 @@
           "rs_alpha_pct": -3.9,
           "flow_short": "외 -13.5만 · 기 +315.2만",
           "quant_score": 51,
-          "ai_catalyst_score": 2,
+          "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9387,7 +9387,7 @@
           "atr_pct": 1.37,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 84.0,
+          "vol_ratio_pct": 82.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -4.9,
@@ -9458,7 +9458,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 113.0,
+          "vol_ratio_pct": 111.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9480,10 +9480,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 273.66,
+        "lastPrice": 273.8,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.8,
-        "profitLossAmount": 4.864,
+        "profitLossRate": 1.86,
+        "profitLossAmount": 5.004,
         "rsi": 63.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9529,7 +9529,7 @@
           "atr_pct": 2.39,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 45.0,
+          "vol_ratio_pct": 44.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.6,
