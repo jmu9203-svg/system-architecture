@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:14:09",
+  "updated_at": "2026-12-24 20:19:49",
   "battery": "61% (🔋 배터리 사용 중, 17.8°C)",
   "market_intel": {
     "updated_at": "2026-12-24 08:30:32",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-24 20:13:08",
-    "checked_ts": 1798110788,
+    "checked_at": "2026-12-24 20:19:16",
+    "checked_ts": 1798111156,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-24",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 4,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 27,
-    "scheduler_heartbeat_sec_ago": 8,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 14,
+    "toss_strategy_monitor_sec_ago": 4,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2502869,
     "market_opened_today": true,
@@ -8966,7 +8966,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-24 20:13:09"
+    "balance_as_of": "2026-12-24 20:19:16"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9458,10 +9458,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 274.5,
+        "lastPrice": 274.55,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 2.12,
-        "profitLossAmount": 5.704,
+        "profitLossRate": 2.14,
+        "profitLossAmount": 5.754,
         "rsi": 63.9,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9495,7 +9495,7 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 259.7,
+          "ma20": 259.71,
           "above_ma20": true,
           "ma20_gap_pct": 5.7,
           "ma60": 257.35,
@@ -9510,7 +9510,7 @@
           "vol_ratio_pct": 53.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": 9.2,
+          "rs_alpha_pct": 9.3,
           "flow_short": "미국장 (미제공)",
           "quant_score": 80,
           "ai_catalyst_score": 1,
