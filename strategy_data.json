@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 04:46:14",
-  "battery": "73% (🔋 배터리 사용 중, 19.8°C)",
+  "updated_at": "2026-12-25 04:53:26",
+  "battery": "72% (🔋 배터리 사용 중, 19.9°C)",
   "market_intel": {
     "updated_at": "2026-12-24 08:30:32",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-25 04:45:40",
-    "checked_ts": 1798141540,
+    "checked_at": "2026-12-25 04:52:28",
+    "checked_ts": 1798141948,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-24",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 8,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 23,
-    "scheduler_heartbeat_sec_ago": 3,
+    "main_bot_sec_ago": 1,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2502869,
     "market_opened_today": true,
@@ -265,8 +265,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "73% (🔋 배터리 사용 중, 19.8°C)",
-    "battery_pct": 73,
+    "battery_str": "72% (🔋 배터리 사용 중, 19.9°C)",
+    "battery_pct": 72,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8581,27 +8581,27 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-24.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-24.jsonl",
-    "period": "2026-12-24 06:14:48 ~ 2026-12-25 04:36:24",
+    "period": "2026-12-24 06:14:48 ~ 2026-12-25 04:50:26",
     "commit_hash": "ota-c68e854",
-    "total_events": 274,
+    "total_events": 275,
     "error_count": 0,
     "warn_count": 66,
     "level_counts": {
       "WARN": 66,
-      "INFO": 208
+      "INFO": 209
     },
     "categories": {
       "KIS_API": 64,
       "TOSS_DECISION_SNAPSHOT": 149,
-      "CHECKPOINT": 58,
+      "CHECKPOINT": 59,
       "TELEGRAM": 3
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 21,
+        "OK": 22,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-25 03:49:41",
+        "last_ts": "2026-12-25 04:50:26",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "QUANT_SCREENER_KR": {
@@ -8665,7 +8665,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 105,
+      "Thread-2 (monitor)": 106,
       "Thread-319 (_worker)": 2,
       "Thread-320 (_worker)": 1,
       "Thread-334 (_worker)": 21,
@@ -8988,7 +8988,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-25 04:45:40"
+    "balance_as_of": "2026-12-25 04:52:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9387,7 +9387,7 @@
           "atr_pct": 1.37,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 72.0,
+          "vol_ratio_pct": 71.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -4.9,
@@ -9458,7 +9458,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 98.0,
+          "vol_ratio_pct": 96.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9480,10 +9480,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 273.99,
+        "lastPrice": 273.91,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.93,
-        "profitLossAmount": 5.194,
+        "profitLossRate": 1.9,
+        "profitLossAmount": 5.114,
         "rsi": 63.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9529,7 +9529,7 @@
           "atr_pct": 2.39,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 39.0,
+          "vol_ratio_pct": 38.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.6,
