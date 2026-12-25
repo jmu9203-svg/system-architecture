@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 01:32:57",
-  "battery": "28% (🔋 배터리 사용 중, 19.0°C)",
+  "updated_at": "2026-12-26 01:39:47",
+  "battery": "27% (🔋 배터리 사용 중, 19.3°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-26 01:31:53",
-    "checked_ts": 1798216313,
+    "checked_at": "2026-12-26 01:39:13",
+    "checked_ts": 1798216753,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-25",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 6,
-    "toss_strategy_monitor_sec_ago": 23,
-    "scheduler_heartbeat_sec_ago": 9,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 14,
+    "toss_strategy_monitor_sec_ago": 13,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": true,
@@ -265,8 +265,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "28% (🔋 배터리 사용 중, 19.0°C)",
-    "battery_pct": 28,
+    "battery_str": "27% (🔋 배터리 사용 중, 19.3°C)",
+    "battery_pct": 27,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8582,20 +8582,20 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-25.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-25.jsonl",
-    "period": "2026-12-25 06:56:34 ~ 2026-12-26 01:32:33",
+    "period": "2026-12-25 06:56:34 ~ 2026-12-26 01:36:06",
     "commit_hash": "ota-c68e854",
-    "total_events": 267,
+    "total_events": 289,
     "error_count": 0,
     "warn_count": 87,
     "level_counts": {
-      "INFO": 180,
+      "INFO": 202,
       "WARN": 87
     },
     "categories": {
-      "CHECKPOINT": 50,
+      "CHECKPOINT": 52,
       "KIS_API": 79,
       "DART_OVERHANG": 2,
-      "TOSS_DECISION_SNAPSHOT": 117,
+      "TOSS_DECISION_SNAPSHOT": 137,
       "TELEGRAM": 3,
       "TOSS_API": 1,
       "TOSS_MON_BALANCE_FAIL": 1,
@@ -8648,17 +8648,17 @@
         "last_summary": "[TOSS_SNIPER_KR] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
       },
       "KIS_5M_MONITOR": {
-        "OK": 2,
+        "OK": 3,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-26 00:33:43",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=1401)"
+        "last_ts": "2026-12-26 01:35:08",
+        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=1427)"
       },
       "TOSS_SESSION_US": {
-        "OK": 8,
+        "OK": 9,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-26 01:25:16",
+        "last_ts": "2026-12-26 01:35:25",
         "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
       },
       "TOSS_SNIPER_US": {
@@ -8678,7 +8678,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 107,
+      "Thread-2 (monitor)": 108,
       "Thread-500 (_worker)": 3,
       "Thread-501 (_worker)": 1,
       "Thread-515 (_worker)": 21,
@@ -8703,13 +8703,14 @@
       "Thread-642 (_worker)": 4,
       "Thread-643 (_worker)": 4,
       "Thread-644 (_worker)": 4,
-      "Thread-645 (_worker)": 4
+      "Thread-645 (_worker)": 4,
+      "Thread-646 (_worker)": 21
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 80,
       "ai_429_retries": 1,
-      "ai_backup_fallbacks": 120,
+      "ai_backup_fallbacks": 140,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -9005,13 +9006,13 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-26 01:31:54"
+    "balance_as_of": "2026-12-26 01:39:13"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
     "account_no": "17601069723",
     "mode": "한·미 우량주 단기 스윙 v3.2 가동 중 (Quant-Decides + 2사 AI 악재거부권·촉매±5점 · ATR≤7% · 이격≤10% · KR 듀얼엔진 필수·데드캣 차단 · 구스냅샷 폴백 차단 · 미국 30선 20일 돌파 · 15분 스나이퍼 · MA20 조기청산 · 삼전/하닉 수동전용 · SCHD·SGOV 영구보호)",
-    "krw_cash": 2070620,
+    "krw_cash": 2770620,
     "usd_cash": 862.27,
     "schedule": "국내(10:05·11:35·13:35·14:35 + 15분 스나이퍼) & 미국(23:40·01:35·03:35·05:35 + 15분 스나이퍼) 단기 스윙 자율 매매 + Quant-Decides(2사 AI 악재 거부권·촉매±5점) + 2분 실시간 ATR 손절 · 전량 트레일링(-2.5%p) · MA20(-1% KR/-1.5% US) 추세이탈 조기청산",
     "auto_trade": true,
@@ -9364,31 +9365,31 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 20일 이동평균 위에서 거래되며 RSI가 중립 수준인 52.9를 유지하고, 최근 거래량이 급증해 단기 상승 모멘텀이 지속되고 있습니다. 현재까지는 CEO 스캔들·대규모 유상증자 등 치명적 리스크가 없으며, 뉴스에서도 특별한 호재나 악재가 확인되지 않아 중립적인 투자 판단이 필요합니다.",
-        "checked_at": "2026-12-25 23:40:28",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+0))] SCHD는 현재 20일 이동평균 위에서 상승세를 유지하고 있으며, 거래량이 평균 대비 크게 증가해 매수 압력이 강합니다. 배당수익률 2.98%와 최근 긍정적인 애널리스트 의견이 단기적인 상승 모멘텀을 뒷받침합니다.",
+        "checked_at": "2026-12-26 01:35:30",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
-            "decision": "통과",
-            "fatal_risk": false,
-            "catalyst_score": 1
-          },
-          {
-            "provider": "Groq",
-            "model": "Groq 120B",
             "score": 75,
             "decision": "통과",
             "fatal_risk": false,
             "catalyst_score": 0
+          },
+          {
+            "provider": "Groq",
+            "model": "Groq 120B",
+            "score": 81,
+            "decision": "통과",
+            "fatal_risk": false,
+            "catalyst_score": 2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
         "auto_sell_protected": true,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9404,13 +9405,13 @@
           "atr_pct": 1.37,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 166.0,
+          "vol_ratio_pct": 159.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -5.0,
           "flow_short": "미국장 (미제공)",
           "quant_score": 80,
-          "ai_catalyst_score": 0,
+          "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9436,7 +9437,7 @@
         "ai_score": 68,
         "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] SGOV의 14일 RSI(39.2)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-        "checked_at": "2026-12-25 23:40:35",
+        "checked_at": "2026-12-26 01:35:44",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 46,
         "ai_catalyst_score": 0,
@@ -9445,10 +9446,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
@@ -9475,7 +9476,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 218.0,
+          "vol_ratio_pct": 209.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9506,8 +9507,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매-1), Google:3.5-flash-lite(통과 촉매+1))] 최근 주가 상승과 높은 거래량으로 단기 상승세가 유지되고 있으나, 주주 소송 보도가 단기적인 부정적 분위기를 조성하고 있습니다. 기술적 흐름은 여전히 20일선 위에 머물러 있어 매수 압력이 남아 있으나, 리스크 관리가 필요합니다.",
-        "checked_at": "2026-12-25 23:40:46",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매-1))] 아마존은 단기 상승 추세를 유지하며 견조한 흐름을 보이고 있으나, 최근 소송 및 AI 관련 뉴스 노이즈로 인해 상단이 제한되는 모습입니다. 20일선 위에서 완만한 조정 양상을 나타내고 있어 표준적인 기술적 기준에 따른 홀딩 대응이 유효합니다.",
+        "checked_at": "2026-12-26 01:35:52",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9546,7 +9547,7 @@
           "atr_pct": 2.39,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 103.0,
+          "vol_ratio_pct": 98.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.6,
