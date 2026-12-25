@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:27:11",
+  "updated_at": "2026-12-25 13:32:53",
   "battery": "54% (🔋 배터리 사용 중, 17.9°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,8 +225,8 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-25 13:26:08",
-    "checked_ts": 1798172768,
+    "checked_at": "2026-12-25 13:32:18",
+    "checked_ts": 1798173138,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-25",
@@ -234,8 +234,8 @@
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
     "main_bot_sec_ago": 7,
     "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 15,
-    "scheduler_heartbeat_sec_ago": 23,
+    "toss_strategy_monitor_sec_ago": 26,
+    "scheduler_heartbeat_sec_ago": 18,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -8959,7 +8959,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-25 13:26:08"
+    "balance_as_of": "2026-12-25 13:32:19"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9074,7 +9074,7 @@
           "atr_pct": 4.09,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 305.0,
+          "vol_ratio_pct": 299.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.0%)",
           "wick_penalty": false,
           "rs_alpha_pct": 7.8,
@@ -9145,7 +9145,7 @@
           "atr_pct": 3.61,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 85.0,
+          "vol_ratio_pct": 83.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.3%)",
           "wick_penalty": true,
           "rs_alpha_pct": -2.6,
@@ -9216,7 +9216,7 @@
           "atr_pct": 4.34,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 132.0,
+          "vol_ratio_pct": 129.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9287,7 +9287,7 @@
           "atr_pct": 4.11,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 63.0,
+          "vol_ratio_pct": 62.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.4,
@@ -9361,7 +9361,7 @@
           "vol_ratio_pct": 53.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
-          "rs_alpha_pct": -4.9,
+          "rs_alpha_pct": -5.0,
           "flow_short": "미국장 (미제공)",
           "quant_score": 80,
           "ai_catalyst_score": 0,
