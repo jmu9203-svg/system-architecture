@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:32:32",
+  "updated_at": "2026-12-25 14:38:36",
   "battery": "52% (🔋 배터리 사용 중, 17.4°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-25 14:31:58",
-    "checked_ts": 1798176718,
+    "checked_at": "2026-12-25 14:37:39",
+    "checked_ts": 1798177059,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-25",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 10,
-    "toss_bot_sec_ago": 10,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 22,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 16,
+    "scheduler_heartbeat_sec_ago": 13,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -8581,23 +8581,24 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-25.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-25.jsonl",
-    "period": "2026-12-25 06:56:34 ~ 2026-12-25 14:32:13",
+    "period": "2026-12-25 06:56:34 ~ 2026-12-25 14:36:35",
     "commit_hash": "ota-c68e854",
-    "total_events": 111,
+    "total_events": 136,
     "error_count": 0,
-    "warn_count": 31,
+    "warn_count": 34,
     "level_counts": {
-      "INFO": 80,
-      "WARN": 31
+      "INFO": 102,
+      "WARN": 34
     },
     "categories": {
-      "CHECKPOINT": 20,
-      "KIS_API": 25,
-      "DART_OVERHANG": 1,
-      "TOSS_DECISION_SNAPSHOT": 60,
+      "CHECKPOINT": 22,
+      "KIS_API": 26,
+      "DART_OVERHANG": 2,
+      "TOSS_DECISION_SNAPSHOT": 80,
       "TELEGRAM": 3,
       "TOSS_API": 1,
-      "TOSS_MON_BALANCE_FAIL": 1
+      "TOSS_MON_BALANCE_FAIL": 1,
+      "AI_ENSEMBLE": 1
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8608,10 +8609,10 @@
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "QUANT_SCREENER_KR": {
-        "OK": 2,
+        "OK": 3,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-25 11:35:26",
+        "last_ts": "2026-12-25 14:36:23",
         "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 90종 -> 통과 10종 (['086280', '032830', '267250', '272210', '006800'])"
       },
       "QUANT_SCREENER_US": {
@@ -8629,10 +8630,10 @@
         "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
       },
       "TOSS_SESSION_KR": {
-        "OK": 3,
+        "OK": 4,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-25 13:35:39",
+        "last_ts": "2026-12-25 14:35:40",
         "last_summary": "[TOSS_SESSION_KR] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
       },
       "TOSS_SNIPER_KR": {
@@ -8667,13 +8668,15 @@
       "Thread-567 (_worker)": 1,
       "Thread-571 (_worker)": 21,
       "Thread-575 (_worker)": 1,
-      "Thread-583 (_worker)": 1
+      "Thread-583 (_worker)": 1,
+      "Thread-587 (_worker)": 24,
+      "ThreadPoolExecutor-205_0": 1
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 60,
+      "api_naver_fallbacks": 80,
       "ai_429_retries": 1,
-      "ai_backup_fallbacks": 60,
+      "ai_backup_fallbacks": 80,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8682,7 +8685,7 @@
       "telegram_delivery_fails": 3,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1,
+      "guardrail_blocks": 2,
       "watchdog_recoveries": 0
     }
   },
@@ -8969,7 +8972,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-25 14:31:58"
+    "balance_as_of": "2026-12-25 14:37:39"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9044,8 +9047,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 78,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+4))] 현대글로비스는 20일 이동평균 위에서 거래되며 RSI가 과매수 구역에 가까워 단기 상승 모멘텀이 유지되고 있습니다. 최근 현대차와 현대오토에버의 긍정적 뉴스가 그룹주 상승을 견인해 단기적인 호재가 기대됩니다.",
-        "checked_at": "2026-12-25 13:35:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:flash-lite-latest(통과 촉매+4))] 현대글로비스는 20일선 위에서 강세를 유지하고 외국인 순매수가 확대돼 단기 상승 모멘텀이 뚜렷합니다. 최신 뉴스에서 현대차와 그룹사의 CES 기대감 및 로보택시 영상 공개 등 긍정적인 그룹 흐름이 촉매로 작용하고 있습니다.",
+        "checked_at": "2026-12-25 14:35:41",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 3,
@@ -9084,7 +9087,7 @@
           "atr_pct": 4.09,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 248.0,
+          "vol_ratio_pct": 239.0,
           "candle_desc": "아래꼬리 양봉 반등(저점 대비 +2.0%)",
           "wick_penalty": false,
           "rs_alpha_pct": 7.8,
@@ -9115,8 +9118,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 기관의 지속적인 순매수 유입과 단기 상승추세가 유지되며 양호한 수급 흐름을 보이고 있습니다. 다만 최근 윗꼬리 음봉 저항과 함께 거래량이 다소 감소하여 단기 숨고르기 국면이 이어질 것으로 전망됩니다.",
-        "checked_at": "2026-12-25 13:35:44",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:flash-lite-latest(통과 촉매+1))] 메리츠금융지주는 현재 20일선 위에서 단기 상승 추세를 유지하고 있으며, 기관 순매수와 양호한 RSI가 매수 심리를 뒷받침합니다. 다만, 외국인 순매도와 최근 뉴스에서 기업 자체와 관련된 특별한 호재·악재가 없으므로 즉각적인 촉매 효과는 제한적입니다.",
+        "checked_at": "2026-12-25 14:35:51",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9155,7 +9158,7 @@
           "atr_pct": 3.61,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 69.0,
+          "vol_ratio_pct": 67.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.3%)",
           "wick_penalty": true,
           "rs_alpha_pct": -2.6,
@@ -9187,7 +9190,7 @@
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-25 13:35:54",
+        "checked_at": "2026-12-25 14:35:58",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 51,
         "ai_catalyst_score": 0,
@@ -9226,7 +9229,7 @@
           "atr_pct": 4.34,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 107.0,
+          "vol_ratio_pct": 103.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9257,8 +9260,8 @@
         "ai_decision": "추매",
         "ai_score": 86,
         "ai_action_tip": "퀀트 승자 불타기 조건 충족 (승자 불타기 적격(수익률 +2.58% · 12주))",
-        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.58% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인과 기관의 꾸준한 순매수 유입과 20일선 상회 흐름으로 단기 상승 추세를 유지하고 있습니다. 물류 업종 전반의 수익성 숙제 및 증시 경계감이 있으나, 우호적 수급과 기술적 양봉 흐름이 방어력을 높이고 있습니다.",
-        "checked_at": "2026-12-25 13:36:02",
+        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.58% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:flash-lite-latest(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인과 기관의 지속적인 순매수 유입과 20일선 위 단기 상승 추세가 유지되고 있습니다. 다만 해운·물류 업종 전반의 수익성 우려와 증시 경계감 속에서 모멘텀은 완만한 수준에 머물러 있습니다.",
+        "checked_at": "2026-12-25 14:36:03",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 86,
         "ai_catalyst_score": 0,
@@ -9297,7 +9300,7 @@
           "atr_pct": 4.11,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 51.0,
+          "vol_ratio_pct": 49.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.4,
