@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 01:53:53",
+  "updated_at": "2026-12-26 02:01:13",
   "battery": "27% (🔋 배터리 사용 중, 19.3°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-26 01:53:20",
-    "checked_ts": 1798217600,
+    "checked_at": "2026-12-26 02:00:08",
+    "checked_ts": 1798218008,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-25",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 0,
-    "toss_strategy_monitor_sec_ago": 20,
-    "scheduler_heartbeat_sec_ago": 20,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 7,
+    "scheduler_heartbeat_sec_ago": 3,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": true,
@@ -8582,27 +8582,27 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-25.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-25.jsonl",
-    "period": "2026-12-25 06:56:34 ~ 2026-12-26 01:46:40",
+    "period": "2026-12-25 06:56:34 ~ 2026-12-26 02:00:48",
     "commit_hash": "ota-c68e854",
-    "total_events": 296,
+    "total_events": 302,
     "error_count": 0,
-    "warn_count": 88,
+    "warn_count": 89,
     "level_counts": {
-      "INFO": 208,
-      "WARN": 88
+      "INFO": 213,
+      "WARN": 89
     },
     "categories": {
-      "CHECKPOINT": 55,
-      "KIS_API": 80,
+      "CHECKPOINT": 57,
+      "KIS_API": 81,
       "DART_OVERHANG": 2,
-      "TOSS_DECISION_SNAPSHOT": 139,
+      "TOSS_DECISION_SNAPSHOT": 141,
       "TELEGRAM": 3,
       "TOSS_API": 1,
       "TOSS_MON_BALANCE_FAIL": 1,
       "AI_ENSEMBLE": 1,
       "TOSS_BUY_EXEC_SNAPSHOT": 3,
       "TOSS_ORDER": 3,
-      "TOSS_SNIPER_TRIGGER": 8
+      "TOSS_SNIPER_TRIGGER": 9
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8655,17 +8655,17 @@
         "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=1427)"
       },
       "TOSS_SESSION_US": {
-        "OK": 10,
+        "OK": 11,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-26 01:40:16",
+        "last_ts": "2026-12-26 01:55:12",
         "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
       },
       "TOSS_SNIPER_US": {
-        "OK": 8,
+        "OK": 9,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-26 01:40:16",
+        "last_ts": "2026-12-26 01:55:12",
         "last_summary": "[TOSS_SNIPER_US] OK: 트리거 ['RTX'] -> 매수 0건 (AI_OR_RISK_FILTERED)"
       }
     },
@@ -8678,7 +8678,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 110,
+      "Thread-2 (monitor)": 112,
       "Thread-500 (_worker)": 3,
       "Thread-501 (_worker)": 1,
       "Thread-515 (_worker)": 21,
@@ -8705,13 +8705,14 @@
       "Thread-644 (_worker)": 4,
       "Thread-645 (_worker)": 4,
       "Thread-646 (_worker)": 21,
-      "Thread-647 (_worker)": 5
+      "Thread-647 (_worker)": 5,
+      "Thread-648 (_worker)": 4
     },
     "stats": {
       "api_throttles": 0,
       "api_naver_fallbacks": 80,
       "ai_429_retries": 1,
-      "ai_backup_fallbacks": 142,
+      "ai_backup_fallbacks": 144,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -9007,14 +9008,14 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-26 01:53:20"
+    "balance_as_of": "2026-12-26 02:00:08"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
     "account_no": "17601069723",
     "mode": "한·미 우량주 단기 스윙 v3.2 가동 중 (Quant-Decides + 2사 AI 악재거부권·촉매±5점 · ATR≤7% · 이격≤10% · KR 듀얼엔진 필수·데드캣 차단 · 구스냅샷 폴백 차단 · 미국 30선 20일 돌파 · 15분 스나이퍼 · MA20 조기청산 · 삼전/하닉 수동전용 · SCHD·SGOV 영구보호)",
     "krw_cash": 2770620,
-    "usd_cash": 862.27,
+    "usd_cash": 1670.61,
     "schedule": "국내(10:05·11:35·13:35·14:35 + 15분 스나이퍼) & 미국(23:40·01:35·03:35·05:35 + 15분 스나이퍼) 단기 스윙 자율 매매 + Quant-Decides(2사 AI 악재 거부권·촉매±5점) + 2분 실시간 ATR 손절 · 전량 트레일링(-2.5%p) · MA20(-1% KR/-1.5% US) 추세이탈 조기청산",
     "auto_trade": true,
     "use_half_tp": false,
@@ -9406,7 +9407,7 @@
           "atr_pct": 1.37,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 147.0,
+          "vol_ratio_pct": 142.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -5.0,
@@ -9477,7 +9478,7 @@
           "atr_pct": 0.04,
           "hard_stop_pct": -4.5,
           "target_tp_pct": 6.0,
-          "vol_ratio_pct": 193.0,
+          "vol_ratio_pct": 186.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": -3.9,
@@ -9548,7 +9549,7 @@
           "atr_pct": 2.39,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 91.0,
+          "vol_ratio_pct": 88.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 8.6,
