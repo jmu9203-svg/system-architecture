@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 00:53:53",
-  "battery": "70% (🔋 배터리 사용 중, 15.9°C)",
+  "updated_at": "2026-12-27 01:05:01",
+  "battery": "69% (🔋 배터리 사용 중, 17.0°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-27 00:52:55",
-    "checked_ts": 1798300375,
+    "checked_at": "2026-12-27 01:04:02",
+    "checked_ts": 1798301042,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-26",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 2,
-    "scheduler_heartbeat_sec_ago": 22,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 8,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 13,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -265,8 +265,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "70% (🔋 배터리 사용 중, 15.9°C)",
-    "battery_pct": 70,
+    "battery_str": "69% (🔋 배터리 사용 중, 17.0°C)",
+    "battery_pct": 69,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8582,17 +8582,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-26.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-26.jsonl",
-    "period": "2026-12-26 06:14:57 ~ 2026-12-27 00:53:15",
+    "period": "2026-12-26 06:14:57 ~ 2026-12-27 01:04:24",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 108,
+    "total_events": 109,
     "error_count": 0,
-    "warn_count": 107,
+    "warn_count": 108,
     "level_counts": {
-      "WARN": 107,
+      "WARN": 108,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 102,
+      "KIS_API": 103,
       "TELEGRAM": 4,
       "TOSS_API": 2
     },
@@ -8606,7 +8606,7 @@
       ]
     ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 104,
+      "Thread-2 (monitor)": 105,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 3
     },
@@ -8910,7 +8910,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-27 00:52:55"
+    "balance_as_of": "2026-12-27 01:04:02"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
