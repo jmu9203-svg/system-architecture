@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:36:20",
+  "updated_at": "2026-12-26 09:47:48",
   "battery": "85% (⚡ 충전 중, 21.4°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-26 09:35:21",
-    "checked_ts": 1798245321,
+    "checked_at": "2026-12-26 09:46:28",
+    "checked_ts": 1798245988,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-26",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 2,
-    "toss_bot_sec_ago": 5,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 6,
+    "toss_bot_sec_ago": 10,
+    "toss_strategy_monitor_sec_ago": 12,
+    "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -8582,23 +8582,23 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-26.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-26.jsonl",
-    "period": "2026-12-26 06:14:57 ~ 2026-12-26 09:35:43",
+    "period": "2026-12-26 06:14:57 ~ 2026-12-26 09:47:11",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 19,
+    "total_events": 20,
     "error_count": 0,
-    "warn_count": 19,
+    "warn_count": 20,
     "level_counts": {
-      "WARN": 19
+      "WARN": 20
     },
     "categories": {
-      "KIS_API": 19
+      "KIS_API": 20
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 19
+      "Thread-2 (monitor)": 20
     },
     "stats": {
       "api_throttles": 0,
@@ -8900,7 +8900,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-26 09:35:21"
+    "balance_as_of": "2026-12-26 09:46:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9259,8 +9259,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 75,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균 위에서 상승세를 유지하고 있으며, RSI는 중립 수준인 52.9로 과매수·과매도 구역에 있지 않습니다. 최근 뉴스는 배당 ETF로서의 매력과 수익률을 강조하지만, 특별한 실적 발표나 기업 리스크는 없어 단기적인 촉매 효과는 제한적입니다.",
-        "checked_at": "2026-12-26 05:41:14",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균 위에서 상승세를 유지하고 있으며, RSI는 중립 수준인 52.9로 과매수·과매도 압력이 크지 않습니다. 최근 배당 ETF에 대한 긍정적 기사와 안정적인 수익률이 확인되지만, 큰 실적 캘린더가 없어 단기적인 촉매 효과는 제한적입니다.",
+        "checked_at": "2026-12-26 09:46:48",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9331,7 +9331,7 @@
         "ai_score": 68,
         "ai_action_tip": "월초 배당락 직후 국채 이자 재누적 구간 — 기존 파킹 포지션은 든든히 홀딩 유지하되 유휴 달러 예수금 파킹 시에만 활용하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] SGOV의 14일 RSI(39.2)는 주가 하락이나 기술적 과매도 신호가 아니라, 매월 초 배당락(-$0.32)으로 월배당금이 지급된 직후 다시 초단기 미국채 이자가 하루 $0.01~$0.02씩 계단식으로 누적되기 시작하는 정상적인 금리 사이클입니다. 연 4~5% 달러 월배당 이자를 안정적으로 수령하면서 향후 빅테크·배당주 조정 시 투입할 대기 자금(Dry Powder)으로서 든든하게 홀딩 관망합니다.",
-        "checked_at": "2026-12-26 05:41:21",
+        "checked_at": "2026-12-26 09:46:53",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 46,
         "ai_catalyst_score": 0,
@@ -9401,8 +9401,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매-1))] 최근 제프 베이조스의 주식 매각 관련 소송 및 뉴욕시 배송법 관련 노이즈가 존재하나 펀더멘털을 흔들 리스크는 확인되지 않습니다. 20일선 위에서 완만한 상승 추세를 유지하고 있으므로 표준적인 기술적 기준에 따른 홀딩 대응이 유효합니다.",
-        "checked_at": "2026-12-26 05:41:28",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매-1))] 단기 상승 추세 속에서 음봉 조정을 거치며 차익실현 매물이 출회되고 있으나, 기술적 지표는 양호한 상태를 유지하고 있습니다. 뉴욕시 배달법 및 주주 소송 등 일부 노이즈가 있으나 펀더멘털에 치명적인 영향은 없으며 표준적인 수급 및 기술적 기준에 따른 홀딩 관점이 유효합니다.",
+        "checked_at": "2026-12-26 09:47:02",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
