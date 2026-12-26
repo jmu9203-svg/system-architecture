@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 23:12:48",
+  "updated_at": "2026-12-26 23:24:22",
   "battery": "73% (🔋 배터리 사용 중, 17.3°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-26 23:11:46",
-    "checked_ts": 1798294306,
+    "checked_at": "2026-12-26 23:22:55",
+    "checked_ts": 1798294975,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-26",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 23,
-    "scheduler_heartbeat_sec_ago": 3,
+    "main_bot_sec_ago": 7,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 3,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -8582,16 +8582,16 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-26.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-26.jsonl",
-    "period": "2026-12-26 06:14:57 ~ 2026-12-26 23:12:08",
+    "period": "2026-12-26 06:14:57 ~ 2026-12-26 23:23:12",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 96,
+    "total_events": 97,
     "error_count": 0,
-    "warn_count": 96,
+    "warn_count": 97,
     "level_counts": {
-      "WARN": 96
+      "WARN": 97
     },
     "categories": {
-      "KIS_API": 92,
+      "KIS_API": 93,
       "TELEGRAM": 4
     },
     "checkpoints": {},
@@ -8599,7 +8599,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 92,
+      "Thread-2 (monitor)": 93,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 3
     },
@@ -8903,7 +8903,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-26 23:11:46"
+    "balance_as_of": "2026-12-26 23:22:56"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8978,8 +8978,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일선 위에서 단기 상승 추세를 유지하고 외국인 순매수와 높은 거래량으로 매수 압력이 지속되고 있습니다. 다만 단기적인 시장 변동성 요인과 큰 호재가 부재해 상승 모멘텀은 제한적이며, 현재는 보수적인 매수 유지가 적절합니다.",
-        "checked_at": "2026-12-26 19:16:23",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 현대글로비스는 20일 이동평균 위에서 강세를 유지하고 외국인 순매수가 지속돼 단기 상승 모멘텀이 유지됩니다. 다만 전반적인 반도체 지수 하락과 환율 변동성으로 인해 시장 분위기가 다소 불안정해 단기 리스크는 존재합니다.",
+        "checked_at": "2026-12-26 23:23:12",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9047,33 +9047,33 @@
         "rsi": 59.8,
         "investor_summary": "최근(12-24) 순매수: 외인 -12,662주, 기관 +29,118주 (개인 -16,159주) | [5일누적: 외인 +11,708주, 기관 +185,062주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 80,
+        "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 기관의 지속적인 순매수 유입과 단기 상승 추세 속에서 완만한 주가 흐름을 보이고 있습니다. 밸류업 기대감과 양호한 수급을 바탕으로 상승세를 유지하고 있습니다.",
-        "checked_at": "2026-12-26 19:16:28",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 기관 중심의 꾸준한 수급 유입에 힘입어 단기 상승 추세를 유지하고 있습니다. 증권사 평균 목표주가 대비 밸류에이션 여력이 존재하여 긍정적 흐름이 이어지고 있습니다.",
+        "checked_at": "2026-12-26 23:23:18",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 75,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 1
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9095,7 +9095,7 @@
           "rs_alpha_pct": -2.6,
           "flow_short": "외 -1.3만 · 기 +2.9만",
           "quant_score": 80,
-          "ai_catalyst_score": 0,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9121,7 +9121,7 @@
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-26 19:16:37",
+        "checked_at": "2026-12-26 23:23:26",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 51,
         "ai_catalyst_score": 0,
@@ -9191,8 +9191,8 @@
         "ai_decision": "추매",
         "ai_score": 86,
         "ai_action_tip": "퀀트 승자 불타기 조건 충족 (승자 불타기 적격(수익률 +2.58% · 12주))",
-        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.58% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인과 기관의 꾸준한 순매수세가 유입되며 20일 이동평균선 위에서 안정적인 양봉 흐름을 유지하고 있습니다. 북극항로 금융지원 등 정책적 기대감과 견조한 수급이 단기 상승 추세를 뒷받침하고 있습니다.",
-        "checked_at": "2026-12-26 19:16:46",
+        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +2.58% · 12주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 외국인과 기관의 꾸준한 순매수세가 유입되며 단기 상승 추세를 안정적으로 유지하고 있습니다. 북극항로 금융지원 등 정책적 기대감이 더해지고 있으나, 거래량이 20일 평균 대비 다소 낮아 보수적인 관점에서의 모니터링이 필요합니다.",
+        "checked_at": "2026-12-26 23:23:35",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 86,
         "ai_catalyst_score": 0,
