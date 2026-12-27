@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 06:08:13",
+  "updated_at": "2026-12-28 06:19:21",
   "battery": "84% (⚡ 충전 중, 20.7°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-28 06:07:15",
-    "checked_ts": 1798405635,
+    "checked_at": "2026-12-28 06:18:23",
+    "checked_ts": 1798406303,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-27",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 4,
-    "toss_bot_sec_ago": 4,
-    "toss_strategy_monitor_sec_ago": 5,
-    "scheduler_heartbeat_sec_ago": 8,
+    "main_bot_sec_ago": 12,
+    "toss_bot_sec_ago": 12,
+    "toss_strategy_monitor_sec_ago": 12,
+    "scheduler_heartbeat_sec_ago": 1,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -8580,29 +8580,25 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-27.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-27.jsonl",
-    "period": "2026-12-27 06:16:33 ~ 2026-12-28 06:07:35",
+    "file_name": "flight_log_2026-12-28.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-28.jsonl",
+    "period": "2026-12-28 06:18:44 ~ 2026-12-28 06:18:44",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 133,
+    "total_events": 1,
     "error_count": 0,
-    "warn_count": 132,
+    "warn_count": 1,
     "level_counts": {
-      "WARN": 132,
-      "INFO": 1
+      "WARN": 1
     },
     "categories": {
-      "KIS_API": 130,
-      "TELEGRAM": 3
+      "KIS_API": 1
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 130,
-      "Thread-3 (toss_worker)": 1,
-      "MainThread": 2
+      "Thread-2 (monitor)": 1
     },
     "stats": {
       "api_throttles": 0,
@@ -8614,7 +8610,7 @@
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 3,
+      "telegram_delivery_fails": 0,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
       "guardrail_blocks": 0,
@@ -8904,7 +8900,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-28 06:07:15"
+    "balance_as_of": "2026-12-28 06:18:23"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9491,7 +9487,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-27.jsonl",
+      "active_file": "flight_log_2026-12-28.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
