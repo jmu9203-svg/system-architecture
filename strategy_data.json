@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28 08:22:29",
+  "updated_at": "2026-12-28 08:31:08",
   "battery": "84% (⚡ 충전 중, 20.7°C)",
   "market_intel": {
-    "updated_at": "2026-12-25 08:30:28",
+    "updated_at": "2026-12-28 08:30:16",
     "fx_soxx_info": {
-      "usd_krw": "1,333.90",
-      "usd_krw_change": "-4.60",
-      "usd_krw_rate": "-0.34",
-      "soxx_price": "$141.74",
-      "soxx_pct": "-0.97%",
-      "summary": "원/달러 환율: 1,333.90원 (전일대비 -4.60원 / -0.34%) | 미 필라델피아 반도체(SOXX): $141.74 (-0.97%)"
+      "usd_krw": "1,335.00",
+      "usd_krw_change": "-5.00",
+      "usd_krw_rate": "-0.37",
+      "soxx_price": "$141.76",
+      "soxx_pct": "-0.96%",
+      "summary": "원/달러 환율: 1,335.00원 (전일대비 -5.00원 / -0.37%) | 미 필라델피아 반도체(SOXX): $141.76 (-0.96%)"
     },
     "fred_macro": {
       "dgs10": {
@@ -71,16 +71,16 @@
       "added": [],
       "removed": []
     },
-    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적 발표 일정은 없으나, 최근 미 필라델피아 반도체 지수(SOXX)가 0.97% 하락하며 AI 빅테크 중심의 조정 압력이 지속되고 있습니다. 실적 착시 우려와 함께 월가 전반의 기술주 투자 심리가 경계세를 나타내고 있습니다.",
+    "us_bigtech_summary": "향후 7일 내 나스닥 공식 빅테크 실적발표 일정은 없으나, 미 필라델피아 반도체 지수(SOXX)가 0.96% 하락하며 기술주 전반에 약보합 압력이 가해지고 있습니다. AI 빅테크 중심의 차익실현 매물 출회 가능성에 유의하여 변동성 장세에 대비해야 합니다.",
     "us_official_calendar": [],
-    "kr_macro_summary": "원/달러 환율은 1,333.90원으로 전일 대비 하락했으나 외국인 수급 변동성과 환헤지 요인이 국내 증시의 주요 변수로 작용하고 있습니다. 코스피 4,700선 부근에서 상승폭이 축소되며 외국인 매매 동향과 환율 추이를 면밀히 모니터링해야 합니다.",
-    "earnings_alert_level": "NORMAL",
+    "kr_macro_summary": "원/달러 환율은 1,335.00원으로 전일 대비 소폭 하락(배경: -5.00원/-0.37%)했으나, 외국인 수급 이탈 및 환헤지 관련 부담이 상존하고 있습니다. 국내 주요 종목들은 공식 확정 IR 일정 미등록 상태로, 개별 밸류에이션과 수급 동향을 우선 확인해야 합니다.",
+    "earnings_alert_level": "CAUTION",
     "stock_notes": {
       "005930": {
         "name": "삼성전자",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료 또는 대기 중)",
-        "memo": "증권가 목표주가 46만원 유지 속, DART 공시 및 외인 수급 추이를 확인하며 분할 매수 대응할 것",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "증권사 평균 목표주가 460,000원 및 밸류에이션 매력을 고려하되, 외국인 보유 비중 변동과 수급을 체크하며 분할 접근하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -89,8 +89,8 @@
       "000660": {
         "name": "SK하이닉스",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료 또는 대기 중)",
-        "memo": "HBM 모멘텀과 메모리 가격 동향을 주시하되, 미 반도체 지수 하락 연동성에 유의하여 추격 매수 자제",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "HBM 중심의 실적 성장 기대감이 유효하나, SOXX 지수 하락 연동성을 고려해 추격 매수 자제 및 지지선 확인 후 진입하세요.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -99,8 +99,8 @@
       "005380": {
         "name": "현대차",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (배당기준일 변경 안내 공시 완료)",
-        "memo": "로보틱스 및 본업 판매 반등 모니터링, 단기 변동성 확대 시 분할 관점 접근",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "배당기준일 변경 공시 및 본업 초점 이동 리포트를 참고하여, 박스권 하단에서 기관·외인 수급 유입 시 제한적 비중 확대.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -109,8 +109,8 @@
       "105560": {
         "name": "KB금융",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (기업설명회 안내 공시 참고)",
-        "memo": "주주환원율 60% 가시권에 따른 밸류에이션 매력을 바탕으로 안정적 수급 유입 시 비중 유지",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "주주환원율 60% 가시화 및 높은 ROE 모멘텀을 바탕으로, 시장 조정 시 방어적 관점의 우선 순위 매수 고려.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -119,8 +119,8 @@
       "035420": {
         "name": "NAVER",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (임원 소유상황 보고 등 일반 공시)",
-        "memo": "커머스 및 물류 투자 성과와 AI 서비스 관련 모멘텀 확인 후 보수적 접근",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "물류 투자 및 커머스 성장성에 기반한 증권사 목표가(288,238원)를 참고하되, 기술주 투심 약화 시 관망.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -129,8 +129,8 @@
       "267260": {
         "name": "HD현대일렉트릭",
         "earnings_imminent": false,
-        "earnings_status": "공식 확정 IR 일정 미등록 (신규시설투자 공시 완료)",
-        "memo": "데이터센터 전력기기 패키지 공급 효과 지속 여부 확인하며 박스권 대응",
+        "earnings_status": "공식 확정 IR 일정 미등록 (발표 완료)",
+        "memo": "데이터센터 전력기기 모멘텀이 견조하나, 최근 환율 및 환헤지 관련 노이즈를 감안해 눌림목 중심 매수 대응.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null,
@@ -139,8 +139,8 @@
       "091160": {
         "name": "KODEX 반도체",
         "earnings_imminent": false,
-        "earnings_status": "미 필라델피아 반도체 지수 및 국내 반도체 대형주 실적 연동",
-        "memo": "SOXX 약세(-0.97%) 영향으로 단기 변동성 확대 가능성이 있으므로 공식 수급 유입 전 추격 매수 금지",
+        "earnings_status": "미 필라델피아 반도체(SOXX) 및 국내 반도체 대형주 실적 흐름 연동",
+        "memo": "SOXX 지수(-0.96%) 하락 조정 여파가 국내 반도체 섹터에 단기 단발성 충격을 줄 수 있으므로 성급한 추격 매수를 금지합니다.",
         "official_ir_schedule": "향후 공식 IR 일정 미등록",
         "ir_date": null,
         "ir_dday": null
@@ -8582,23 +8582,41 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-28.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-28.jsonl",
-    "period": "2026-12-28 06:18:44 ~ 2026-12-28 08:21:52",
+    "period": "2026-12-28 06:18:44 ~ 2026-12-28 08:30:16",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 12,
+    "total_events": 14,
     "error_count": 0,
     "warn_count": 12,
     "level_counts": {
-      "WARN": 12
+      "WARN": 12,
+      "INFO": 2
     },
     "categories": {
-      "KIS_API": 12
+      "KIS_API": 12,
+      "CHECKPOINT": 2
     },
-    "checkpoints": {},
+    "checkpoints": {
+      "QUANT_SCREENER_KR": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-28 08:30:13",
+        "last_summary": "[QUANT_SCREENER_KR] OK: 스캔 88종 -> 통과 11종 (['010120', '011200', '267250', '272210', '032830'])"
+      },
+      "QUANT_SCREENER_US": {
+        "OK": 1,
+        "SKIP": 0,
+        "FAIL": 0,
+        "last_ts": "2026-12-28 08:30:16",
+        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['V', 'RTX', 'GE', 'AMZN', 'WMT']"
+      }
+    },
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 12
+      "Thread-2 (monitor)": 12,
+      "Thread-141 (_worker)": 2
     },
     "stats": {
       "api_throttles": 0,
