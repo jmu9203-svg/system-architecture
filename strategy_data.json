@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 23:48:21",
-  "battery": "85% (⚡ 충전 중, 17.9°C)",
+  "updated_at": "2026-12-27 23:59:36",
+  "battery": "85% (⚡ 충전 중, 19.0°C)",
   "market_intel": {
     "updated_at": "2026-12-25 08:30:28",
     "fx_soxx_info": {
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-27 23:47:17",
-    "checked_ts": 1798382837,
+    "checked_at": "2026-12-27 23:58:28",
+    "checked_ts": 1798383508,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-27",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 11,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 10,
-    "scheduler_heartbeat_sec_ago": 15,
+    "main_bot_sec_ago": 6,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 22,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2494493,
     "market_opened_today": false,
@@ -265,7 +265,7 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "85% (⚡ 충전 중, 17.9°C)",
+    "battery_str": "85% (⚡ 충전 중, 19.0°C)",
     "battery_pct": 85,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
@@ -8582,17 +8582,17 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-27.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-27.jsonl",
-    "period": "2026-12-27 06:16:33 ~ 2026-12-27 23:47:39",
+    "period": "2026-12-27 06:16:33 ~ 2026-12-27 23:58:45",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 99,
+    "total_events": 100,
     "error_count": 0,
-    "warn_count": 98,
+    "warn_count": 99,
     "level_counts": {
-      "WARN": 98,
+      "WARN": 99,
       "INFO": 1
     },
     "categories": {
-      "KIS_API": 96,
+      "KIS_API": 97,
       "TELEGRAM": 3
     },
     "checkpoints": {},
@@ -8600,7 +8600,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 96,
+      "Thread-2 (monitor)": 97,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 2
     },
@@ -8904,7 +8904,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-27 23:47:17"
+    "balance_as_of": "2026-12-27 23:58:28"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9121,11 +9121,11 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 60,
         "ai_action_tip": "🔒 사용자 수동전용 잠금 종목(+3.10%) — 봇 자동매수·자동매도·손절 완전 제외 (토스 앱 직접 운용)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
-        "checked_at": "2026-12-27 19:52:34",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -1점)] [🔒 수동전용 잠금 작동] 삼성전자(005930)은(는) 대표님 수동 운용 전용 종목으로 잠금 설정되어 현재 수익률(+3.10%)과 무관하게 봇이 자동 추매·익절·손절 등 일절 개입하지 않습니다.",
+        "checked_at": "2026-12-27 23:58:45",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 51,
-        "ai_catalyst_score": 0,
+        "ai_catalyst_score": -1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9139,13 +9139,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 72,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": -1
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 -1점)",
         "auto_sell_protected": true,
         "manual_only_locked": true,
         "quant_factors": {
@@ -9167,7 +9167,7 @@
           "rs_alpha_pct": -3.9,
           "flow_short": "외 -13.5만 · 기 +315.2만",
           "quant_score": 51,
-          "ai_catalyst_score": 0,
+          "ai_catalyst_score": -1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
