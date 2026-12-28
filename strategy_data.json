@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:37:56",
+  "updated_at": "2026-12-29 06:43:48",
   "battery": "39% (🔋 배터리 사용 중, 15.2°C)",
   "market_intel": {
     "updated_at": "2026-12-28 08:30:16",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-29 06:36:54",
-    "checked_ts": 1798493814,
+    "checked_at": "2026-12-29 06:43:03",
+    "checked_ts": 1798494183,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-28",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 17,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2486588,
     "market_opened_today": true,
@@ -8902,7 +8902,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-29 06:36:54"
+    "balance_as_of": "2026-12-29 06:43:03"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8977,8 +8977,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] 메리츠금융지주는 20일 이동평균 위에 위치해 단기 상승 추세를 유지하고 있으며, 외국인과 기관의 순매수 흐름이 지속되고 있습니다. 다만 최근 음봉 조정과 글로벌 반도체 지수 하락으로 시장 전반에 약간의 압력이 있어 큰 상승 동력은 제한적입니다.",
-        "checked_at": "2026-12-29 02:42:55",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+2))] 메리츠금융지주는 20일선 위에서 거래되며 RSI 60 수준으로 상승 모멘텀이 유지되고, 외국인·기관 순매수가 이어지고 있습니다. 다만 코스피 전반의 개인 순매도와 반도체 지수 하락 등 시장 전반의 약세 압력이 존재해 단기적인 변동성에 유의해야 합니다.",
+        "checked_at": "2026-12-29 06:43:19",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
         "ai_catalyst_score": 1,
@@ -8987,18 +8987,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
@@ -9119,8 +9119,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 해상운임의 5주 연속 상승과 4분기 실적 훈풍 전망이 더해지며 긍정적인 모멘텀을 형성하고 있습니다. 외국인 중심의 수급 유입과 단기 상승추세가 유지되고 있어 안정적인 홀딩 관점이 유효합니다.",
-        "checked_at": "2026-12-29 02:43:01",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] 해상운임이 5주 연속 상승하고 4분기 실적 훈풍이 기대돼 단기 호재가 존재합니다. 다만, 음봉 조정과 외국인 순매수 감소 압력이 있어 상승 모멘텀이 제한적일 수 있습니다.",
+        "checked_at": "2026-12-29 06:43:30",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9323,10 +9323,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 274.04,
+        "lastPrice": 273.91,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.95,
-        "profitLossAmount": 5.244,
+        "profitLossRate": 1.9,
+        "profitLossAmount": 5.114,
         "rsi": 63.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
