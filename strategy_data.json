@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 06:55:46",
+  "updated_at": "2026-12-29 07:02:02",
   "battery": "38% (🔋 배터리 사용 중, 15.0°C)",
   "market_intel": {
     "updated_at": "2026-12-28 08:30:16",
@@ -225,20 +225,20 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-29 06:55:14",
-    "checked_ts": 1798494914,
+    "checked_at": "2026-12-29 07:00:55",
+    "checked_ts": 1798495255,
     "balance_ok": true,
     "accounting_v": 2,
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 19,
-    "scheduler_heartbeat_sec_ago": 18,
+    "main_bot_sec_ago": 2,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 0,
+    "scheduler_heartbeat_sec_ago": 8,
     "monitor_heartbeat_sec_ago": 0,
-    "opening_fund_eval": 2486588,
-    "market_opened_today": true,
+    "opening_fund_eval": 2481643,
+    "market_opened_today": false,
     "opening_confirmed": true,
     "current_fund_eval": 2481643,
     "peak_fund_eval": 4172068,
@@ -260,8 +260,8 @@
     "sold_today": [],
     "daily_stop_loss_count": 0,
     "stop_loss_history": {},
-    "daily_pnl_krw": -4945,
-    "daily_pnl_pct": -0.2,
+    "daily_pnl_krw": 0,
+    "daily_pnl_pct": 0.0,
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
@@ -8582,31 +8582,31 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-29.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-29.jsonl",
-    "period": "2026-12-29 06:13:25 ~ 2026-12-29 06:49:24",
+    "period": "2026-12-29 06:13:25 ~ 2026-12-29 07:01:21",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 8,
+    "total_events": 10,
     "error_count": 0,
-    "warn_count": 4,
+    "warn_count": 5,
     "level_counts": {
-      "WARN": 4,
-      "INFO": 4
+      "WARN": 5,
+      "INFO": 5
     },
     "categories": {
-      "KIS_API": 4,
-      "TOSS_DECISION_SNAPSHOT": 4
+      "KIS_API": 5,
+      "TOSS_DECISION_SNAPSHOT": 5
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 8
+      "Thread-2 (monitor)": 10
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 4,
+      "api_naver_fallbacks": 5,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 4,
+      "ai_backup_fallbacks": 5,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8902,7 +8902,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-29 06:55:14"
+    "balance_as_of": "2026-12-29 07:00:55"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9181,10 +9181,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.95,
+        "lastPrice": 34.96,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 1.88,
-        "profitLossAmount": 5.1656,
+        "profitLossRate": 1.91,
+        "profitLossAmount": 5.2456,
         "rsi": 54.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9323,10 +9323,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 274.0,
+        "lastPrice": 273.99,
         "averagePurchasePrice": 268.796,
         "profitLossRate": 1.93,
-        "profitLossAmount": 5.204,
+        "profitLossAmount": 5.194,
         "rsi": 63.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9372,7 +9372,7 @@
           "atr_pct": 2.36,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 52.0,
+          "vol_ratio_pct": 53.0,
           "candle_desc": "양봉 유지",
           "wick_penalty": false,
           "rs_alpha_pct": 6.2,
