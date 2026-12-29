@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 21:19:46",
+  "updated_at": "2026-12-29 21:25:57",
   "battery": "1% (🔋 배터리 사용 중, 16.4°C)",
   "market_intel": {
     "updated_at": "2026-12-29 08:30:39",
@@ -225,17 +225,17 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-29 21:19:10",
-    "checked_ts": 1798546750,
+    "checked_at": "2026-12-29 21:24:54",
+    "checked_ts": 1798547094,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-29",
     "overall_status": "⚠️ 주의 항목 1건 감지 (공기계 배터리 부족 경보 (1% - 충전기 확인 필요))",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 11,
-    "toss_strategy_monitor_sec_ago": 6,
-    "scheduler_heartbeat_sec_ago": 16,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 20,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2481842,
     "market_opened_today": true,
@@ -8584,18 +8584,18 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-29.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-29.jsonl",
-    "period": "2026-12-29 06:13:25 ~ 2026-12-29 21:13:33",
+    "period": "2026-12-29 06:13:25 ~ 2026-12-29 21:25:27",
     "commit_hash": "ota-0b14e2c",
-    "total_events": 254,
+    "total_events": 256,
     "error_count": 0,
-    "warn_count": 58,
+    "warn_count": 59,
     "level_counts": {
-      "WARN": 58,
-      "INFO": 196
+      "WARN": 59,
+      "INFO": 197
     },
     "categories": {
-      "KIS_API": 51,
-      "TOSS_DECISION_SNAPSHOT": 153,
+      "KIS_API": 52,
+      "TOSS_DECISION_SNAPSHOT": 154,
       "CHECKPOINT": 36,
       "TOSS_PULLBACK_TIME_GUARD": 2,
       "TELEGRAM": 3,
@@ -8661,7 +8661,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 142,
+      "Thread-2 (monitor)": 144,
       "Thread-323 (_worker)": 2,
       "Thread-324 (_worker)": 1,
       "Thread-338 (_worker)": 22,
@@ -8680,9 +8680,9 @@
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 155,
+      "api_naver_fallbacks": 156,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 154,
+      "ai_backup_fallbacks": 155,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 2,
@@ -8992,7 +8992,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-29 21:19:10"
+    "balance_as_of": "2026-12-29 21:24:55"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9342,11 +9342,11 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.91,
+        "lastPrice": 34.9,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 1.76,
-        "profitLossAmount": 4.8456,
-        "rsi": 53.9,
+        "profitLossRate": 1.73,
+        "profitLossAmount": 4.7656,
+        "rsi": 53.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 69,
@@ -9381,10 +9381,10 @@
         "quant_factors": {
           "ma20": 34.61,
           "above_ma20": true,
-          "ma20_gap_pct": 0.9,
+          "ma20_gap_pct": 0.8,
           "ma60": 34.73,
           "ma20_above_ma60": false,
-          "rsi": 53.9,
+          "rsi": 53.8,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9484,10 +9484,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 272.92,
+        "lastPrice": 272.97,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.53,
-        "profitLossAmount": 4.124,
+        "profitLossRate": 1.55,
+        "profitLossAmount": 4.174,
         "rsi": 62.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9521,7 +9521,7 @@
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 261.39,
+          "ma20": 261.4,
           "above_ma20": true,
           "ma20_gap_pct": 4.4,
           "ma60": 258.14,
