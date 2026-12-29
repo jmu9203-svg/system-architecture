@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 06:44:23",
+  "updated_at": "2026-12-30 06:50:41",
   "battery": "85% (⚡ 충전 중, 20.4°C)",
   "market_intel": {
     "updated_at": "2026-12-29 08:30:39",
@@ -225,18 +225,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-30 06:43:48",
-    "checked_ts": 1798580628,
+    "checked_at": "2026-12-30 06:49:31",
+    "checked_ts": 1798580971,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-29",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 5,
-    "toss_bot_sec_ago": 14,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 9,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 12,
+    "scheduler_heartbeat_sec_ago": 21,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2481842,
     "market_opened_today": true,
@@ -8584,31 +8584,31 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-30.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-30.jsonl",
-    "period": "2026-12-30 06:14:19 ~ 2026-12-30 06:38:13",
+    "period": "2026-12-30 06:14:19 ~ 2026-12-30 06:50:16",
     "commit_hash": "ota-b7ba024",
-    "total_events": 6,
+    "total_events": 8,
     "error_count": 0,
-    "warn_count": 3,
+    "warn_count": 4,
     "level_counts": {
-      "WARN": 3,
-      "INFO": 3
+      "WARN": 4,
+      "INFO": 4
     },
     "categories": {
-      "KIS_API": 3,
-      "TOSS_DECISION_SNAPSHOT": 3
+      "KIS_API": 4,
+      "TOSS_DECISION_SNAPSHOT": 4
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 6
+      "Thread-2 (monitor)": 8
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 3,
+      "api_naver_fallbacks": 4,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 3,
+      "ai_backup_fallbacks": 4,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8918,7 +8918,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-30 06:43:49"
+    "balance_as_of": "2026-12-30 06:49:31"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9064,8 +9064,8 @@
         "ai_decision": "추매",
         "ai_score": 88,
         "ai_action_tip": "퀀트 승자 불타기 조건 충족 (승자 불타기 적격(수익률 +3.05% · 2주))",
-        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +3.05% · 2주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+4))] 메리츠금융지주는 현재 20일선 위에서 상승 추세를 유지하고 있으며 외인·기관 순매수가 활발히 이어지고 있습니다. 다만 PF 부당 연대보증 배상 추진이라는 단기 부정 뉴스가 존재하지만, 보험사 적립 부담 완화 기대감이 상쇄해 전반적으로는 약한 상승 모멘텀으로 평가됩니다.",
-        "checked_at": "2026-12-30 02:46:53",
+        "ai_reason": "[🔥 퀀트 승자 불타기 조건 충족: 승자 불타기 적격(수익률 +3.05% · 2주)] [🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+4))] 메리츠증권의 수수료 0원 정책이 리테일 순익을 크게 끌어올려 단기 상승 모멘텀을 제공하고, 배당 기대감이 상승세를 뒷받침합니다. 다만 PF 부당 연대보증 배상 추진 등 부정적 이슈가 존재해 상승폭은 제한적일 수 있습니다.",
+        "checked_at": "2026-12-30 06:49:53",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 86,
         "ai_catalyst_score": 2,
@@ -9206,8 +9206,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 78,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -2점)] (Groq:gpt-oss-120b(통과 촉매-2), Google:3.5-flash-lite(통과 촉매-2))] 단기적으로는 20일선 위에 머무르고 RSI가 중립 수준이지만 외인 순매수와 기관 순매도가 엇갈려 수급이 불안정합니다. 또한 컨테이너 운임 급락과 탄소 비용 부과 전망이 단기 실적에 부정적 영향을 줄 가능성이 있어 촉매 점수는 -2로 평가됩니다.",
-        "checked_at": "2026-12-30 02:47:05",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 -2점)] (Google:3.5-flash-lite(통과 촉매-2), Groq:gpt-oss-120b(통과 촉매-2))] 외국인의 지속적인 5일 누적 순매수와 20일선 상회 흐름으로 단기 상승 추세를 유지하고 있습니다. 다만, 내년 컨테이너선 공급 과잉 전망과 운임 하락 우려 및 탄소 규제 리스크가 복합적으로 작용하여 단기 촉매 점수는 다소 부진합니다.",
+        "checked_at": "2026-12-30 06:50:01",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": -2,
@@ -9410,10 +9410,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 273.88,
+        "lastPrice": 273.9,
         "averagePurchasePrice": 268.796,
         "profitLossRate": 1.89,
-        "profitLossAmount": 5.084,
+        "profitLossAmount": 5.104,
         "rsi": 63.4,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
