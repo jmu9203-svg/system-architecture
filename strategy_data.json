@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:49:27",
+  "updated_at": "2026-12-31 06:55:54",
   "battery": "85% (⚡ 충전 중, 20.6°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-31 06:48:51",
-    "checked_ts": 1798667331,
+    "checked_at": "2026-12-31 06:54:38",
+    "checked_ts": 1798667678,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-30",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
-    "toss_bot_sec_ago": 3,
-    "toss_strategy_monitor_sec_ago": 17,
-    "scheduler_heartbeat_sec_ago": 12,
+    "main_bot_sec_ago": 12,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 4,
+    "scheduler_heartbeat_sec_ago": 8,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2497838,
     "market_opened_today": true,
@@ -8579,29 +8579,29 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-31.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-31.jsonl",
-    "period": "2026-12-31 06:19:13 ~ 2026-12-31 06:43:25",
+    "period": "2026-12-31 06:19:13 ~ 2026-12-31 06:55:35",
     "commit_hash": "ota-b7ba024",
-    "total_events": 12,
+    "total_events": 16,
     "error_count": 0,
     "warn_count": 0,
     "level_counts": {
-      "INFO": 12
+      "INFO": 16
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 12
+      "TOSS_DECISION_SNAPSHOT": 16
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 12
+      "Thread-2 (monitor)": 16
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 9,
+      "api_naver_fallbacks": 12,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 12,
+      "ai_backup_fallbacks": 16,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8921,7 +8921,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-31 06:48:51"
+    "balance_as_of": "2026-12-31 06:54:38"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8996,8 +8996,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 로보티즈는 현재 20일선 위에서 거래되며 RSI가 중립 수준인 56.3을 유지하고 외인 순매수가 지속돼 단기 상승 모멘텀이 유지되고 있습니다. 다만 큰 실적 발표나 신규 수주 소식은 없으며, 시장 전반의 반도체 지수 약세와 변동성 확대가 단기 리스크로 작용할 수 있습니다.",
-        "checked_at": "2026-12-31 02:50:29",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 단기 상승추세와 외인 순매수 흐름이 지속되고 있어 긍정적인 매수 분위기가 형성되고 있습니다. 다만 기관 순매도와 거래량 감소가 단기 변동성을 높일 수 있어 주의가 필요합니다.",
+        "checked_at": "2026-12-31 06:54:54",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9065,22 +9065,22 @@
         "rsi": 66.0,
         "investor_summary": "최근(12-30) 순매수: 외인 -8,863주, 기관 +33,321주 (개인 -23,450주) | [5일누적: 외인 +65,569주, 기관 +212,681주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 78,
+        "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+4))] 메리츠증권의 수수료 0원 정책이 리테일 순익을 크게 끌어올리며 긍정적인 실적 기대감을 높이고, 배당 기대감이 상승해 보험주 전반에 대한 매수 심리가 강화되고 있습니다. 기술적 측면에서는 20일선 위에서 상승 추세를 유지하고 RSI가 과매수 구간에 가까워 단기 조정 위험이 있으나 전반적인 펀더멘털과 수급 흐름은 호재로 작용하고 있습니다.",
-        "checked_at": "2026-12-31 02:50:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 기관 중심의 안정적인 수급 유입과 함께 주주환원 및 리테일 실적 개선 모멘텀이 긍정적으로 작용하고 있습니다. 단기 상승 추세 속에서 20일선을 상회하며 완만한 우상향 흐름을 지속하고 있습니다.",
+        "checked_at": "2026-12-31 06:55:00",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
-        "ai_catalyst_score": 3,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 87,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 4
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
@@ -9091,7 +9091,7 @@
             "catalyst_score": 2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +3점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9113,7 +9113,7 @@
           "rs_alpha_pct": 7.1,
           "flow_short": "외 -8.9천 · 기 +3.3만",
           "quant_score": 75,
-          "ai_catalyst_score": 3,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9207,13 +9207,13 @@
         "rsi": 65.3,
         "investor_summary": "최근(12-30) 순매수: 외인 +54,335주, 기관 +233,291주 (개인 -299,211주) | [5일누적: 외인 +418,819주, 기관 +550,814주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 83,
+        "ai_score": 82,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+2))] 셀트리온은 20일 이동평균 위에서 상승세를 유지하고 외인·기관 순매수가 이어져 단기 흐름이 긍정적입니다. 바이오과기원 추진 관련 정책 지원 기대감이 단기 촉매로 작용할 가능성이 있습니다.",
-        "checked_at": "2026-12-31 02:50:51",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+0))] 외인과 기관의 지속적인 동반 순매수세와 CDMO 특별법 시행 등 우호적인 업종 환경에 힘입어 단기 상승 추세를 유지하고 있습니다. 20일 이동평균선을 상회하며 거래량도 탄탄해 기술적·수급적 흐름이 안정적입니다.",
+        "checked_at": "2026-12-31 06:55:08",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
-        "ai_catalyst_score": 2,
+        "ai_catalyst_score": 1,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9227,13 +9227,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9255,7 +9255,7 @@
           "rs_alpha_pct": 7.7,
           "flow_short": "외 +5.4만 · 기 +23.3만",
           "quant_score": 81,
-          "ai_catalyst_score": 2,
+          "ai_catalyst_score": 1,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9342,10 +9342,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.73,
+        "lastPrice": 34.74,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 1.24,
-        "profitLossAmount": 3.4056,
+        "profitLossRate": 1.27,
+        "profitLossAmount": 3.4856,
         "rsi": 51.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9381,7 +9381,7 @@
         "quant_factors": {
           "ma20": 34.58,
           "above_ma20": true,
-          "ma20_gap_pct": 0.4,
+          "ma20_gap_pct": 0.5,
           "ma60": 34.77,
           "ma20_above_ma60": false,
           "rsi": 51.0,
@@ -9484,10 +9484,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 271.83,
+        "lastPrice": 271.89,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.12,
-        "profitLossAmount": 3.034,
+        "profitLossRate": 1.15,
+        "profitLossAmount": 3.094,
         "rsi": 60.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9555,10 +9555,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 212.95,
+        "lastPrice": 212.97,
         "averagePurchasePrice": 212.3089,
-        "profitLossRate": 0.3,
-        "profitLossAmount": 0.6411,
+        "profitLossRate": 0.31,
+        "profitLossAmount": 0.6611,
         "rsi": 70.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
