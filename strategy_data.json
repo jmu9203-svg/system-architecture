@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 06:09:38",
+  "updated_at": "2027-01-01 06:15:23",
   "battery": "85% (⚡ 충전 중, 19.4°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-01 06:08:38",
-    "checked_ts": 1798751318,
+    "checked_at": "2027-01-01 06:14:48",
+    "checked_ts": 1798751688,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-31",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 3,
+    "main_bot_sec_ago": 4,
     "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 20,
-    "scheduler_heartbeat_sec_ago": 5,
+    "toss_strategy_monitor_sec_ago": 0,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": true,
@@ -8577,103 +8577,48 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2026-12-31.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-31.jsonl",
-    "period": "2026-12-31 06:19:13 ~ 2027-01-01 06:09:26",
-    "commit_hash": "ota-b7ba024",
-    "total_events": 1950,
+    "file_name": "flight_log_2026_W44.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026_W44.jsonl",
+    "period": "2026-11-01 06:02:44 ~ 2026-11-01 22:58:18",
+    "commit_hash": "v2.0-live",
+    "total_events": 29,
     "error_count": 0,
-    "warn_count": 1657,
+    "warn_count": 28,
     "level_counts": {
-      "INFO": 293,
-      "WARN": 1657
+      "INFO": 1,
+      "WARN": 28
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 248,
-      "CHECKPOINT": 44,
-      "KIS_API": 74,
-      "TELEGRAM": 3,
-      "TOSS_REC_FAIL_CLOSED": 1540,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 41
+      "KIS_API": 2,
+      "QUANT_AUDITOR": 27
     },
-    "checkpoints": {
-      "TOSS_5M_MONITOR": {
-        "OK": 22,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 05:41:52",
-        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
-      },
-      "KIS_MONTHLY_ETF": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2026-12-31 09:00:21",
-        "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
-      },
-      "KIS_5M_MONITOR": {
-        "OK": 7,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 05:39:49",
-        "last_summary": "[KIS_5M_MONITOR] OK: 한투/토스 통합 감시 루프 정상 (KR=False, US=True, cycle=841)"
-      },
-      "QUANT_SCREENER_US": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 05:35:50",
-        "last_summary": "[QUANT_SCREENER_US] OK: 스캔 30/30종 -> 동적 ['PLTR', 'AMZN', 'ABBV', 'AVGO', 'V']"
-      },
-      "TOSS_SESSION_US": {
-        "OK": 4,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 05:35:30",
-        "last_summary": "[TOSS_SESSION_US] OK: 매도 0 / 매수 0 / 오류 0 / 게이트=NONE"
-      },
-      "TOSS_SNIPER_US": {
-        "OK": 7,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 05:55:16",
-        "last_summary": "[TOSS_SNIPER_US] OK: 후보 10종 스캔 완료 (돌파 트리거 0건 · LLM 0회)"
-      }
-    },
+    "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
-    "top_api_codes": [],
+    "top_api_codes": [
+      [
+        "HTTP_500",
+        1
+      ]
+    ],
     "thread_distribution": {
-      "Thread-2 (monitor)": 1756,
-      "Thread-214 (_worker)": 1,
-      "Thread-3 (toss_worker)": 1,
-      "MainThread": 2,
-      "Thread-351 (_worker)": 46,
-      "Thread-352 (_worker)": 1,
-      "Thread-356 (_worker)": 1,
-      "Thread-359 (_worker)": 45,
-      "Thread-361 (_worker)": 1,
-      "Thread-365 (_worker)": 1,
-      "Thread-368 (_worker)": 46,
-      "Thread-370 (_worker)": 1,
-      "Thread-374 (_worker)": 1,
-      "Thread-377 (_worker)": 46,
-      "Thread-379 (_worker)": 1
+      "Thread-2 (monitor)": 1,
+      "MainThread": 28
     },
     "stats": {
-      "api_throttles": 0,
-      "api_naver_fallbacks": 126,
+      "api_throttles": 1,
+      "api_naver_fallbacks": 3,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 248,
+      "ai_backup_fallbacks": 0,
       "ai_parse_failures": 0,
-      "quant_overrides": 0,
+      "quant_overrides": 27,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 3,
+      "telegram_delivery_fails": 0,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1540,
+      "guardrail_blocks": 0,
       "watchdog_recoveries": 0
     }
   },
@@ -8984,7 +8929,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-01 06:08:38"
+    "balance_as_of": "2027-01-01 06:14:48"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9385,10 +9330,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 8.0,
-        "lastPrice": 34.55,
+        "lastPrice": 34.53,
         "averagePurchasePrice": 34.3043,
-        "profitLossRate": 0.71,
-        "profitLossAmount": 1.9656,
+        "profitLossRate": 0.65,
+        "profitLossAmount": 1.8056,
         "rsi": 48.4,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9420,7 +9365,7 @@
         "quant_factors": {
           "ma20": 34.53,
           "above_ma20": true,
-          "ma20_gap_pct": 0.1,
+          "ma20_gap_pct": 0.0,
           "ma60": 34.8,
           "ma20_above_ma60": false,
           "rsi": 48.4,
@@ -9519,10 +9464,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 270.0,
+        "lastPrice": 270.02,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.44,
-        "profitLossAmount": 1.204,
+        "profitLossRate": 0.45,
+        "profitLossAmount": 1.224,
         "rsi": 57.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9564,7 +9509,7 @@
           "atr_pct": 2.06,
           "hard_stop_pct": -5.5,
           "target_tp_pct": 8.0,
-          "vol_ratio_pct": 59.0,
+          "vol_ratio_pct": 60.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
           "rs_alpha_pct": 5.0,
@@ -9586,10 +9531,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 210.45,
+        "lastPrice": 210.28,
         "averagePurchasePrice": 212.3089,
-        "profitLossRate": -0.87,
-        "profitLossAmount": -1.8589,
+        "profitLossRate": -0.95,
+        "profitLossAmount": -2.0289,
         "rsi": 67.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9631,7 +9576,7 @@
           "atr_pct": 3.6,
           "hard_stop_pct": -6.5,
           "target_tp_pct": 10.5,
-          "vol_ratio_pct": 74.0,
+          "vol_ratio_pct": 75.0,
           "candle_desc": "윗꼬리 음봉 저항(고점 대비 -2.2%)",
           "wick_penalty": true,
           "rs_alpha_pct": 16.6,
@@ -9677,7 +9622,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2026-12-31.jsonl",
+      "active_file": "flight_log_2026_W44.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
