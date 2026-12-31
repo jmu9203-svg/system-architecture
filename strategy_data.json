@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:35:39",
+  "updated_at": "2026-12-31 13:42:11",
   "battery": "84% (⚡ 충전 중, 21.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-31 13:35:04",
-    "checked_ts": 1798691704,
+    "checked_at": "2026-12-31 13:40:49",
+    "checked_ts": 1798692049,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-31",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 14,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 26,
-    "scheduler_heartbeat_sec_ago": 4,
+    "main_bot_sec_ago": 6,
+    "toss_bot_sec_ago": 1,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 24,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,27 +8579,27 @@
     "has_data": true,
     "file_name": "flight_log_2026-12-31.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2026-12-31.jsonl",
-    "period": "2026-12-31 06:19:13 ~ 2026-12-31 13:29:36",
+    "period": "2026-12-31 06:19:13 ~ 2026-12-31 13:41:52",
     "commit_hash": "ota-b7ba024",
-    "total_events": 178,
+    "total_events": 184,
     "error_count": 0,
-    "warn_count": 23,
+    "warn_count": 24,
     "level_counts": {
-      "INFO": 155,
-      "WARN": 23
+      "INFO": 160,
+      "WARN": 24
     },
     "categories": {
-      "TOSS_DECISION_SNAPSHOT": 148,
-      "CHECKPOINT": 7,
-      "KIS_API": 20,
+      "TOSS_DECISION_SNAPSHOT": 152,
+      "CHECKPOINT": 8,
+      "KIS_API": 21,
       "TELEGRAM": 3
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
-        "OK": 6,
+        "OK": 7,
         "SKIP": 0,
         "FAIL": 0,
-        "last_ts": "2026-12-31 12:35:34",
+        "last_ts": "2026-12-31 13:41:04",
         "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
       },
       "KIS_MONTHLY_ETF": {
@@ -8614,16 +8614,16 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 174,
+      "Thread-2 (monitor)": 180,
       "Thread-214 (_worker)": 1,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 111,
+      "api_naver_fallbacks": 114,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 148,
+      "ai_backup_fallbacks": 152,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8943,7 +8943,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-31 13:35:04"
+    "balance_as_of": "2026-12-31 13:40:49"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9373,8 +9373,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 69,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균 위에 위치해 단기 상승세를 유지하고 있으나 거래량이 평균 대비 낮아 조정 가능성이 남아 있습니다. 최근 언급된 평가 강등 및 채권화 논조는 단기적인 우려 요소이지만, 배당 방어적 특성으로 큰 변동성은 예상되지 않아 보합세가 지속될 전망입니다.",
-        "checked_at": "2026-12-31 09:36:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매-1), Google:3.5-flash-lite(통과 촉매+1))] 현재 SCHD는 20일 이동평균 위에서 단기 상승 추세를 유지하고 있으나 거래량이 평균 이하이며 최근 음봉 조정으로 약간의 매도 압력이 감지됩니다. 최근 언급된 ‘채권화’ 및 신용등급 강등 우려가 단기적인 부정적 촉매로 작용할 가능성이 있어 점수는 -1로 평가됩니다.",
+        "checked_at": "2026-12-31 13:41:11",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 69,
         "ai_catalyst_score": 0,
@@ -9391,10 +9391,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 75,
+            "score": 72,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": -1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
@@ -9506,17 +9506,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 271.15,
+        "lastPrice": 271.06,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.87,
-        "profitLossAmount": 2.354,
-        "rsi": 59.5,
+        "profitLossRate": 0.84,
+        "profitLossAmount": 2.264,
+        "rsi": 59.3,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매-1))] 아마존은 20년 장기 원전 전력 계약 확보 등 친환경 데이터센터 인프라 확장 모멘텀을 유지하고 있습니다. 최근 단기 음봉 조정을 거치고 있으나 20일선 위에서 완만한 상승 추세를 이어가는 중입니다.",
-        "checked_at": "2026-12-31 09:36:47",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] 아마존은 원자력 전력 확보 등 장기 성장 동력을 확보했으나, AI 투자 부담과 단기 음봉 조정이 맞물려 숨 고르기 장세를 보이고 있습니다. 기술적으로 20일선 위에서 완만한 추세를 유지하고 있어 표준적인 퀀트 규칙에 따른 홀딩 및 추세 대응이 유효합니다.",
+        "checked_at": "2026-12-31 13:41:16",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9525,30 +9525,30 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 72,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": -1
+            "catalyst_score": 0
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 262.35,
+          "ma20": 262.34,
           "above_ma20": true,
-          "ma20_gap_pct": 3.4,
+          "ma20_gap_pct": 3.3,
           "ma60": 258.74,
           "ma20_above_ma60": true,
-          "rsi": 59.5,
+          "rsi": 59.3,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
@@ -9558,7 +9558,7 @@
           "vol_ratio_pct": 66.0,
           "candle_desc": "음봉 조정",
           "wick_penalty": false,
-          "rs_alpha_pct": 4.3,
+          "rs_alpha_pct": 4.2,
           "flow_short": "미국장 (미제공)",
           "quant_score": 80,
           "ai_catalyst_score": 0,
@@ -9577,17 +9577,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 215.15,
+        "lastPrice": 215.23,
         "averagePurchasePrice": 212.3089,
-        "profitLossRate": 1.33,
-        "profitLossAmount": 2.8411,
-        "rsi": 71.9,
+        "profitLossRate": 1.37,
+        "profitLossAmount": 2.9211,
+        "rsi": 72.0,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] AI 수혜주로서 장기 성장에 대한 기대감과 긍정적인 분석 기사들이 지속 부각되고 있습니다. 20일선을 상회하며 아래꼬리 양봉 반등을 기록해 단기 상승 추세와 수급이 안정적으로 유지되고 있습니다.",
-        "checked_at": "2026-12-31 09:36:53",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 팔란티어는 52주 신고가에 근접하며 강한 양봉과 거래량 동반 상승 추세를 유지하고 있습니다. 인공지능(AI) 생태계 내에서의 강력한 입지와 긍정적 전망이 지속적인 상승 모멘텀을 제공하고 있습니다.",
+        "checked_at": "2026-12-31 13:41:24",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9604,22 +9604,22 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
-          "ma20": 193.94,
+          "ma20": 193.95,
           "above_ma20": true,
-          "ma20_gap_pct": 10.9,
+          "ma20_gap_pct": 11.0,
           "ma60": 184.88,
           "ma20_above_ma60": true,
-          "rsi": 71.9,
+          "rsi": 72.0,
           "breakout_10d": false,
           "breakout_20d": false,
           "engine_status": "돌파 대기",
