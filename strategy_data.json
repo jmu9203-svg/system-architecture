@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:31:10",
+  "updated_at": "2026-12-31 09:37:15",
   "battery": "84% (⚡ 충전 중, 21.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2026-12-31 09:30:04",
-    "checked_ts": 1798677004,
+    "checked_at": "2026-12-31 09:36:18",
+    "checked_ts": 1798677378,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2026-12-31",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 1,
-    "toss_bot_sec_ago": 13,
-    "toss_strategy_monitor_sec_ago": 29,
-    "scheduler_heartbeat_sec_ago": 8,
+    "main_bot_sec_ago": 5,
+    "toss_bot_sec_ago": 2,
+    "toss_strategy_monitor_sec_ago": 13,
+    "scheduler_heartbeat_sec_ago": 7,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8940,7 +8940,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2026-12-31 09:30:05"
+    "balance_as_of": "2026-12-31 09:36:18"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9370,8 +9370,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 69,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+1), Groq:gpt-oss-120b(통과 촉매+0))] SCHD는 안정적인 배당 매력과 방어적 성과를 바탕으로 투심이 유지되고 있으나, 거래량이 20일 평균의 67% 수준으로 다소 위축된 음봉 조정을 보이고 있습니다. 향후 7일 내 주요 실적 발표나 치명적 리스크는 없으며 표준적인 배당·대형주 수급 흐름에 맞춰 홀딩 관점을 유지합니다.",
-        "checked_at": "2026-12-31 05:35:41",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일 이동평균 위에 위치해 단기 상승세를 유지하고 있으나 거래량이 평균 대비 낮아 조정 가능성이 남아 있습니다. 최근 언급된 평가 강등 및 채권화 논조는 단기적인 우려 요소이지만, 배당 방어적 특성으로 큰 변동성은 예상되지 않아 보합세가 지속될 전망입니다.",
+        "checked_at": "2026-12-31 09:36:40",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 69,
         "ai_catalyst_score": 0,
@@ -9503,17 +9503,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 271.75,
+        "lastPrice": 271.88,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 1.09,
-        "profitLossAmount": 2.954,
+        "profitLossRate": 1.14,
+        "profitLossAmount": 3.084,
         "rsi": 60.2,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 80,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+0), Groq:gpt-oss-120b(통과 촉매+0))] 현재 20일선을 상회하며 완만한 단기 상승 추세를 유지하고 있으나, AI 투자 비용 및 인력 관련 지출에 대한 월가의 의견이 엇갈리고 있습니다. 거래량이 20일 평균 대비 낮은 음봉 조정을 보이는 만큼 추가적인 수급 유입과 실적 관련 가이던스를 모니터링할 필요가 있습니다.",
-        "checked_at": "2026-12-31 05:35:56",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매-1))] 아마존은 20년 장기 원전 전력 계약 확보 등 친환경 데이터센터 인프라 확장 모멘텀을 유지하고 있습니다. 최근 단기 음봉 조정을 거치고 있으나 20일선 위에서 완만한 상승 추세를 이어가는 중입니다.",
+        "checked_at": "2026-12-31 09:36:47",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9522,18 +9522,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 75,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": 2
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 75,
+            "score": 72,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 0
+            "catalyst_score": -1
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
@@ -9574,17 +9574,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 213.09,
+        "lastPrice": 213.32,
         "averagePurchasePrice": 212.3089,
-        "profitLossRate": 0.36,
-        "profitLossAmount": 0.7811,
+        "profitLossRate": 0.47,
+        "profitLossAmount": 1.0111,
         "rsi": 70.6,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+1))] 팔란티어는 52주 신고가 부근에서 강한 상승 모멘텀을 유지하며 AI 수혜에 대한 긍정적 전망이 지속되고 있습니다. 다만 RSI가 70.2로 과매수 구간에 진입하고 윗꼬리 양봉이 발생한 만큼 단기 저항선 대응에 주의가 필요합니다.",
-        "checked_at": "2026-12-31 05:36:05",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] AI 수혜주로서 장기 성장에 대한 기대감과 긍정적인 분석 기사들이 지속 부각되고 있습니다. 20일선을 상회하며 아래꼬리 양봉 반등을 기록해 단기 상승 추세와 수급이 안정적으로 유지되고 있습니다.",
+        "checked_at": "2026-12-31 09:36:53",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9593,10 +9593,10 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 87,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 4
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
@@ -9613,7 +9613,7 @@
         "quant_factors": {
           "ma20": 192.37,
           "above_ma20": true,
-          "ma20_gap_pct": 10.8,
+          "ma20_gap_pct": 10.9,
           "ma60": 184.5,
           "ma20_above_ma60": true,
           "rsi": 70.6,
