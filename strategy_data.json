@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 06:04:33",
+  "updated_at": "2027-01-02 06:16:09",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-02 06:03:14",
-    "checked_ts": 1798837394,
+    "checked_at": "2027-01-02 06:14:41",
+    "checked_ts": 1798838081,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-01",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 0,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 11,
-    "scheduler_heartbeat_sec_ago": 11,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 7,
+    "toss_strategy_monitor_sec_ago": 8,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8577,64 +8577,42 @@
   },
   "flight_recorder": {
     "has_data": true,
-    "file_name": "flight_log_2027-01-01.jsonl",
-    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-01.jsonl",
-    "period": "2027-01-01 06:20:58 ~ 2027-01-02 06:04:07",
+    "file_name": "flight_log_2027-01-02.jsonl",
+    "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-02.jsonl",
+    "period": "2027-01-02 06:15:04 ~ 2027-01-02 06:15:39",
     "commit_hash": "ota-b7ba024",
-    "total_events": 2139,
+    "total_events": 4,
     "error_count": 0,
-    "warn_count": 2035,
+    "warn_count": 1,
     "level_counts": {
-      "WARN": 2035,
-      "INFO": 104
+      "WARN": 1,
+      "INFO": 3
     },
     "categories": {
-      "TOSS_REC_FAIL_CLOSED": 1880,
-      "CHECKPOINT": 4,
-      "KIS_API": 112,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 39,
-      "TELEGRAM": 5,
-      "TOSS_DECISION_SNAPSHOT": 99
+      "KIS_API": 1,
+      "TOSS_DECISION_SNAPSHOT": 3
     },
-    "checkpoints": {
-      "TOSS_5M_MONITOR": {
-        "OK": 3,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 08:55:14",
-        "last_summary": "[TOSS_5M_MONITOR] OK: 5분 감시 완료 (매도 0건 / 경보 0건 / 오류 0건)"
-      },
-      "KIS_MONTHLY_ETF": {
-        "OK": 1,
-        "SKIP": 0,
-        "FAIL": 0,
-        "last_ts": "2027-01-01 09:00:15",
-        "last_summary": "[KIS_MONTHLY_ETF] OK: 한투 월간 자동매매가 꺼져 있습니다."
-      }
-    },
+    "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2133,
-      "Thread-394 (_worker)": 1,
-      "Thread-3 (toss_worker)": 2,
-      "MainThread": 3
+      "Thread-2 (monitor)": 4
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 99,
+      "api_naver_fallbacks": 3,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 99,
+      "ai_backup_fallbacks": 3,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 5,
+      "telegram_delivery_fails": 0,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 1880,
+      "guardrail_blocks": 0,
       "watchdog_recoveries": 0
     }
   },
@@ -8945,7 +8923,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-02 06:03:14"
+    "balance_as_of": "2027-01-02 06:14:41"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9674,7 +9652,7 @@
     "flight_recorder": {
       "name": "일일 비행기록장치(Daily Flight Recorder) & 구글 드라이브 자동 동기화",
       "storage_mode": "일자별 자동 분할 및 이벤트 실시간 원자적 기록 (flight_log_YYYY-MM-DD.jsonl)",
-      "active_file": "flight_log_2027-01-01.jsonl",
+      "active_file": "flight_log_2027-01-02.jsonl",
       "google_drive_folder": "AI_Stock_Daily_Logs (구글 앱스 스크립트 웹훅 다이렉트 업로드)",
       "auto_purge": "최근 14일 초과 파일 자동 삭제 (공기계 100% 저장공간 보호)",
       "delivery_schedule": "평일 15:40(장마감 결산) & 매일 23:50(자정 전 최종 결산) 구글 드라이브 동기화 및 텔레그램 발송",
