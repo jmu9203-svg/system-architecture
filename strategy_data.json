@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:43:39",
+  "updated_at": "2027-01-01 09:54:53",
   "battery": "85% (⚡ 충전 중, 19.5°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-01 09:42:40",
-    "checked_ts": 1798764160,
+    "checked_at": "2027-01-01 09:53:49",
+    "checked_ts": 1798764829,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-01",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 12,
-    "toss_strategy_monitor_sec_ago": 20,
-    "scheduler_heartbeat_sec_ago": 19,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 4,
+    "toss_strategy_monitor_sec_ago": 28,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,19 +8579,19 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-01.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-01.jsonl",
-    "period": "2027-01-01 06:20:58 ~ 2027-01-01 09:43:28",
+    "period": "2027-01-01 06:20:58 ~ 2027-01-01 09:54:41",
     "commit_hash": "ota-b7ba024",
-    "total_events": 374,
+    "total_events": 395,
     "error_count": 0,
-    "warn_count": 370,
+    "warn_count": 391,
     "level_counts": {
-      "WARN": 370,
+      "WARN": 391,
       "INFO": 4
     },
     "categories": {
-      "TOSS_REC_FAIL_CLOSED": 360,
+      "TOSS_REC_FAIL_CLOSED": 380,
       "CHECKPOINT": 4,
-      "KIS_API": 2,
+      "KIS_API": 3,
       "TOSS_FAIL_CLOSED_MISSING_INPUT": 8
     },
     "checkpoints": {
@@ -8614,7 +8614,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 373,
+      "Thread-2 (monitor)": 394,
       "Thread-394 (_worker)": 1
     },
     "stats": {
@@ -8630,7 +8630,7 @@
       "telegram_delivery_fails": 0,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 360,
+      "guardrail_blocks": 380,
       "watchdog_recoveries": 0
     }
   },
@@ -8941,7 +8941,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-01 09:42:40"
+    "balance_as_of": "2027-01-01 09:53:49"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9476,10 +9476,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 269.75,
+        "lastPrice": 269.66,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.35,
-        "profitLossAmount": 0.954,
+        "profitLossRate": 0.32,
+        "profitLossAmount": 0.864,
         "rsi": 57.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
@@ -9543,10 +9543,10 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 209.19,
+        "lastPrice": 209.1,
         "averagePurchasePrice": 212.3089,
-        "profitLossRate": -1.46,
-        "profitLossAmount": -3.1189,
+        "profitLossRate": -1.51,
+        "profitLossAmount": -3.2089,
         "rsi": 67.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
