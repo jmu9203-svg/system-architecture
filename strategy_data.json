@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:13:25",
+  "updated_at": "2027-01-01 11:24:47",
   "battery": "85% (⚡ 충전 중, 19.5°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-01 11:12:17",
-    "checked_ts": 1798769537,
+    "checked_at": "2027-01-01 11:23:36",
+    "checked_ts": 1798770216,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-01",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 12,
-    "toss_bot_sec_ago": 8,
-    "toss_strategy_monitor_sec_ago": 25,
-    "scheduler_heartbeat_sec_ago": 19,
+    "main_bot_sec_ago": 10,
+    "toss_bot_sec_ago": 3,
+    "toss_strategy_monitor_sec_ago": 15,
+    "scheduler_heartbeat_sec_ago": 23,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,21 +8579,21 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-01.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-01.jsonl",
-    "period": "2027-01-01 06:20:58 ~ 2027-01-01 11:13:13",
+    "period": "2027-01-01 06:20:58 ~ 2027-01-01 11:24:35",
     "commit_hash": "ota-b7ba024",
-    "total_events": 547,
+    "total_events": 572,
     "error_count": 0,
-    "warn_count": 543,
+    "warn_count": 568,
     "level_counts": {
-      "WARN": 543,
+      "WARN": 568,
       "INFO": 4
     },
     "categories": {
-      "TOSS_REC_FAIL_CLOSED": 520,
+      "TOSS_REC_FAIL_CLOSED": 540,
       "CHECKPOINT": 4,
-      "KIS_API": 10,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 9,
-      "TELEGRAM": 4
+      "KIS_API": 11,
+      "TOSS_FAIL_CLOSED_MISSING_INPUT": 12,
+      "TELEGRAM": 5
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8615,9 +8615,9 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 542,
+      "Thread-2 (monitor)": 566,
       "Thread-394 (_worker)": 1,
-      "Thread-3 (toss_worker)": 1,
+      "Thread-3 (toss_worker)": 2,
       "MainThread": 3
     },
     "stats": {
@@ -8630,10 +8630,10 @@
       "order_unfilled_revises": 0,
       "circuit_breaker_trips": 0,
       "orders_executed": 0,
-      "telegram_delivery_fails": 4,
+      "telegram_delivery_fails": 5,
       "toss_orders_executed": 0,
       "toss_order_failures": 0,
-      "guardrail_blocks": 520,
+      "guardrail_blocks": 540,
       "watchdog_recoveries": 0
     }
   },
@@ -8944,7 +8944,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-01 11:12:17"
+    "balance_as_of": "2027-01-01 11:23:36"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9020,7 +9020,7 @@
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 07:14:32",
+        "checked_at": "2027-01-01 11:23:53",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 1,
@@ -9087,7 +9087,7 @@
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 07:14:36",
+        "checked_at": "2027-01-01 11:23:58",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9221,7 +9221,7 @@
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 07:14:39",
+        "checked_at": "2027-01-01 11:24:02",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
         "ai_catalyst_score": 2,
