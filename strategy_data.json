@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 09:31:39",
+  "updated_at": "2027-01-01 09:37:33",
   "battery": "85% (⚡ 충전 중, 19.5°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-01 09:30:33",
-    "checked_ts": 1798763433,
+    "checked_at": "2027-01-01 09:36:47",
+    "checked_ts": 1798763807,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-01",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 9,
-    "toss_bot_sec_ago": 9,
-    "toss_strategy_monitor_sec_ago": 13,
-    "scheduler_heartbeat_sec_ago": 17,
+    "main_bot_sec_ago": 13,
+    "toss_bot_sec_ago": 13,
+    "toss_strategy_monitor_sec_ago": 26,
+    "scheduler_heartbeat_sec_ago": 15,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,20 +8579,20 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-01.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-01.jsonl",
-    "period": "2027-01-01 06:20:58 ~ 2027-01-01 09:31:28",
+    "period": "2027-01-01 06:20:58 ~ 2027-01-01 09:37:18",
     "commit_hash": "ota-b7ba024",
-    "total_events": 351,
+    "total_events": 354,
     "error_count": 0,
-    "warn_count": 347,
+    "warn_count": 350,
     "level_counts": {
-      "WARN": 347,
+      "WARN": 350,
       "INFO": 4
     },
     "categories": {
       "TOSS_REC_FAIL_CLOSED": 340,
       "CHECKPOINT": 4,
       "KIS_API": 2,
-      "TOSS_FAIL_CLOSED_MISSING_INPUT": 5
+      "TOSS_FAIL_CLOSED_MISSING_INPUT": 8
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8614,7 +8614,7 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 350,
+      "Thread-2 (monitor)": 353,
       "Thread-394 (_worker)": 1
     },
     "stats": {
@@ -8941,7 +8941,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-01 09:30:33"
+    "balance_as_of": "2027-01-01 09:36:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9352,7 +9352,7 @@
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 05:35:36",
+        "checked_at": "2027-01-01 09:37:10",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 69,
         "ai_catalyst_score": 0,
@@ -9476,17 +9476,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 269.69,
+        "lastPrice": 269.64,
         "averagePurchasePrice": 268.796,
-        "profitLossRate": 0.33,
-        "profitLossAmount": 0.894,
+        "profitLossRate": 0.31,
+        "profitLossAmount": 0.844,
         "rsi": 57.8,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 05:35:43",
+        "checked_at": "2027-01-01 09:37:14",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 0,
@@ -9543,17 +9543,17 @@
         "marketCountry": "US",
         "currency": "USD",
         "quantity": 1.0,
-        "lastPrice": 209.2,
+        "lastPrice": 209.19,
         "averagePurchasePrice": 212.3089,
         "profitLossRate": -1.46,
-        "profitLossAmount": -3.1089,
+        "profitLossAmount": -3.1189,
         "rsi": 67.5,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
         "ai_action_tip": "필수 입력 데이터 누락(사전 리서치(market_intel))으로 추가 매수 없이 관망합니다.",
         "ai_reason": "🛡️ [입력 무결성 Fail-Closed 차단] 필수 데이터 누락(사전 리서치(market_intel))으로 인해 판단을 안전 관망으로 보류합니다.",
-        "checked_at": "2027-01-01 05:35:45",
+        "checked_at": "2027-01-01 09:37:17",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
