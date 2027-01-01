@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 05:53:06",
+  "updated_at": "2027-01-02 06:04:33",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-02 05:52:05",
-    "checked_ts": 1798836725,
+    "checked_at": "2027-01-02 06:03:14",
+    "checked_ts": 1798837394,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-01",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 8,
-    "toss_bot_sec_ago": 5,
-    "toss_strategy_monitor_sec_ago": 2,
-    "scheduler_heartbeat_sec_ago": 17,
+    "main_bot_sec_ago": 0,
+    "toss_bot_sec_ago": 12,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 11,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,22 +8579,22 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-01.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-01.jsonl",
-    "period": "2027-01-01 06:20:58 ~ 2027-01-02 05:52:35",
+    "period": "2027-01-01 06:20:58 ~ 2027-01-02 06:04:07",
     "commit_hash": "ota-b7ba024",
-    "total_events": 2135,
+    "total_events": 2139,
     "error_count": 0,
-    "warn_count": 2034,
+    "warn_count": 2035,
     "level_counts": {
-      "WARN": 2034,
-      "INFO": 101
+      "WARN": 2035,
+      "INFO": 104
     },
     "categories": {
       "TOSS_REC_FAIL_CLOSED": 1880,
       "CHECKPOINT": 4,
-      "KIS_API": 111,
+      "KIS_API": 112,
       "TOSS_FAIL_CLOSED_MISSING_INPUT": 39,
       "TELEGRAM": 5,
-      "TOSS_DECISION_SNAPSHOT": 96
+      "TOSS_DECISION_SNAPSHOT": 99
     },
     "checkpoints": {
       "TOSS_5M_MONITOR": {
@@ -8616,16 +8616,16 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 2129,
+      "Thread-2 (monitor)": 2133,
       "Thread-394 (_worker)": 1,
       "Thread-3 (toss_worker)": 2,
       "MainThread": 3
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 96,
+      "api_naver_fallbacks": 99,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 96,
+      "ai_backup_fallbacks": 99,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8945,7 +8945,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-02 05:52:05"
+    "balance_as_of": "2027-01-02 06:03:14"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9375,11 +9375,11 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 55,
         "ai_action_tip": "보호/수동전용 종목 — 봇 자동 추매·익절·손절 제외",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] (Groq:gpt-oss-120b(통과 촉매+1), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일선 아래에서 조정 중이며 RSI가 중립 수준이지만, 배당 ETF가 S&P 500을 능가한다는 긍정적 보도가 호재로 작용하고 있습니다. 다만, 최근 등급 하향 논란과 채권 성격 전환 우려가 단기 변동성을 높일 수 있습니다.",
-        "checked_at": "2027-01-02 01:57:45",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +0점)] (Groq:gpt-oss-120b(통과 촉매+0), Google:3.5-flash-lite(통과 촉매+1))] SCHD는 현재 20일선 아래에서 조정 중이며 RSI는 중립 수준으로 단기 매도 압력이 존재합니다. 최근 배당 ETF 호재와 등급 하향 논조가 혼재해 큰 촉매는 없으나, 배당 수익률과 방어적 특성은 유지됩니다.",
+        "checked_at": "2027-01-02 06:03:35",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 51,
-        "ai_catalyst_score": 1,
+        "ai_catalyst_score": 0,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9393,13 +9393,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 75,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 0
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +1점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +0점)",
         "auto_sell_protected": true,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9421,7 +9421,7 @@
           "rs_alpha_pct": -1.3,
           "flow_short": "미국장 (미제공)",
           "quant_score": 51,
-          "ai_catalyst_score": 1,
+          "ai_catalyst_score": 0,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
@@ -9517,8 +9517,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 83,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -5.5% · 목표트레일링 +8.0% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+4))] AI와 클라우드 서비스 수요 회복 기대감에 따라 AWS 성장 전망이 긍정적이며, 최근 언론에서 AI 투자와 핵심 인프라 확대 소식이 긍정적인 촉매로 작용하고 있습니다. 다만 단기적으로는 거래량 감소와 음봉 조정으로 약간의 매도 압력이 존재합니다.",
-        "checked_at": "2027-01-02 01:57:54",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+2))] AWS를 통한 AI 경쟁력 부각과 장기 전력 확보 계약 등 긍정적 모멘텀이 유효합니다. 단기 거래량 감소와 음봉 조정 흐름이 나타나고 있으나 전반적인 상승 추세는 안정적으로 유지되고 있습니다.",
+        "checked_at": "2027-01-02 06:03:41",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
         "ai_catalyst_score": 3,
@@ -9586,13 +9586,13 @@
         "rsi": 67.7,
         "investor_summary": "미국 증시 종목 (글로벌 ETF/배당·대형주 수급 적용)",
         "ai_decision": "홀딩 관망",
-        "ai_score": 83,
+        "ai_score": 84,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+2))] 팔란티어는 대규모 펜타곤 계약 급증과 함께 주가가 신고가를 경신하며 강력한 상승 모멘텀을 유지하고 있습니다. 다만 단기 윗꼬리 음봉 저항과 AI 붐에 대한 CEO의 경고 발언이 있어 변동성 확대에 유의할 필요가 있습니다.",
-        "checked_at": "2027-01-02 01:58:01",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+3))] 팔란티어는 펜타곤과의 대규모 계약 급증 및 사상 최고가 경신에 힘입어 강력한 상승 모멘텀을 유지하고 있습니다. 단기 윗꼬리 저항과 높은 RSI 수치에도 불구하고 20일선을 상회하며 우수한 수급적 지위를 확보하고 있습니다.",
+        "checked_at": "2027-01-02 06:03:48",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 80,
-        "ai_catalyst_score": 3,
+        "ai_catalyst_score": 4,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9606,13 +9606,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 3
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +3점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +4점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9634,7 +9634,7 @@
           "rs_alpha_pct": 16.3,
           "flow_short": "미국장 (미제공)",
           "quant_score": 80,
-          "ai_catalyst_score": 3,
+          "ai_catalyst_score": 4,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
