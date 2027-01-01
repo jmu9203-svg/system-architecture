@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:45:38",
+  "updated_at": "2027-01-02 07:57:07",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-02 07:44:37",
-    "checked_ts": 1798843477,
+    "checked_at": "2027-01-02 07:55:47",
+    "checked_ts": 1798844147,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-02",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 6,
-    "toss_bot_sec_ago": 5,
-    "toss_strategy_monitor_sec_ago": 3,
-    "scheduler_heartbeat_sec_ago": 17,
+    "main_bot_sec_ago": 14,
+    "toss_bot_sec_ago": 14,
+    "toss_strategy_monitor_sec_ago": 13,
+    "scheduler_heartbeat_sec_ago": 12,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,31 +8579,31 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-02.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-02.jsonl",
-    "period": "2027-01-02 06:15:04 ~ 2027-01-02 07:45:08",
+    "period": "2027-01-02 06:15:04 ~ 2027-01-02 07:56:39",
     "commit_hash": "ota-b7ba024",
-    "total_events": 36,
+    "total_events": 40,
     "error_count": 0,
-    "warn_count": 9,
+    "warn_count": 10,
     "level_counts": {
-      "WARN": 9,
-      "INFO": 27
+      "WARN": 10,
+      "INFO": 30
     },
     "categories": {
-      "KIS_API": 9,
-      "TOSS_DECISION_SNAPSHOT": 27
+      "KIS_API": 10,
+      "TOSS_DECISION_SNAPSHOT": 30
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 36
+      "Thread-2 (monitor)": 40
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 27,
+      "api_naver_fallbacks": 30,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 27,
+      "ai_backup_fallbacks": 30,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8923,7 +8923,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-02 07:44:37"
+    "balance_as_of": "2027-01-02 07:55:47"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -8998,8 +8998,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] 다가오는 CES 행사를 앞두고 휴머노이드 및 로봇 관련 기대감이 부각되며 긍정적인 수급 흐름을 유지하고 있습니다. 단기 상승에 따른 윗꼬리 저항이 관찰되나, 외국인 중심의 매수세가 이어지며 우상향 추세를 지지하고 있습니다.",
-        "checked_at": "2027-01-02 03:49:26",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] 다가오는 CES를 앞두고 휴머노이드 및 로봇 관련 기대감이 유입되며 단기 상승 추세를 유지하고 있습니다. 외국인의 꾸준한 순매수세가 긍정적이나, 윗꼬리 양봉 저항과 기관의 매도세가 혼조세를 보여 단기 변동성 관리가 필요합니다.",
+        "checked_at": "2027-01-02 07:56:06",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9069,8 +9069,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 기관 중심의 꾸준한 수급 유입과 안정적인 상승 추세를 이어가며 완만한 주가 반등 흐름을 보이고 있습니다. 뚜렷한 치명적 악재는 없으나, 단기 고점 부근에서 윗꼬리가 출현한 만큼 거래량 변화와 기술적 저항선 돌파 여부를 주목할 필요가 있습니다.",
-        "checked_at": "2027-01-02 03:49:34",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 기관의 지속적인 순매수 유입과 함께 단기 상승 추세를 유지하고 있습니다. 증권사 평균 목표주가 대비 밸류에이션 매력과 안정적인 주주환원 기대감이 긍정적으로 작용하고 있습니다.",
+        "checked_at": "2027-01-02 07:56:11",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9209,13 +9209,13 @@
         "rsi": 65.3,
         "investor_summary": "최근(12-30) 순매수: 외인 +54,335주, 기관 +233,291주 (개인 -299,211주) | [5일누적: 외인 +418,819주, 기관 +550,814주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 85,
+        "ai_score": 84,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +4점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+3))] 미국의 바이오시밀러 규제 완화 법안 서명과 연초 JP모건 헬스케어 컨퍼런스 기대감이 맞물려 우수한 모멘텀을 형성하고 있습니다. 외국인과 기관의 지속적인 동반 순매수세와 함께 20일선 위에서 견조한 상승 추세를 이어가고 있습니다.",
-        "checked_at": "2027-01-02 03:49:40",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+2))] 미국의 바이오시밀러 규제완화 3법 최종 서명에 따른 제도적 수혜와 외국인·기관의 강한 양매수 유입이 긍정적입니다. 단기 상승 추세와 탄탄한 수급 모멘텀을 바탕으로 홀딩 및 추세 대응이 유효합니다.",
+        "checked_at": "2027-01-02 07:56:21",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
-        "ai_catalyst_score": 4,
+        "ai_catalyst_score": 3,
         "ai_fatal_risk": false,
         "ai_models": [
           {
@@ -9229,13 +9229,13 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 84,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 3
+            "catalyst_score": 2
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +4점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +3점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9257,7 +9257,7 @@
           "rs_alpha_pct": 7.7,
           "flow_short": "외 +5.4만 · 기 +23.3만",
           "quant_score": 81,
-          "ai_catalyst_score": 4,
+          "ai_catalyst_score": 3,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
