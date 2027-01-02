@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 11:52:08",
-  "battery": "82% (🔋 배터리 사용 중, 20.6°C)",
+  "updated_at": "2027-01-02 12:03:39",
+  "battery": "81% (🔋 배터리 사용 중, 20.4°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
     "fx_soxx_info": {
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-02 11:51:06",
-    "checked_ts": 1798858266,
+    "checked_at": "2027-01-02 12:02:18",
+    "checked_ts": 1798858938,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-02",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 8,
-    "toss_bot_sec_ago": 1,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 3,
+    "main_bot_sec_ago": 3,
+    "toss_bot_sec_ago": 11,
+    "toss_strategy_monitor_sec_ago": 12,
+    "scheduler_heartbeat_sec_ago": 0,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -261,8 +261,8 @@
     "circuit_breaker_limit_pct": -3.5,
     "circuit_breaker_tripped": false,
     "circuit_breaker_reason": "",
-    "battery_str": "82% (🔋 배터리 사용 중, 20.6°C)",
-    "battery_pct": 82,
+    "battery_str": "81% (🔋 배터리 사용 중, 20.4°C)",
+    "battery_pct": 81,
     "api_status": "한투 API: 🟢 정상 | 토스 API: 🟢 정상 | Gemini AI: 🟢 정상",
     "integrity_checks": [
       "✅ 실전 계좌 예수금 및 자산 무결성 정상 (실시간 100% 연동)",
@@ -8579,18 +8579,18 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-02.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-02.jsonl",
-    "period": "2027-01-02 06:15:04 ~ 2027-01-02 11:51:38",
+    "period": "2027-01-02 06:15:04 ~ 2027-01-02 12:03:08",
     "commit_hash": "ota-b7ba024",
-    "total_events": 127,
+    "total_events": 131,
     "error_count": 0,
-    "warn_count": 34,
+    "warn_count": 35,
     "level_counts": {
-      "WARN": 34,
-      "INFO": 93
+      "WARN": 35,
+      "INFO": 96
     },
     "categories": {
-      "KIS_API": 31,
-      "TOSS_DECISION_SNAPSHOT": 93,
+      "KIS_API": 32,
+      "TOSS_DECISION_SNAPSHOT": 96,
       "TELEGRAM": 3
     },
     "checkpoints": {},
@@ -8598,15 +8598,15 @@
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 124,
+      "Thread-2 (monitor)": 128,
       "Thread-3 (toss_worker)": 1,
       "MainThread": 2
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 93,
+      "api_naver_fallbacks": 96,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 93,
+      "ai_backup_fallbacks": 96,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8926,7 +8926,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-02 11:51:06"
+    "balance_as_of": "2027-01-02 12:02:19"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9001,8 +9001,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] 다가오는 CES를 앞두고 휴머노이드 및 로봇 관련 기대감이 유입되며 단기 상승 추세를 유지하고 있습니다. 외국인의 꾸준한 순매수세가 긍정적이나, 윗꼬리 양봉 저항과 기관의 매도세가 혼조세를 보여 단기 변동성 관리가 필요합니다.",
-        "checked_at": "2027-01-02 07:56:06",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Groq:gpt-oss-120b(통과 촉매+2), Google:3.5-flash-lite(통과 촉매+3))] CES 2027에서 로보티즈의 로봇 기술이 주목받으며 향후 수주 가능성이 기대됩니다. 다만 기관 순매도가 지속되고 있어 단기 매도 압력도 존재합니다.",
+        "checked_at": "2027-01-02 12:02:36",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9019,10 +9019,10 @@
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -9072,8 +9072,8 @@
         "ai_decision": "홀딩 관망",
         "ai_score": 77,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+2), Groq:gpt-oss-120b(통과 촉매+1))] 기관의 지속적인 순매수 유입과 함께 단기 상승 추세를 유지하고 있습니다. 증권사 평균 목표주가 대비 밸류에이션 매력과 안정적인 주주환원 기대감이 긍정적으로 작용하고 있습니다.",
-        "checked_at": "2027-01-02 07:56:11",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+2))] 보험권 제도 개선 기대감과 함께 기관의 꾸준한 수급 유입으로 단기 상승 추세가 유지되고 있습니다. 20일선 위에서 안정적인 흐름을 보이고 있으나, 최근 단기 급등에 따른 윗꼬리 저항을 고려하여 퀀트 규칙에 따른 대응이 필요합니다.",
+        "checked_at": "2027-01-02 12:02:41",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 75,
         "ai_catalyst_score": 2,
@@ -9082,18 +9082,18 @@
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 81,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 78,
+            "score": 81,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 1
+            "catalyst_score": 2
           }
         ],
         "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
@@ -9212,33 +9212,33 @@
         "rsi": 65.3,
         "investor_summary": "최근(12-30) 순매수: 외인 +54,335주, 기관 +233,291주 (개인 -299,211주) | [5일누적: 외인 +418,819주, 기관 +550,814주]",
         "ai_decision": "홀딩 관망",
-        "ai_score": 84,
+        "ai_score": 83,
         "ai_action_tip": "퀀트 관제 홀딩 (손절 -6.5% · 목표트레일링 +10.5% · MA20 추세 추적 중)",
-        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +3점)] (Google:3.5-flash-lite(통과 촉매+4), Groq:gpt-oss-120b(통과 촉매+2))] 미국의 바이오시밀러 규제완화 3법 최종 서명에 따른 제도적 수혜와 외국인·기관의 강한 양매수 유입이 긍정적입니다. 단기 상승 추세와 탄탄한 수급 모멘텀을 바탕으로 홀딩 및 추세 대응이 유효합니다.",
-        "checked_at": "2027-01-02 07:56:21",
+        "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +2점)] (Google:3.5-flash-lite(통과 촉매+3), Groq:gpt-oss-120b(통과 촉매+1))] 셀트리온은 새해 JP모건 콘퍼런스 출격을 앞두고 글로벌 확장 기대감이 부각되며 외국인과 기관의 동반 순매수가 유입되고 있습니다. 20일선을 상회하는 단기 상승 추세 속에서 바이오 섹터로 수급이 확산되는 양호한 흐름을 보이고 있습니다.",
+        "checked_at": "2027-01-02 12:02:50",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
-        "ai_catalyst_score": 3,
+        "ai_catalyst_score": 2,
         "ai_fatal_risk": false,
         "ai_models": [
           {
             "provider": "Google",
             "model": "Gemini 3.5",
-            "score": 87,
+            "score": 84,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 4
+            "catalyst_score": 3
           },
           {
             "provider": "Groq",
             "model": "Groq 120B",
-            "score": 81,
+            "score": 78,
             "decision": "통과",
             "fatal_risk": false,
-            "catalyst_score": 2
+            "catalyst_score": 1
           }
         ],
-        "consensus": "2사 AI 리스크 통과 (촉매 +3점)",
+        "consensus": "2사 AI 리스크 통과 (촉매 +2점)",
         "auto_sell_protected": false,
         "manual_only_locked": false,
         "quant_factors": {
@@ -9260,7 +9260,7 @@
           "rs_alpha_pct": 7.7,
           "flow_short": "외 +5.4만 · 기 +23.3만",
           "quant_score": 81,
-          "ai_catalyst_score": 3,
+          "ai_catalyst_score": 2,
           "ai_fatal_risk": false,
           "dart_risk": false,
           "earn_imminent": false,
