@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:37:37",
+  "updated_at": "2027-01-02 09:48:50",
   "battery": "84% (⚡ 충전 중, 22.3°C)",
   "market_intel": {
     "updated_at": "2026-12-30 08:30:17",
@@ -219,18 +219,18 @@
     }
   },
   "watchdog": {
-    "checked_at": "2027-01-02 09:36:35",
-    "checked_ts": 1798850195,
+    "checked_at": "2027-01-02 09:47:46",
+    "checked_ts": 1798850866,
     "balance_ok": true,
     "accounting_v": 2,
     "date": "2027-01-02",
     "kis_strategy_mode": "monthly_low_volatility",
     "overall_status": "🟢 정상 가동 중 (착오 0건 · 자체 감시 통과)",
     "thread_status": "🟢 5대 스레드(메인·토스·전략감시·스케줄러·감시망) 정상 박동 중",
-    "main_bot_sec_ago": 7,
-    "toss_bot_sec_ago": 7,
-    "toss_strategy_monitor_sec_ago": 0,
-    "scheduler_heartbeat_sec_ago": 9,
+    "main_bot_sec_ago": 0,
+    "toss_bot_sec_ago": 0,
+    "toss_strategy_monitor_sec_ago": 11,
+    "scheduler_heartbeat_sec_ago": 5,
     "monitor_heartbeat_sec_ago": 0,
     "opening_fund_eval": 2473980,
     "market_opened_today": false,
@@ -8579,31 +8579,31 @@
     "has_data": true,
     "file_name": "flight_log_2027-01-02.jsonl",
     "file_path": "/data/data/com.termux/files/home/logs/flight_log_2027-01-02.jsonl",
-    "period": "2027-01-02 06:15:04 ~ 2027-01-02 09:37:07",
+    "period": "2027-01-02 06:15:04 ~ 2027-01-02 09:48:21",
     "commit_hash": "ota-b7ba024",
-    "total_events": 76,
+    "total_events": 80,
     "error_count": 0,
-    "warn_count": 19,
+    "warn_count": 20,
     "level_counts": {
-      "WARN": 19,
-      "INFO": 57
+      "WARN": 20,
+      "INFO": 60
     },
     "categories": {
-      "KIS_API": 19,
-      "TOSS_DECISION_SNAPSHOT": 57
+      "KIS_API": 20,
+      "TOSS_DECISION_SNAPSHOT": 60
     },
     "checkpoints": {},
     "top_errors": [],
     "top_code_locations": [],
     "top_api_codes": [],
     "thread_distribution": {
-      "Thread-2 (monitor)": 76
+      "Thread-2 (monitor)": 80
     },
     "stats": {
       "api_throttles": 0,
-      "api_naver_fallbacks": 57,
+      "api_naver_fallbacks": 60,
       "ai_429_retries": 0,
-      "ai_backup_fallbacks": 57,
+      "ai_backup_fallbacks": 60,
       "ai_parse_failures": 0,
       "quant_overrides": 0,
       "order_unfilled_revises": 0,
@@ -8923,7 +8923,7 @@
         "qty": 28
       }
     ],
-    "balance_as_of": "2027-01-02 09:36:35"
+    "balance_as_of": "2027-01-02 09:47:46"
   },
   "toss_system": {
     "name": "토스증권 한·미 우량주 단기 스윙 AI 자율 매매 v3.2 (삼전·하닉 수동전용 · SCHD·SGOV 영구보호)",
@@ -9283,7 +9283,7 @@
         "ai_score": 64,
         "ai_action_tip": "현재 16주 보유 중으로 1주 추매 시 평단 인하 폭이 -0.11%(24,150원→24,176원)에 불과하고 이미 충분한 수량을 보유하고 있으므로, 원화 예수금(3,225,386원)을 아끼고 홀딩 관망하세요.",
         "ai_reason": "[🤖 이종 2사 듀얼 앙상블(Google+Groq) 리스크·촉매 심사 [2사 AI 리스크 통과 (촉매 +1점)] [5단계 퀀트 전략 — 섹터 편중 & 물타기 실효성 가드레일 작동] 최근 단기 조정(최근 5거래일 +4.0%)으로 Wilder 14일 RSI(61.0)가 조정 구간에 진입했으나, 이미 16주를 보유 중이어서 원화 예수금으로 1주를 더 사더라도 평단가 인하 효과가 -0.11%로 미미하며, 단일 종목 과다 편중 리스크가 있어 현금 보존 또는 타 업종(금융·배당주) 분산이 훨씬 유리합니다.",
-        "checked_at": "2027-01-02 05:41:14",
+        "checked_at": "2027-01-02 09:48:06",
         "decision_engine": "QUANT_DECIDES",
         "quant_score": 81,
         "ai_catalyst_score": 1,
